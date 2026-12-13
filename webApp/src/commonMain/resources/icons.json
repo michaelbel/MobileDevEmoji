@@ -6936,12 +6936,47 @@
     "name": "Kioxia"
   },
   {
+    "id": "android-studio-nightly",
+    "name": "Android Studio Nightly"
+  },
+  {
+    "id": "android-studio-preview",
+    "name": "Android Studio Preview"
+  },
+  {
     "id": "google-android17",
     "name": "Android 17",
     "filters": [
       "google",
       "android"
     ]
+  },
+  {
+    "id": "google-antigravity",
+    "name": "Google Antigravity"
+  },
+  {
+    "id": "google-journal",
+    "name": "Google Journal"
+  },
+  {
+    "id": "google-health",
+    "name": "Google Health"
+  },
+  {
+    "id": "google-find-hub",
+    "name": "Google Find Hub"
+  },
+  {
+    "id": "google-apigee",
+    "name": "Google Apigee",
+    "filters": [
+      "google"
+    ]
+  },
+  {
+    "id": "google-fiber",
+    "name": "Google Fiber"
   },
   {
     "id": "google-bigquery",
@@ -6952,15 +6987,96 @@
     "name": "Google Data Studio"
   },
   {
-    "id": "google-fiber",
-    "name": "Google Fiber"
+    "id": "apple-swiftui",
+    "name": "SwiftUI"
   },
   {
-    "id": "google-apigee",
-    "name": "Google Apigee",
-    "filters": [
-      "google"
-    ]
+    "id": "apple-testflight",
+    "name": "TestFlight"
+  },
+  {
+    "id": "apple-airdrop",
+    "name": "AirDrop"
+  },
+  {
+    "id": "apple-maps",
+    "name": "Apple Maps"
+  },
+  {
+    "id": "apple-notes",
+    "name": "Apple Notes"
+  },
+  {
+    "id": "apple-photos",
+    "name": "Apple Photos"
+  },
+  {
+    "id": "apple-passwords",
+    "name": "Apple Passwords"
+  },
+  {
+    "id": "apple-news-plus",
+    "name": "Apple News+"
+  },
+  {
+    "id": "apple-health",
+    "name": "Apple Health"
+  },
+  {
+    "id": "apple-fitness",
+    "name": "Apple Fitness"
+  },
+  {
+    "id": "apple-find-my",
+    "name": "Find My"
+  },
+  {
+    "id": "apple-sports",
+    "name": "Apple Sports"
+  },
+  {
+    "id": "apple-games",
+    "name": "Apple Games"
+  },
+  {
+    "id": "apple-arcade",
+    "name": "Apple Arcade"
+  },
+  {
+    "id": "apple-motion",
+    "name": "Motion"
+  },
+  {
+    "id": "apple-compressor",
+    "name": "Compressor"
+  },
+  {
+    "id": "apple-freeform",
+    "name": "Freeform"
+  },
+  {
+    "id": "apple-keynote",
+    "name": "Keynote"
+  },
+  {
+    "id": "apple-imovie",
+    "name": "iMovie"
+  },
+  {
+    "id": "apple-mainstage",
+    "name": "MainStage"
+  },
+  {
+    "id": "apple-pixelmator-pro",
+    "name": "Pixelmator Pro"
+  },
+  {
+    "id": "apple-final-cut-pro",
+    "name": "Final Cut Pro"
+  },
+  {
+    "id": "apple-logic-pro",
+    "name": "Logic Pro"
   },
   {
     "id": "microsoft-network",
@@ -6990,6 +7106,50 @@
     "name": "Artix Linux"
   },
   {
+    "id": "yandex-forms",
+    "name": "Yandex Forms"
+  },
+  {
+    "id": "yandex-pay",
+    "name": "Yandex Pay"
+  },
+  {
+    "id": "yandex-alice-ai",
+    "name": "Alice AI"
+  },
+  {
+    "id": "yandex-drive",
+    "name": "Yandex Drive"
+  },
+  {
+    "id": "yandex-arenda",
+    "name": "Yandex Arenda"
+  },
+  {
+    "id": "yandex-weather",
+    "name": "Yandex Weather"
+  },
+  {
+    "id": "yandex-home",
+    "name": "Yandex Home"
+  },
+  {
+    "id": "yandex-translate",
+    "name": "Yandex Translate"
+  },
+  {
+    "id": "yandex-calendar",
+    "name": "Yandex Calendar"
+  },
+  {
+    "id": "yandex-telemost",
+    "name": "Yandex Telemost"
+  },
+  {
+    "id": "yandex-shedevrum",
+    "name": "Shedevrum"
+  },
+  {
     "id": "apache-couchdb",
     "name": "Apache CouchDB",
     "filters": [
@@ -7004,12 +7164,44 @@
     ]
   },
   {
-    "id": "yandex-forms",
-    "name": "Yandex Forms"
-  },
-  {
     "id": "jetbrains-central",
     "name": "JetBrains Central"
+  },
+  {
+    "id": "jetbrains-air",
+    "name": "JetBrains Air"
+  },
+  {
+    "id": "jetbrains-ideavim",
+    "name": "IdeaVim"
+  },
+  {
+    "id": "meta-muse",
+    "name": "Meta Muse"
+  },
+  {
+    "id": "instagram-edits",
+    "name": "Edits"
+  },
+  {
+    "id": "starlink",
+    "name": "Starlink"
+  },
+  {
+    "id": "grok-bot",
+    "name": "Grok"
+  },
+  {
+    "id": "vk-teams",
+    "name": "VK Teams"
+  },
+  {
+    "id": "vk-messenger",
+    "name": "VK Messenger"
+  },
+  {
+    "id": "vk-dating",
+    "name": "VK Dating"
   },
   {
     "id": "okx",
@@ -7274,198 +7466,6 @@
   {
     "id": "ollama",
     "name": "Ollama"
-  },
-  {
-    "id": "android-studio-preview",
-    "name": "Android Studio Preview"
-  },
-  {
-    "id": "android-studio-nightly",
-    "name": "Android Studio Nightly"
-  },
-  {
-    "id": "google-antigravity",
-    "name": "Google Antigravity"
-  },
-  {
-    "id": "google-journal",
-    "name": "Google Journal"
-  },
-  {
-    "id": "google-health",
-    "name": "Google Health"
-  },
-  {
-    "id": "google-find-hub",
-    "name": "Google Find Hub"
-  },
-  {
-    "id": "apple-swiftui",
-    "name": "SwiftUI"
-  },
-  {
-    "id": "apple-testflight",
-    "name": "TestFlight"
-  },
-  {
-    "id": "apple-airdrop",
-    "name": "AirDrop"
-  },
-  {
-    "id": "apple-maps",
-    "name": "Apple Maps"
-  },
-  {
-    "id": "apple-notes",
-    "name": "Apple Notes"
-  },
-  {
-    "id": "apple-photos",
-    "name": "Apple Photos"
-  },
-  {
-    "id": "apple-passwords",
-    "name": "Apple Passwords"
-  },
-  {
-    "id": "apple-news-plus",
-    "name": "Apple News+"
-  },
-  {
-    "id": "apple-health",
-    "name": "Apple Health"
-  },
-  {
-    "id": "apple-fitness",
-    "name": "Apple Fitness"
-  },
-  {
-    "id": "apple-find-my",
-    "name": "Find My"
-  },
-  {
-    "id": "apple-sports",
-    "name": "Apple Sports"
-  },
-  {
-    "id": "apple-games",
-    "name": "Apple Games"
-  },
-  {
-    "id": "apple-arcade",
-    "name": "Apple Arcade"
-  },
-  {
-    "id": "apple-motion",
-    "name": "Motion"
-  },
-  {
-    "id": "apple-compressor",
-    "name": "Compressor"
-  },
-  {
-    "id": "apple-freeform",
-    "name": "Freeform"
-  },
-  {
-    "id": "apple-keynote",
-    "name": "Keynote"
-  },
-  {
-    "id": "apple-imovie",
-    "name": "iMovie"
-  },
-  {
-    "id": "apple-mainstage",
-    "name": "MainStage"
-  },
-  {
-    "id": "apple-pixelmator-pro",
-    "name": "Pixelmator Pro"
-  },
-  {
-    "id": "apple-final-cut-pro",
-    "name": "Final Cut Pro"
-  },
-  {
-    "id": "apple-logic-pro",
-    "name": "Logic Pro"
-  },
-  {
-    "id": "jetbrains-air",
-    "name": "JetBrains Air"
-  },
-  {
-    "id": "jetbrains-ideavim",
-    "name": "IdeaVim"
-  },
-  {
-    "id": "meta-muse",
-    "name": "Meta Muse"
-  },
-  {
-    "id": "instagram-edits",
-    "name": "Edits"
-  },
-  {
-    "id": "starlink",
-    "name": "Starlink"
-  },
-  {
-    "id": "grok-bot",
-    "name": "Grok"
-  },
-  {
-    "id": "yandex-pay",
-    "name": "Yandex Pay"
-  },
-  {
-    "id": "yandex-alice-ai",
-    "name": "Alice AI"
-  },
-  {
-    "id": "yandex-drive",
-    "name": "Yandex Drive"
-  },
-  {
-    "id": "yandex-arenda",
-    "name": "Yandex Arenda"
-  },
-  {
-    "id": "yandex-weather",
-    "name": "Yandex Weather"
-  },
-  {
-    "id": "yandex-home",
-    "name": "Yandex Home"
-  },
-  {
-    "id": "yandex-translate",
-    "name": "Yandex Translate"
-  },
-  {
-    "id": "yandex-calendar",
-    "name": "Yandex Calendar"
-  },
-  {
-    "id": "yandex-telemost",
-    "name": "Yandex Telemost"
-  },
-  {
-    "id": "yandex-shedevrum",
-    "name": "Shedevrum"
-  },
-  {
-    "id": "vk-teams",
-    "name": "VK Teams"
-  },
-  {
-    "id": "vk-messenger",
-    "name": "VK Messenger"
-  },
-  {
-    "id": "vk-dating",
-    "name": "VK Dating"
   },
   {
     "id": "davinci-resolve",
