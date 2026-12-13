@@ -2,8 +2,8 @@ package org.michaelbel.mobiledevemoji.svg
 
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.drawscope.DrawScope
-import androidx.compose.ui.graphics.nativeCanvas
 import androidx.compose.ui.graphics.painter.Painter
+import androidx.compose.ui.graphics.skiaCanvas
 import org.jetbrains.skia.Rect
 import org.jetbrains.skia.svg.SVGDOM
 import org.jetbrains.skia.svg.SVGLength
@@ -34,9 +34,9 @@ class SvgPainter(
             svg.root?.viewBox = Rect.makeWH(svgWidth, svgHeight)
         }
 
-        svg.root?.width = SVGLength(100F, SVGLengthUnit.PERCENTAGE,)
-        svg.root?.height = SVGLength(100F, SVGLengthUnit.PERCENTAGE,)
+        svg.root?.width = SVGLength(100F, SVGLengthUnit.PERCENTAGE)
+        svg.root?.height = SVGLength(100F, SVGLengthUnit.PERCENTAGE)
         svg.setContainerSize(size.width, size.height)
-        svg.render(drawContext.canvas.nativeCanvas)
+        svg.render(drawContext.canvas.skiaCanvas)
     }
 }
