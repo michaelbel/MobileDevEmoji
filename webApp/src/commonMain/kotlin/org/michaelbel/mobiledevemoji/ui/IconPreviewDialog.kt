@@ -19,11 +19,17 @@ import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.produceState
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.painter.BitmapPainter
+import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.input.pointer.PointerIcon
 import androidx.compose.ui.input.pointer.pointerHoverIcon
 import androidx.compose.ui.text.AnnotatedString
@@ -35,21 +41,31 @@ import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.painterResource
 import org.michaelbel.mobiledevemoji.data.Emoji
+import org.michaelbel.mobiledevemoji.ktx.emojiPainter
 import org.michaelbel.mobiledevemoji.ui.theme.CloseIconRes
+
+data class IconPreviewDialogState(
+    val emoji: Emoji,
+    val thumbnail: ImageBitmap,
+    val query: String,
+    val onDismissRequest: () -> Unit
+)
 
 @Composable
 fun IconPreviewDialog(
-    emoji: Emoji,
-    query: String,
-    onDismissRequest: () -> Unit,
-    modifier: Modifier
+    state: IconPreviewDialogState,
+    modifier: Modifier = Modifier
 ) {
+    val fallback = remember(state.thumbnail) { BitmapPainter(state.thumbnail) }
+    val painter by produceState<Painter>(fallback, state.emoji.path) {
+        value = state.emoji.path.emojiPainter() ?: fallback
+    }
     val sheetState = rememberBottomSheetState(
         initialValue = SheetValue.Hidden,
         enabledValues = setOf(SheetValue.Hidden, SheetValue.Expanded),
         confirmValueChange = { sheetValue ->
             if (sheetValue == SheetValue.Hidden) {
-                onDismissRequest()
+                state.onDismissRequest()
             }
             true
         }
@@ -61,8 +77,8 @@ fun IconPreviewDialog(
     }
 
     val annotatedName = run {
-        val name = emoji.emojiResponse.name
-        val q = query.trim()
+        val name = state.emoji.emojiResponse.name
+        val q = state.query.trim()
         when {
             q.isEmpty() -> AnnotatedString(name)
             else -> {
@@ -88,7 +104,7 @@ fun IconPreviewDialog(
     }
 
     ModalBottomSheet(
-        onDismissRequest = onDismissRequest,
+        onDismissRequest = state.onDismissRequest,
         sheetState = sheetState,
         containerColor = MaterialTheme.colorScheme.surface
     ) {
@@ -112,7 +128,7 @@ fun IconPreviewDialog(
                         .size(300.dp)
                 ) {
                     SvgIcon(
-                        painter = emoji.painter,
+                        painter = painter,
                         modifier = Modifier.size(300.dp)
                     )
                 }
