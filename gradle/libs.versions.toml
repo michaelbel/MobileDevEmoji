@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-kotlinx-serialization = "1.11.0"
+kotlinx-serialization = "1.13.0"
 compose = "1.13.0"
 compose-material3 = "1.13.0"
 ktor = "3.6.0"
