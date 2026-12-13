@@ -1,0 +1,117 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1828_1080)">
+<path d="M76 0H24C10.7452 0 0 10.7452 0 24V76C0 89.2548 10.7452 100 24 100H76C89.2548 100 100 89.2548 100 76V24C100 10.7452 89.2548 0 76 0Z" fill="url(#paint0_linear_1828_1080)"/>
+<path d="M49.9998 5.89038C74.3609 5.89038 94.1095 25.639 94.1095 50.0001C94.1095 74.3612 74.3609 94.1097 49.9998 94.1097C25.6387 94.1097 5.89014 74.3612 5.89014 50.0001C5.89014 25.639 25.6387 5.89038 49.9998 5.89038Z" fill="url(#paint1_radial_1828_1080)"/>
+<path d="M50 7C73.7482 7 93 26.2518 93 50C93 73.7482 73.7482 93 50 93C26.2518 93 7 73.7482 7 50C7 26.2518 26.2518 7 50 7Z" fill="url(#paint2_linear_1828_1080)"/>
+<path d="M50 7C73.7482 7 93 26.2518 93 50C93 73.7482 73.7482 93 50 93C26.2518 93 7 73.7482 7 50C7 26.2518 26.2518 7 50 7Z" fill="url(#paint3_radial_1828_1080)"/>
+<path d="M49.9998 50L19.5942 19.5944C27.3754 11.8132 38.1257 7 49.9998 7C73.748 7 92.9998 26.2518 92.9998 50H49.9998Z" fill="url(#paint4_linear_1828_1080)"/>
+<path d="M49.9998 50L19.5942 19.5944C27.3754 11.8132 38.1257 7 49.9998 7C73.748 7 92.9998 26.2518 92.9998 50H49.9998Z" fill="url(#paint5_linear_1828_1080)"/>
+<path d="M22.2425 18.4419C24.3416 18.4419 26.0432 20.1435 26.0432 22.2425C26.0432 24.3416 24.3416 26.0432 22.2425 26.0432C20.1435 26.0432 18.4419 24.3416 18.4419 22.2425C18.4419 20.1435 20.1435 18.4419 22.2425 18.4419Z" fill="url(#paint6_radial_1828_1080)"/>
+<path d="M50 7C73.7482 7 93 26.2518 93 50C93 73.7482 73.7482 93 50 93C26.2518 93 7 73.7482 7 50C7 26.2518 26.2518 7 50 7Z" fill="url(#paint7_linear_1828_1080)"/>
+<path d="M50.0002 13.9631C69.9027 13.9631 86.0369 30.0973 86.0369 49.9999C86.0369 69.9025 69.9027 86.0367 50.0002 86.0367C30.0976 86.0367 13.9634 69.9025 13.9634 49.9999C13.9634 30.0973 30.0976 13.9631 50.0002 13.9631Z" fill="url(#paint8_linear_1828_1080)"/>
+<path d="M49.9998 14.6013C69.55 14.6013 85.3985 30.4499 85.3985 50C85.3985 69.5502 69.55 85.3987 49.9998 85.3987C30.4496 85.3987 14.6011 69.5502 14.6011 50C14.6011 30.4499 30.4496 14.6013 49.9998 14.6013Z" fill="url(#paint9_linear_1828_1080)"/>
+<path d="M49.9998 14.6013C69.55 14.6013 85.3985 30.4499 85.3985 50C85.3985 69.5502 69.55 85.3987 49.9998 85.3987C30.4496 85.3987 14.6011 69.5502 14.6011 50C14.6011 30.4499 30.4496 14.6013 49.9998 14.6013Z" fill="url(#paint10_radial_1828_1080)"/>
+<path d="M50 34.52C58.5494 34.52 65.48 41.4507 65.48 50C65.48 58.5494 58.5494 65.48 50 65.48C41.4507 65.48 34.52 58.5494 34.52 50C34.52 41.4507 41.4507 34.52 50 34.52Z" fill="url(#paint11_linear_1828_1080)"/>
+<path d="M50.0001 35.158C58.1971 35.158 64.8421 41.8029 64.8421 49.9999C64.8421 58.1969 58.1971 64.8418 50.0001 64.8418C41.8032 64.8418 35.1582 58.1969 35.1582 49.9999C35.1582 41.8029 41.8032 35.158 50.0001 35.158Z" fill="url(#paint12_linear_1828_1080)"/>
+<path d="M50 46.2549C52.0684 46.2549 53.7452 47.9316 53.7452 50C53.7452 52.0684 52.0684 53.7452 50 53.7452C47.9316 53.7452 46.2549 52.0684 46.2549 50C46.2549 47.9316 47.9316 46.2549 50 46.2549Z" fill="url(#paint13_linear_1828_1080)"/>
+<path d="M50 46.8374C51.7466 46.8374 53.1626 48.2533 53.1626 50C53.1626 51.7466 51.7466 53.1626 50 53.1626C48.2533 53.1626 46.8374 51.7466 46.8374 50C46.8374 48.2533 48.2533 46.8374 50 46.8374Z" fill="url(#paint14_radial_1828_1080)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_1828_1080" x1="50" y1="0" x2="50" y2="100" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B3DFFF"/>
+<stop offset="0.015" stop-color="#517FA8"/>
+<stop offset="0.046" stop-color="#40709B"/>
+<stop offset="0.24" stop-color="#39638B"/>
+<stop offset="0.53" stop-color="#2B496B"/>
+<stop offset="0.82" stop-color="#1B2F49"/>
+<stop offset="0.955" stop-color="#17273F"/>
+<stop offset="1" stop-color="#25344B"/>
+</linearGradient>
+<radialGradient id="paint1_radial_1828_1080" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(49.9998 50.0001) scale(44.1097)">
+<stop stop-color="#142A45" stop-opacity="0"/>
+<stop offset="0.97" stop-color="#0E223D" stop-opacity="0.85"/>
+<stop offset="1" stop-color="#0A2039" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint2_linear_1828_1080" x1="28.9161" y1="16.9871" x2="68.0323" y2="87.1742" gradientUnits="userSpaceOnUse">
+<stop stop-color="#DADEFF"/>
+<stop offset="0.34" stop-color="#BCD1F9"/>
+<stop offset="0.74" stop-color="#99BFFA"/>
+<stop offset="1" stop-color="#82BAFB"/>
+</linearGradient>
+<radialGradient id="paint3_radial_1828_1080" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.9806 21.9806) scale(25.8)">
+<stop stop-color="#E8EAFF"/>
+<stop offset="0.46" stop-color="#DBE0FF" stop-opacity="0.83"/>
+<stop offset="1" stop-color="#D8DAFD" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint4_linear_1828_1080" x1="23.9224" y1="22.8129" x2="78.8514" y2="28.0839" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7894B4"/>
+<stop offset="0.25" stop-color="#9BB2D1"/>
+<stop offset="0.55" stop-color="#C7D6E9"/>
+<stop offset="0.79" stop-color="#E4EAFF"/>
+<stop offset="1" stop-color="#D8ECFF"/>
+</linearGradient>
+<linearGradient id="paint5_linear_1828_1080" x1="76.3547" y1="20.3161" x2="76.3547" y2="50" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C2DFFF" stop-opacity="0"/>
+<stop offset="0.75" stop-color="#AACCFB"/>
+<stop offset="1" stop-color="#A5C5FA"/>
+</linearGradient>
+<radialGradient id="paint6_radial_1828_1080" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.9807 21.9807) scale(25.8)">
+<stop stop-color="#E8EAFF"/>
+<stop offset="0.46" stop-color="#DBE0FF" stop-opacity="0.83"/>
+<stop offset="1" stop-color="#D8DAFD" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint7_linear_1828_1080" x1="50" y1="7" x2="50" y2="93" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.85"/>
+<stop offset="0.015" stop-color="white" stop-opacity="0"/>
+<stop offset="0.982" stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="#C5FFFF"/>
+</linearGradient>
+<linearGradient id="paint8_linear_1828_1080" x1="48.8905" y1="13.9354" x2="48.8905" y2="86.0644" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FAFCFF"/>
+<stop offset="0.1" stop-color="#829FC1"/>
+<stop offset="0.34" stop-color="#283F61"/>
+<stop offset="0.73" stop-color="#20314E"/>
+<stop offset="1" stop-color="#BBDEFF"/>
+</linearGradient>
+<linearGradient id="paint9_linear_1828_1080" x1="30.0256" y1="17.542" x2="58.8772" y2="85.5097" gradientUnits="userSpaceOnUse">
+<stop stop-color="#59799F"/>
+<stop offset="0.42" stop-color="#506C92"/>
+<stop offset="0.86" stop-color="#405476"/>
+<stop offset="1" stop-color="#394B70"/>
+</linearGradient>
+<radialGradient id="paint10_radial_1828_1080" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(49.9998 50) scale(35.3987)">
+<stop stop-color="#0E2040" stop-opacity="0"/>
+<stop offset="0.96" stop-color="#132D4B" stop-opacity="0"/>
+<stop offset="1" stop-color="#132D4B" stop-opacity="0.28"/>
+</radialGradient>
+<linearGradient id="paint11_linear_1828_1080" x1="48.8903" y1="34.4645" x2="48.8903" y2="65.5355" gradientUnits="userSpaceOnUse">
+<stop stop-color="#769AC2"/>
+<stop offset="0.23" stop-color="#2D4D71"/>
+<stop offset="0.65" stop-color="#233B5D"/>
+<stop offset="1" stop-color="#627FA2"/>
+</linearGradient>
+<linearGradient id="paint12_linear_1828_1080" x1="48.8905" y1="35.158" x2="48.8905" y2="64.8418" gradientUnits="userSpaceOnUse">
+<stop stop-color="#BDE9FF"/>
+<stop offset="0.035" stop-color="#739BC6"/>
+<stop offset="0.13" stop-color="#688DB8"/>
+<stop offset="0.87" stop-color="#698CB7"/>
+<stop offset="0.965" stop-color="#7CA1CC"/>
+<stop offset="1" stop-color="#BADFFF"/>
+</linearGradient>
+<linearGradient id="paint13_linear_1828_1080" x1="48.8904" y1="46.2549" x2="48.8904" y2="53.7452" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CEF5FF"/>
+<stop offset="0.16" stop-color="#91B9DD"/>
+<stop offset="0.5" stop-color="#507199"/>
+<stop offset="0.9" stop-color="#9BC7E7"/>
+<stop offset="1" stop-color="#ABDBFF"/>
+</linearGradient>
+<radialGradient id="paint14_radial_1828_1080" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(50 50) scale(3.16258)">
+<stop stop-color="#315072"/>
+<stop offset="0.75" stop-color="#29476B"/>
+<stop offset="1" stop-color="#112D4A"/>
+</radialGradient>
+<clipPath id="clip0_1828_1080">
+<rect width="100" height="100" fill="white"/>
+</clipPath>
+</defs>
+</svg>

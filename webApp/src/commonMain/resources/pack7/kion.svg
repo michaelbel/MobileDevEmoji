@@ -1,0 +1,16 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1829_1265)">
+<path d="M76 0H24C10.7452 0 0 10.7452 0 24V76C0 89.2548 10.7452 100 24 100H76C89.2548 100 100 89.2548 100 76V24C100 10.7452 89.2548 0 76 0Z" fill="url(#paint0_radial_1829_1265)"/>
+<path d="M7 40.9473H12.6488V48.1894L17.32 40.9473H23.5482L17.3562 49.8913L23.6568 59.0525H16.9579L12.6488 52.1725V59.0525H7V40.9473ZM24.5259 40.9473H30.1747V51.2311L35.6425 40.9473H42.088V59.0525H36.4029V48.8412L31.0076 59.0525H24.5259V40.9473ZM44.1158 40.9473H73.1204V59.0525H44.1158V40.9473ZM50.1267 46.5961V53.4037H67.1457V46.5961H50.1267ZM75.1844 40.9473H80.8695V47.3203H87.2425V40.9473H93V59.0525H87.2425V52.7519H80.8695V59.0525H75.1844V40.9473Z" fill="white"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_1829_1265" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(96.875) scale(110)">
+<stop stop-color="#E6002E"/>
+<stop offset="0.57" stop-color="#9C0A62"/>
+<stop offset="1" stop-color="#5716A0"/>
+</radialGradient>
+<clipPath id="clip0_1829_1265">
+<rect width="100" height="100" fill="white"/>
+</clipPath>
+</defs>
+</svg>

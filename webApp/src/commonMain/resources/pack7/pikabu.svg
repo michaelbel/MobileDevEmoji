@@ -1,0 +1,29 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1842_757)">
+<path d="M76 0H24C10.7452 0 0 10.7452 0 24V76C0 89.2548 10.7452 100 24 100H76C89.2548 100 100 89.2548 100 76V24C100 10.7452 89.2548 0 76 0Z" fill="#7CBC4D"/>
+<path d="M17.7215 39.2407C15.981 46.2027 15.3165 57.5952 17.0253 64.2407C18.576 70.2534 23.4177 74.6838 29.7468 78.7977C36.076 82.9116 43.3544 85.4433 50 84.8103C58.8608 84.1774 65.5063 78.4812 74.3671 70.5698L70.8861 43.9876L17.7215 39.2407Z" fill="url(#paint0_radial_1842_757)"/>
+<path d="M21.5188 22.152C29.7466 15.5064 42.4049 15.5064 53.7973 18.9874C64.5568 22.152 73.1011 29.4305 79.4302 37.3419C87.3416 47.152 89.5568 61.0761 83.2277 67.4052C77.215 73.7343 62.9745 71.5191 48.734 64.8735C35.7593 58.8609 23.4175 48.7343 18.6707 41.1393C15.5061 36.0761 14.8732 27.2153 21.5188 22.152Z" fill="url(#paint1_radial_1842_757)"/>
+<path d="M47.1518 19.9368C51.2657 15.19 60.7594 18.0381 67.405 22.4685C74.367 26.8989 77.848 34.4938 75.6328 38.6077C73.1012 43.3546 63.291 41.7723 55.3797 37.0254C48.4176 32.9115 41.7721 25.0001 47.1518 19.9368Z" fill="url(#paint2_radial_1842_757)"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_1842_757" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(50 62.0255) scale(33.8608 33.8608)">
+<stop stop-color="#EB8549"/>
+<stop offset="0.54" stop-color="#DB683D"/>
+<stop offset="1" stop-color="#C55132"/>
+</radialGradient>
+<radialGradient id="paint1_radial_1842_757" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(69.3036 45.2533) scale(54.4304 54.4304)">
+<stop stop-color="#FFEB97"/>
+<stop offset="0.26" stop-color="#FFDA88"/>
+<stop offset="0.65" stop-color="#F8B05F"/>
+<stop offset="1" stop-color="#F09343"/>
+</radialGradient>
+<radialGradient id="paint2_radial_1842_757" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(67.7214 28.4811) scale(21.519 21.519)">
+<stop stop-color="#E87946"/>
+<stop offset="0.38" stop-color="#DE6840"/>
+<stop offset="1" stop-color="#C05031"/>
+</radialGradient>
+<clipPath id="clip0_1842_757">
+<rect width="100" height="100" fill="white"/>
+</clipPath>
+</defs>
+</svg>

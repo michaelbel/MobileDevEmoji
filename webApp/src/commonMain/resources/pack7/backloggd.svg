@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+<defs></defs>
+<g transform="scale(.3125)">
+<rect x="0" y="0" width="320" height="320" rx="76.8" fill="#13151a" opacity="1"/>
+<g transform="translate(160 160) scale(2.36) translate(-64 -65)">
+<path d="M30.85 13.85 H62 C84 13.85 95.15 23 95.15 38 C95.15 46 90 52 84.3 55 C92 57 97.15 64 97.15 74 C97.15 89 85 98.15 64 98.15 H30.85Z M52 30V49H62C70 49 74 46 74 39.5S70 30 62 30Z M52 62V82H64C72 82 76 79 76 72S72 62 64 62Z" fill="#000000" opacity="1"/>
+<path d="M32 15 H62 C84 15 94 23 94 38 C94 46 90 52 82 55 C92 57 96 64 96 74 C96 89 85 97 64 97 H32Z M52 30V49H62C70 49 74 46 74 39.5S70 30 62 30Z M52 62V82H64C72 82 76 79 76 72S72 62 64 62Z" fill="#ffffff" opacity="1"/>
+<rect x="31" y="106" width="66" height="10" rx="2" fill="#000000" opacity="1"/>
+<rect x="32.25" y="107.25" width="63.5" height="7.5" rx="1" fill="#badefc" opacity="1"/></g></g></svg>

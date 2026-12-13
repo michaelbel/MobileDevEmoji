@@ -7274,5 +7274,261 @@
   {
     "id": "ollama",
     "name": "Ollama"
+  },
+  {
+    "id": "android-studio-preview",
+    "name": "Android Studio Preview"
+  },
+  {
+    "id": "android-studio-nightly",
+    "name": "Android Studio Nightly"
+  },
+  {
+    "id": "google-antigravity",
+    "name": "Google Antigravity"
+  },
+  {
+    "id": "google-journal",
+    "name": "Google Journal"
+  },
+  {
+    "id": "google-health",
+    "name": "Google Health"
+  },
+  {
+    "id": "google-find-hub",
+    "name": "Google Find Hub"
+  },
+  {
+    "id": "apple-swiftui",
+    "name": "SwiftUI"
+  },
+  {
+    "id": "apple-testflight",
+    "name": "TestFlight"
+  },
+  {
+    "id": "apple-airdrop",
+    "name": "AirDrop"
+  },
+  {
+    "id": "apple-maps",
+    "name": "Apple Maps"
+  },
+  {
+    "id": "apple-notes",
+    "name": "Apple Notes"
+  },
+  {
+    "id": "apple-photos",
+    "name": "Apple Photos"
+  },
+  {
+    "id": "apple-passwords",
+    "name": "Apple Passwords"
+  },
+  {
+    "id": "apple-news-plus",
+    "name": "Apple News+"
+  },
+  {
+    "id": "apple-health",
+    "name": "Apple Health"
+  },
+  {
+    "id": "apple-fitness",
+    "name": "Apple Fitness"
+  },
+  {
+    "id": "apple-find-my",
+    "name": "Find My"
+  },
+  {
+    "id": "apple-sports",
+    "name": "Apple Sports"
+  },
+  {
+    "id": "apple-games",
+    "name": "Apple Games"
+  },
+  {
+    "id": "apple-arcade",
+    "name": "Apple Arcade"
+  },
+  {
+    "id": "apple-motion",
+    "name": "Motion"
+  },
+  {
+    "id": "apple-compressor",
+    "name": "Compressor"
+  },
+  {
+    "id": "apple-freeform",
+    "name": "Freeform"
+  },
+  {
+    "id": "apple-keynote",
+    "name": "Keynote"
+  },
+  {
+    "id": "apple-imovie",
+    "name": "iMovie"
+  },
+  {
+    "id": "apple-mainstage",
+    "name": "MainStage"
+  },
+  {
+    "id": "apple-pixelmator-pro",
+    "name": "Pixelmator Pro"
+  },
+  {
+    "id": "apple-final-cut-pro",
+    "name": "Final Cut Pro"
+  },
+  {
+    "id": "apple-logic-pro",
+    "name": "Logic Pro"
+  },
+  {
+    "id": "jetbrains-air",
+    "name": "JetBrains Air"
+  },
+  {
+    "id": "jetbrains-ideavim",
+    "name": "IdeaVim"
+  },
+  {
+    "id": "meta-muse",
+    "name": "Meta Muse"
+  },
+  {
+    "id": "instagram-edits",
+    "name": "Edits"
+  },
+  {
+    "id": "starlink",
+    "name": "Starlink"
+  },
+  {
+    "id": "grok-bot",
+    "name": "Grok"
+  },
+  {
+    "id": "yandex-pay",
+    "name": "Yandex Pay"
+  },
+  {
+    "id": "yandex-alice-ai",
+    "name": "Alice AI"
+  },
+  {
+    "id": "yandex-drive",
+    "name": "Yandex Drive"
+  },
+  {
+    "id": "yandex-arenda",
+    "name": "Yandex Arenda"
+  },
+  {
+    "id": "yandex-weather",
+    "name": "Yandex Weather"
+  },
+  {
+    "id": "yandex-home",
+    "name": "Yandex Home"
+  },
+  {
+    "id": "yandex-translate",
+    "name": "Yandex Translate"
+  },
+  {
+    "id": "yandex-calendar",
+    "name": "Yandex Calendar"
+  },
+  {
+    "id": "yandex-telemost",
+    "name": "Yandex Telemost"
+  },
+  {
+    "id": "yandex-shedevrum",
+    "name": "Shedevrum"
+  },
+  {
+    "id": "vk-teams",
+    "name": "VK Teams"
+  },
+  {
+    "id": "vk-messenger",
+    "name": "VK Messenger"
+  },
+  {
+    "id": "vk-dating",
+    "name": "VK Dating"
+  },
+  {
+    "id": "davinci-resolve",
+    "name": "DaVinci Resolve"
+  },
+  {
+    "id": "lovable",
+    "name": "Lovable"
+  },
+  {
+    "id": "wildberries",
+    "name": "Wildberries"
+  },
+  {
+    "id": "notepad-plus-plus",
+    "name": "Notepad++"
+  },
+  {
+    "id": "palm-store",
+    "name": "Palm Store"
+  },
+  {
+    "id": "premier",
+    "name": "PREMIER"
+  },
+  {
+    "id": "okko",
+    "name": "Okko"
+  },
+  {
+    "id": "kion",
+    "name": "KION"
+  },
+  {
+    "id": "start",
+    "name": "START"
+  },
+  {
+    "id": "ivi",
+    "name": "Ivi"
+  },
+  {
+    "id": "pikabu",
+    "name": "Pikabu"
+  },
+  {
+    "id": "twinby",
+    "name": "Twinby"
+  },
+  {
+    "id": "be-real",
+    "name": "BeReal"
+  },
+  {
+    "id": "pure",
+    "name": "Pure"
+  },
+  {
+    "id": "backloggd",
+    "name": "Backloggd"
+  },
+  {
+    "id": "zcode",
+    "name": "ZCode"
   }
 ]
