@@ -30,6 +30,7 @@ import kotlinx.coroutines.delay
 import org.jetbrains.compose.resources.painterResource
 import org.michaelbel.mobiledevemoji.ktx.isMobileBrowser
 import org.michaelbel.mobiledevemoji.ui.theme.ClearRes
+import kotlin.time.Duration.Companion.milliseconds
 
 @Composable
 fun SearchWidget(
@@ -84,7 +85,7 @@ fun SearchWidget(
     }
 
     LaunchedEffect(Unit) {
-        delay(200)
+        delay(200.milliseconds)
         focusRequester.requestFocus()
     }
 }
