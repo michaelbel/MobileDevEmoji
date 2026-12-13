@@ -4,6 +4,7 @@ import com.codingfeline.buildkonfig.compiler.FieldSpec
 import org.jetbrains.kotlin.gradle.ExperimentalKotlinGradlePluginApi
 import org.jetbrains.kotlin.gradle.ExperimentalWasmDsl
 import org.jetbrains.kotlin.gradle.targets.js.webpack.KotlinWebpackConfig
+import org.jetbrains.kotlin.gradle.tasks.IncrementalSyncTask
 import java.util.Properties
 
 private val ghToken: String by lazy {
@@ -90,6 +91,10 @@ buildkonfig {
     defaultConfigs {
         buildConfigField(FieldSpec.Type.STRING, "GH_TOKEN", ghToken)
     }
+}
+
+tasks.named<IncrementalSyncTask>("jsProductionExecutableCompileSync") {
+    destinationDirectory.set(destinationDirectory.get().resolveSibling("kotlin-production"))
 }
 
 tasks.named("jsBrowserDevelopmentRun") {
