@@ -42,7 +42,7 @@ jobs:
       DIST_HUMAN: ${{ steps.size.outputs.human }}
     steps:
       - name: checkout
-        uses: actions/checkout@v6.0.2
+        uses: actions/checkout@v7.0.1
 
       - name: setup jdk
         uses: actions/setup-java@v5.2.0
