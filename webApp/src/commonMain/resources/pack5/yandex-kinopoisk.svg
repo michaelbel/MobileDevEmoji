@@ -1,10 +1,17 @@
 <svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="100" height="100" rx="24" fill="black"/>
-<path d="M85 15L33.42 42.609L60.2999 15H45.4L27.1 40.401V15H15V85H27.1V59.6402L45.4 85H60.2999L34.118 58.2588L85 85V71.9998L38.592 53.3822L85 56.5001V43.5L38.886 46.498L85 28V15Z" fill="url(#paint0_radial_877_2)"/>
+<g clip-path="url(#clip0_1821_363)">
+<path d="M76 0H24C10.7452 0 0 10.7452 0 24V76C0 89.2548 10.7452 100 24 100H76C89.2548 100 100 89.2548 100 76V24C100 10.7452 89.2548 0 76 0Z" fill="black"/>
+<path d="M30.0938 15H42.1875V40.625L60.625 15H75.625L48.4375 42.8125L98.4688 15.5625C99.4688 18.1875 100 21.0313 100 24V28.25L54.0625 46.7188L100 43.625V56.75L54.0625 53.5938L100 72.0938V76C100 79.1562 99.375 82.1875 98.3125 84.9062L49.0625 58.5938L75.625 85.3125H60.625L42.1875 59.8438V85.3125H30.0938V15Z" fill="url(#paint0_radial_1821_363)"/>
+</g>
 <defs>
-<radialGradient id="paint0_radial_877_2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(15 15) rotate(45) scale(98.9952)">
-<stop offset="0.5" stop-color="#FF5500"/>
-<stop offset="1" stop-color="#BBFF00"/>
+<radialGradient id="paint0_radial_1821_363" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(34.6875 30.9375) scale(73.4375)">
+<stop stop-color="#FF5500"/>
+<stop offset="0.53" stop-color="#FF5500"/>
+<stop offset="0.76" stop-color="#E4AA00"/>
+<stop offset="1" stop-color="#CAFF00"/>
 </radialGradient>
+<clipPath id="clip0_1821_363">
+<rect width="100" height="100" fill="white"/>
+</clipPath>
 </defs>
 </svg>

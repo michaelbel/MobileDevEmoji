@@ -4955,8 +4955,8 @@
     ]
   },
   {
-    "id": "google-notebooklm",
-    "name": "Google NotebookLM",
+    "id": "google-notebook",
+    "name": "Google Notebook",
     "filters": [
       "google",
       "ai"
