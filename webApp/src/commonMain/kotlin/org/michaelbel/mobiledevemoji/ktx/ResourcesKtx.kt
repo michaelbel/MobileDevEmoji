@@ -14,7 +14,7 @@ suspend fun String.decodeJsonToString(): String {
 suspend fun String.emojiPainter(): Painter? {
     return try {
         readResourceBytes(this).svgPainter
-    } catch (e: Exception) {
+    } catch (_: Exception) {
         null
     }
 }
