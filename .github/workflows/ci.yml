@@ -51,7 +51,7 @@ jobs:
           java-version: '21'
 
       - name: setup gradle cache
-        uses: gradle/actions/setup-gradle@v6.1.0
+        uses: gradle/actions/setup-gradle@v6.5.0
 
       - name: build with token
         if: ${{ github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.fork == false) }}
