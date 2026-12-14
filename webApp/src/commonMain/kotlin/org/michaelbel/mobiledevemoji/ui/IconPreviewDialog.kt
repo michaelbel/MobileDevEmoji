@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -133,14 +134,16 @@ fun IconPreviewDialog(
                     )
                 }
 
-                Text(
-                    text = annotatedName,
-                    modifier = Modifier.padding(start = 16.dp, end = 16.dp, bottom = 48.dp),
-                    style = MaterialTheme.typography.headlineMedium.copy(
-                        color = MaterialTheme.colorScheme.onBackground,
-                        textAlign = TextAlign.Center
+                SelectionContainer {
+                    Text(
+                        text = annotatedName,
+                        modifier = Modifier.padding(start = 16.dp, end = 16.dp, bottom = 48.dp),
+                        style = MaterialTheme.typography.headlineMedium.copy(
+                            color = MaterialTheme.colorScheme.onBackground,
+                            textAlign = TextAlign.Center
+                        )
                     )
-                )
+                }
             }
 
             IconButton(
