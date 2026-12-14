@@ -7480,10 +7480,6 @@
     "name": "Wildberries"
   },
   {
-    "id": "notepad-plus-plus",
-    "name": "Notepad++"
-  },
-  {
     "id": "palm-store",
     "name": "Palm Store"
   },
@@ -7530,5 +7526,9 @@
   {
     "id": "zcode",
     "name": "ZCode"
+  },
+  {
+    "id": "pangram",
+    "name": "Pangram"
   }
 ]
