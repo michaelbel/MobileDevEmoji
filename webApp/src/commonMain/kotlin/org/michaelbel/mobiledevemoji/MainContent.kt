@@ -28,24 +28,25 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
-import kotlinx.coroutines.launch
+import io.ktor.http.formUrlEncode
 import kotlinx.serialization.json.Json
 import org.michaelbel.mobiledevemoji.data.APP_NAME
 import org.michaelbel.mobiledevemoji.data.ActionMode
 import org.michaelbel.mobiledevemoji.data.Emoji
 import org.michaelbel.mobiledevemoji.data.EmojiPack
 import org.michaelbel.mobiledevemoji.data.EmojiResponse
+import org.michaelbel.mobiledevemoji.data.GITHUB_URL
 import org.michaelbel.mobiledevemoji.data.TELEGRAM_PACK_1
 import org.michaelbel.mobiledevemoji.data.TELEGRAM_PACK_2
 import org.michaelbel.mobiledevemoji.data.TELEGRAM_PACK_3
@@ -63,7 +64,6 @@ import org.michaelbel.mobiledevemoji.data.pack5
 import org.michaelbel.mobiledevemoji.data.pack6
 import org.michaelbel.mobiledevemoji.data.pack7
 import org.michaelbel.mobiledevemoji.data.searchBy
-import org.michaelbel.mobiledevemoji.issue.NetworkClient
 import org.michaelbel.mobiledevemoji.ktx.decodeJsonToString
 import org.michaelbel.mobiledevemoji.ktx.isMobileBrowser
 import org.michaelbel.mobiledevemoji.svg.ThumbnailLoader
@@ -102,10 +102,7 @@ fun MainContent() {
     }
 
     val json = remember { Json { ignoreUnknownKeys = true } }
-    val scope = rememberCoroutineScope()
-
-    val submittedQueries = remember { mutableStateListOf<String>() }
-    val alreadySubmitted = searchQuery.trim().isNotEmpty() && submittedQueries.any { it.equals(searchQuery.trim(), ignoreCase = true) }
+    val uriHandler = LocalUriHandler.current
 
     LaunchedEffect(Unit) {
         val responses = json.decodeFromString<List<EmojiResponse>>("icons.json".decodeJsonToString())
@@ -298,43 +295,27 @@ fun MainContent() {
                         style = MaterialTheme.typography.titleMedium.copy(color = MaterialTheme.colorScheme.onBackground)
                     )
 
-                    when {
-                        alreadySubmitted -> {
+                    if (searchQuery.isNotBlank()) {
+                        Button(
+                            onClick = {
+                                val query = searchQuery.trim()
+                                val parameters = listOf(
+                                    "title" to "Добавить новое эмодзи: $query",
+                                    "body" to "Добавить эмодзи «$query».\nОтправлено из приложения."
+                                ).formUrlEncode()
+                                uriHandler.openUri("$GITHUB_URL/issues/new?$parameters")
+                            },
+                            modifier = Modifier
+                                .padding(top = 16.dp)
+                                .wrapContentSize()
+                        ) {
                             Text(
                                 text = buildAnnotatedString {
-                                    append("Запрос на добавление ")
+                                    append("Предложить добавить ")
                                     withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(searchQuery.trim()) }
-                                    append(" отправлен.\nМаксимальная благодарочка")
-                                },
-                                modifier = Modifier.padding(top = 16.dp),
-                                textAlign = TextAlign.Center,
-                                style = MaterialTheme.typography.bodyMedium.copy(color = MaterialTheme.colorScheme.onBackground)
+                                    append(" на GitHub")
+                                }
                             )
-                        }
-                        else -> {
-                            Button(
-                                onClick = {
-                                    scope.launch {
-                                        try {
-                                            NetworkClient.createIssue(searchQuery.trim())
-                                        } catch (e: Throwable) {
-                                            e.printStackTrace()
-                                        } finally {
-                                            submittedQueries.add(searchQuery.trim())
-                                        }
-                                    }
-                                },
-                                modifier = Modifier
-                                    .padding(top = 16.dp)
-                                    .wrapContentSize()
-                            ) {
-                                Text(
-                                    text = buildAnnotatedString {
-                                        append("Предложить добавить ")
-                                        withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(searchQuery.trim()) }
-                                    }
-                                )
-                            }
                         }
                     }
                 }

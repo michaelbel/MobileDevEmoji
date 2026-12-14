@@ -18,8 +18,6 @@ env:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 jobs:
   job-common:
@@ -35,11 +33,8 @@ jobs:
           echo "SHORT_SHA=$SHORT_SHA" >> $GITHUB_OUTPUT
 
   build-web:
-    name: Build Kotlin/Wasm
+    name: Build Kotlin/JS
     runs-on: ubuntu-latest
-    outputs:
-      DIST_BYTES: ${{ steps.size.outputs.bytes }}
-      DIST_HUMAN: ${{ steps.size.outputs.human }}
     steps:
       - name: checkout
         uses: actions/checkout@v7.0.1
@@ -53,15 +48,8 @@ jobs:
       - name: setup gradle cache
         uses: gradle/actions/setup-gradle@v6.5.0
 
-      - name: build with token
-        if: ${{ github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.fork == false) }}
-        env:
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+      - name: build web distribution
         run: ./gradlew :webApp:jsBrowserDistribution
-
-      - name: build without token (fork PR)
-        if: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.fork == true }}
-        run: ./gradlew :webApp:jsBrowserDistribution -PALLOW_EMPTY_GH_TOKEN=true
 
       - name: fix permissions
         run: chmod -R 0755 webApp/build/dist/js/productionExecutable/
@@ -73,7 +61,11 @@ jobs:
 
   deploy:
     name: Deploy to GitHub Pages
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: [build-web, job-common]
+    permissions:
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
     environment:
       name: github-pages
