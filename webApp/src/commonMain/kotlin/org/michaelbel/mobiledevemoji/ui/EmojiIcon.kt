@@ -36,7 +36,8 @@ data class EmojiIconState(
 @Composable
 fun EmojiIcon(
     state: EmojiIconState,
-    loader: ThumbnailLoader
+    loader: ThumbnailLoader,
+    modifier: Modifier = Modifier
 ) {
     val path = state.emoji.path
     var thumbnail by remember(path, state.sizePx, loader) {
@@ -49,15 +50,15 @@ fun EmojiIcon(
     }
 
     val interactions = if (state.mobile) null else remember { MutableInteractionSource() }
-    val modifier = when (interactions) {
-        null -> Modifier.aspectRatio(1F)
+    val iconModifier = when (interactions) {
+        null -> modifier.aspectRatio(1F)
         else -> {
             val hovered by interactions.collectIsHoveredAsState()
             val scale by animateFloatAsState(
                 targetValue = if (hovered || state.selected) 1.04F else 1F,
                 animationSpec = tween(durationMillis = 100, easing = LinearEasing)
             )
-            Modifier
+            modifier
                 .aspectRatio(1F)
                 .graphicsLayer {
                     scaleX = scale
@@ -71,14 +72,14 @@ fun EmojiIcon(
     when (val bitmap = thumbnail) {
         null -> {
             Box(
-                modifier = if (state.mobile) modifier else modifier.background(Color.DarkGray)
+                modifier = if (state.mobile) iconModifier else iconModifier.background(Color.DarkGray)
             )
         }
         else -> {
             Image(
                 bitmap = bitmap,
                 contentDescription = null,
-                modifier = modifier.clickable(
+                modifier = iconModifier.clickable(
                     interactionSource = interactions,
                     indication = null,
                     onClick = { state.onClick(state.emoji, bitmap) }

@@ -14,12 +14,9 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.layout.wrapContentSize
-import androidx.compose.foundation.lazy.grid.GridCells
-import androidx.compose.foundation.lazy.grid.GridItemSpan
-import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
-import androidx.compose.foundation.lazy.grid.items
-import androidx.compose.foundation.lazy.grid.rememberLazyGridState
+import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.layout.LazyLayoutCacheWindow
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
@@ -222,7 +219,9 @@ fun MainContent() {
                 .fillMaxSize(),
             contentAlignment = Alignment.Center
         ) {
-            val iconSize = (maxWidth - 32.dp - 8.dp * (COLUMNS - 1)) / COLUMNS
+            val packsPerRow = if (!mobile && maxWidth >= 1200.dp) 2 else 1
+            val packWidth = (maxWidth - 32.dp - 32.dp * (packsPerRow - 1)) / packsPerRow
+            val iconSize = (packWidth - 8.dp * (COLUMNS - 1)) / COLUMNS
             val sizePx = with(LocalDensity.current) { iconSize.roundToPx().coerceAtLeast(1) }
             val rowHeight = iconSize + 8.dp
             val cacheWindow = remember(rowHeight) {
@@ -231,65 +230,93 @@ fun MainContent() {
                     behind = rowHeight
                 )
             }
-            val gridState = rememberLazyGridState()
+            val listState = rememberLazyListState()
 
             key(collapsedPacks.toList(), filteredPacks) {
-                LazyVerticalGrid(
-                    columns = GridCells.Fixed(count = COLUMNS),
+                LazyColumn(
                     modifier = Modifier.fillMaxSize(),
-                    state = gridState,
+                    state = listState,
                     contentPadding = PaddingValues(16.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
                     cacheWindow = cacheWindow
                 ) {
-                    for ([index, pack] in filteredPacks.withIndex()) {
-                        val expanded = pack.url !in collapsedPacks
+                    for ([index, group] in filteredPacks.chunked(packsPerRow).withIndex()) {
                         if (index > 0) {
                             item(
-                                span = { GridItemSpan(maxLineSpan) },
                                 contentType = "packSpacing"
                             ) {
                                 Spacer(Modifier.height(24.dp))
                             }
                         }
                         stickyHeader(
-                            key = pack.url,
+                            key = group.first().url,
                             contentType = "header"
                         ) {
-                            PackHeader(
-                                packName = pack.name,
-                                packUrl = pack.url,
-                                expanded = expanded,
-                                onClick = {
-                                    if (expanded) collapsedPacks.add(pack.url) else collapsedPacks.remove(pack.url)
-                                },
-                                modifier = Modifier.background(MaterialTheme.colorScheme.background)
-                            )
+                            Row(
+                                modifier = Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background),
+                                horizontalArrangement = Arrangement.spacedBy(32.dp)
+                            ) {
+                                for (pack in group) {
+                                    val expanded = pack.url !in collapsedPacks
+                                    PackHeader(
+                                        packName = pack.name,
+                                        packUrl = pack.url,
+                                        expanded = expanded,
+                                        onClick = {
+                                            if (expanded) collapsedPacks.add(pack.url) else collapsedPacks.remove(pack.url)
+                                        },
+                                        modifier = Modifier.weight(1F)
+                                    )
+                                }
+                                if (group.size < packsPerRow) {
+                                    Spacer(Modifier.weight(1F))
+                                }
+                            }
                         }
-                        if (expanded) {
-                            items(
-                                items = pack.icons,
-                                key = { it.emojiResponse.id },
-                                contentType = { "icon" }
-                            ) { emoji ->
-                                EmojiIcon(
-                                    state = EmojiIconState(
-                                        emoji = emoji,
-                                        sizePx = sizePx,
-                                        mobile = mobile,
-                                        selected = emoji.emojiResponse.id == preview?.emoji?.emojiResponse?.id,
-                                        onClick = { selected, bitmap ->
-                                            preview = IconPreviewDialogState(
-                                                emoji = selected,
-                                                thumbnail = bitmap,
-                                                query = searchQuery,
-                                                onDismissRequest = { preview = null }
-                                            )
+                        val visibleIcons = group.map { pack -> if (pack.url in collapsedPacks) emptyList() else pack.icons }
+                        val longestPack = visibleIcons.maxBy { it.size }
+                        items(
+                            count = (longestPack.size + COLUMNS - 1) / COLUMNS,
+                            key = { longestPack[it * COLUMNS].emojiResponse.id },
+                            contentType = { "iconRow" }
+                        ) { row ->
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.spacedBy(32.dp)
+                            ) {
+                                repeat(packsPerRow) { packIndex ->
+                                    val icons = visibleIcons.getOrNull(packIndex).orEmpty()
+                                    Row(
+                                        modifier = Modifier.weight(1F),
+                                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                    ) {
+                                        repeat(COLUMNS) { column ->
+                                            val emoji = icons.getOrNull(row * COLUMNS + column)
+                                            if (emoji == null) {
+                                                Spacer(Modifier.weight(1F))
+                                            } else {
+                                                EmojiIcon(
+                                                    state = EmojiIconState(
+                                                        emoji = emoji,
+                                                        sizePx = sizePx,
+                                                        mobile = mobile,
+                                                        selected = emoji.emojiResponse.id == preview?.emoji?.emojiResponse?.id,
+                                                        onClick = { selected, bitmap ->
+                                                            preview = IconPreviewDialogState(
+                                                                emoji = selected,
+                                                                thumbnail = bitmap,
+                                                                query = searchQuery,
+                                                                onDismissRequest = { preview = null }
+                                                            )
+                                                        }
+                                                    ),
+                                                    loader = loader,
+                                                    modifier = Modifier.weight(1F)
+                                                )
+                                            }
                                         }
-                                    ),
-                                    loader = loader
-                                )
+                                    }
+                                }
                             }
                         }
                     }
