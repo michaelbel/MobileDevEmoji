@@ -12,7 +12,6 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.layout.wrapContentSize
 import androidx.compose.foundation.lazy.grid.GridCells
@@ -223,11 +222,9 @@ fun MainContent() {
                 .fillMaxSize(),
             contentAlignment = Alignment.Center
         ) {
-            val spacing = if (mobile) 8.dp else 0.dp
-            val gridModifier = if (mobile) Modifier.fillMaxSize() else Modifier.width(888.dp).fillMaxHeight()
-            val iconSize = if (mobile) (maxWidth - 32.dp - spacing * (COLUMNS - 1)) / COLUMNS else 100.dp
+            val iconSize = (maxWidth - 32.dp - 8.dp * (COLUMNS - 1)) / COLUMNS
             val sizePx = with(LocalDensity.current) { iconSize.roundToPx().coerceAtLeast(1) }
-            val rowHeight = if (mobile) iconSize + spacing else 108.dp
+            val rowHeight = iconSize + 8.dp
             val cacheWindow = remember(rowHeight) {
                 LazyLayoutCacheWindow(
                     ahead = rowHeight * 2,
@@ -239,11 +236,11 @@ fun MainContent() {
             key(collapsedPacks.toList(), filteredPacks) {
                 LazyVerticalGrid(
                     columns = GridCells.Fixed(count = COLUMNS),
-                    modifier = gridModifier,
+                    modifier = Modifier.fillMaxSize(),
                     state = gridState,
                     contentPadding = PaddingValues(16.dp),
-                    verticalArrangement = Arrangement.spacedBy(spacing),
-                    horizontalArrangement = Arrangement.spacedBy(spacing),
+                    verticalArrangement = Arrangement.spacedBy(8.dp),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
                     cacheWindow = cacheWindow
                 ) {
                     for ([index, pack] in filteredPacks.withIndex()) {
@@ -253,7 +250,7 @@ fun MainContent() {
                                 span = { GridItemSpan(maxLineSpan) },
                                 contentType = "packSpacing"
                             ) {
-                                Spacer(Modifier.height(32.dp - spacing))
+                                Spacer(Modifier.height(24.dp))
                             }
                         }
                         stickyHeader(
@@ -309,7 +306,9 @@ fun MainContent() {
                         text = "Ничего не нашлось",
                         modifier = Modifier.fillMaxWidth().wrapContentHeight(),
                         textAlign = TextAlign.Center,
-                        style = MaterialTheme.typography.titleMedium.copy(color = MaterialTheme.colorScheme.onBackground)
+                        style = MaterialTheme.typography.titleMedium.copy(
+                            color = MaterialTheme.colorScheme.onBackground
+                        )
                     )
 
                     if (searchQuery.isNotBlank()) {

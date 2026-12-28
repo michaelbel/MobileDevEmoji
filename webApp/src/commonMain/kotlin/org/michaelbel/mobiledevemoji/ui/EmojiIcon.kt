@@ -10,9 +10,6 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsHoveredAsState
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.aspectRatio
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -25,7 +22,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.unit.dp
 import org.michaelbel.mobiledevemoji.data.Emoji
 import org.michaelbel.mobiledevemoji.svg.ThumbnailLoader
 
@@ -62,20 +58,17 @@ fun EmojiIcon(
                 animationSpec = tween(durationMillis = 100, easing = LinearEasing)
             )
             Modifier
-                .wrapContentWidth()
-                .padding(vertical = 4.dp)
-                .size(100.dp)
+                .aspectRatio(1F)
                 .graphicsLayer {
                     scaleX = scale
                     scaleY = scale
-                    shape = RoundedCornerShape(24.dp)
+                    shape = RoundedCornerShape(percent = 24)
                     clip = true
                 }
         }
     }
 
-    val bitmap = thumbnail
-    when (bitmap) {
+    when (val bitmap = thumbnail) {
         null -> {
             Box(
                 modifier = if (state.mobile) modifier else modifier.background(Color.DarkGray)
