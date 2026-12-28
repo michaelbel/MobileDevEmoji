@@ -26,12 +26,12 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
-import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.SpanStyle
@@ -89,7 +89,6 @@ fun MainContent() {
     var packs by remember { mutableStateOf<List<EmojiPack>>(emptyList()) }
     var filtersList by remember { mutableStateOf<List<String>>(emptyList()) }
     var preview by remember { mutableStateOf<IconPreviewDialogState?>(null) }
-    val collapsedPacks = remember { mutableStateListOf<String>() }
 
     var currentActionMode: ActionMode by remember { mutableStateOf(ActionMode.None) }
     var selectedFilter by remember { mutableStateOf("") }
@@ -232,7 +231,7 @@ fun MainContent() {
             }
             val listState = rememberLazyListState()
 
-            key(collapsedPacks.toList(), filteredPacks) {
+            key(filteredPacks) {
                 LazyColumn(
                     modifier = Modifier.fillMaxSize(),
                     state = listState,
@@ -253,18 +252,16 @@ fun MainContent() {
                             contentType = "header"
                         ) {
                             Row(
-                                modifier = Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background),
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .background(MaterialTheme.colorScheme.background)
+                                    .pointerInput(Unit) {},
                                 horizontalArrangement = Arrangement.spacedBy(32.dp)
                             ) {
                                 for (pack in group) {
-                                    val expanded = pack.url !in collapsedPacks
                                     PackHeader(
                                         packName = pack.name,
                                         packUrl = pack.url,
-                                        expanded = expanded,
-                                        onClick = {
-                                            if (expanded) collapsedPacks.add(pack.url) else collapsedPacks.remove(pack.url)
-                                        },
                                         modifier = Modifier.weight(1F)
                                     )
                                 }
@@ -273,11 +270,10 @@ fun MainContent() {
                                 }
                             }
                         }
-                        val visibleIcons = group.map { pack -> if (pack.url in collapsedPacks) emptyList() else pack.icons }
-                        val longestPack = visibleIcons.maxBy { it.size }
+                        val longestPack = group.maxBy { it.icons.size }
                         items(
-                            count = (longestPack.size + COLUMNS - 1) / COLUMNS,
-                            key = { longestPack[it * COLUMNS].emojiResponse.id },
+                            count = (longestPack.icons.size + COLUMNS - 1) / COLUMNS,
+                            key = { longestPack.icons[it * COLUMNS].emojiResponse.id },
                             contentType = { "iconRow" }
                         ) { row ->
                             Row(
@@ -285,7 +281,7 @@ fun MainContent() {
                                 horizontalArrangement = Arrangement.spacedBy(32.dp)
                             ) {
                                 repeat(packsPerRow) { packIndex ->
-                                    val icons = visibleIcons.getOrNull(packIndex).orEmpty()
+                                    val icons = group.getOrNull(packIndex)?.icons.orEmpty()
                                     Row(
                                         modifier = Modifier.weight(1F),
                                         horizontalArrangement = Arrangement.spacedBy(8.dp)
