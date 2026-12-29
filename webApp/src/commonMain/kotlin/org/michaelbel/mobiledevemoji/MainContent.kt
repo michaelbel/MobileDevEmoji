@@ -108,37 +108,37 @@ fun MainContent() {
         }
         packs = listOf(
             EmojiPack(
-                name = "Pack 1",
+                name = "DEV EMOJI 1",
                 url = TELEGRAM_PACK_1,
                 icons = icons.pack1
             ),
             EmojiPack(
-                name = "Pack 2",
+                name = "DEV EMOJI 2",
                 url = TELEGRAM_PACK_2,
                 icons = icons.pack2
             ),
             EmojiPack(
-                name = "Pack 3",
+                name = "DEV EMOJI 3",
                 url = TELEGRAM_PACK_3,
                 icons = icons.pack3
             ),
             EmojiPack(
-                name = "Pack 4",
+                name = "DEV EMOJI 4",
                 url = TELEGRAM_PACK_4,
                 icons = icons.pack4
             ),
             EmojiPack(
-                name = "Pack 5",
+                name = "DEV EMOJI 5",
                 url = TELEGRAM_PACK_5,
                 icons = icons.pack5
             ),
             EmojiPack(
-                name = "Pack 6",
+                name = "DEV EMOJI 6",
                 url = TELEGRAM_PACK_6,
                 icons = icons.pack6
             ),
             EmojiPack(
-                name = "Pack 7",
+                name = "DEV EMOJI 7",
                 url = TELEGRAM_PACK_7,
                 icons = icons.pack7
             )
