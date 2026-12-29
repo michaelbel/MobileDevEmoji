@@ -84,7 +84,7 @@ fun SearchWidget(
                 )
                 .focusRequester(focusRequester),
             leadingIcon = {
-                SearchIcon(onClick = { focusRequester.requestFocus() })
+                SearchIcon()
             },
             trailingIcon = {
                 AnimatedContent(
