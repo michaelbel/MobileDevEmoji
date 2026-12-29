@@ -1,17 +1,15 @@
 package org.michaelbel.mobiledevemoji
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.plus
 import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.layout.wrapContentSize
 import androidx.compose.foundation.lazy.LazyColumn
@@ -21,7 +19,6 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -31,18 +28,17 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import io.ktor.http.formUrlEncode
 import kotlinx.serialization.json.Json
-import org.michaelbel.mobiledevemoji.data.APP_NAME
 import org.michaelbel.mobiledevemoji.data.Emoji
 import org.michaelbel.mobiledevemoji.data.EmojiPack
 import org.michaelbel.mobiledevemoji.data.EmojiResponse
@@ -72,9 +68,6 @@ import org.michaelbel.mobiledevemoji.ui.IconPreviewDialog
 import org.michaelbel.mobiledevemoji.ui.IconPreviewDialogState
 import org.michaelbel.mobiledevemoji.ui.PackHeader
 import org.michaelbel.mobiledevemoji.ui.SearchWidget
-import org.michaelbel.mobiledevemoji.ui.topbar.GithubIcon
-import org.michaelbel.mobiledevemoji.ui.topbar.SearchIcon
-import org.michaelbel.mobiledevemoji.ui.topbar.TelegramIcon
 
 private const val COLUMNS = 8
 
@@ -85,8 +78,10 @@ fun MainContent() {
     var packs by remember { mutableStateOf<List<EmojiPack>>(emptyList()) }
     var preview by remember { mutableStateOf<IconPreviewDialogState?>(null) }
 
-    var isSearchVisible by remember { mutableStateOf(false) }
-    var searchQuery by remember { mutableStateOf("") }
+    var searchHints by remember { mutableStateOf<List<String>>(emptyList()) }
+    var searchValue by remember { mutableStateOf(TextFieldValue()) }
+    val searchQuery = searchValue.text
+    val listState = rememberLazyListState()
 
     val filteredPacks = remember(packs, searchQuery) {
         val query = searchQuery.trim()
@@ -100,6 +95,10 @@ fun MainContent() {
 
     LaunchedEffect(Unit) {
         val responses = json.decodeFromString<List<EmojiResponse>>("icons.json".decodeJsonToString())
+        searchHints = responses.flatMap { it.filters.orEmpty() }
+            .map { it.trim() }
+            .filter { it.isNotEmpty() }
+            .distinct()
         val icons = responses.mapIndexed { index, response ->
             Emoji(
                 emojiResponse = response,
@@ -148,48 +147,20 @@ fun MainContent() {
     Scaffold(
         modifier = Modifier.fillMaxSize(),
         topBar = {
-            Column {
-                TopAppBar(
-                    title = {
-                        Text(
-                            text = APP_NAME
-                        )
-                    },
-                    actions = {
-                        Row(
-                            modifier = Modifier
-                                .padding(8.dp)
-                                .fillMaxHeight(),
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            SearchIcon(
-                                onClick = {
-                                    isSearchVisible = !isSearchVisible
-                                    if (!isSearchVisible) {
-                                        searchQuery = ""
-                                    }
-                                }
-                            )
-                            GithubIcon()
-                            TelegramIcon()
-                        }
+            SearchWidget(
+                query = searchValue,
+                hints = searchHints,
+                onQueryChanged = { value ->
+                    if (value.text != searchValue.text) {
+                        listState.requestScrollToItem(0)
                     }
-                )
-                if (isSearchVisible) {
-                    SearchWidget(
-                        query = searchQuery,
-                        onQueryChanged = { query ->
-                            searchQuery = query
-                        }
-                    )
+                    searchValue = value
                 }
-            }
+            )
         }
     ) { innerPadding ->
         BoxWithConstraints(
-            modifier = Modifier
-                .padding(innerPadding)
-                .fillMaxSize(),
+            modifier = Modifier.fillMaxSize(),
             contentAlignment = Alignment.Center
         ) {
             val packsPerRow = if (!mobile && maxWidth >= 1200.dp) 2 else 1
@@ -203,33 +174,22 @@ fun MainContent() {
                     behind = rowHeight
                 )
             }
-            val listState = rememberLazyListState()
 
             key(filteredPacks) {
                 LazyColumn(
                     modifier = Modifier.fillMaxSize(),
                     state = listState,
-                    contentPadding = PaddingValues(16.dp),
+                    contentPadding = innerPadding + PaddingValues(start = 16.dp, end = 16.dp, bottom = 16.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp),
                     cacheWindow = cacheWindow
                 ) {
-                    for ([index, group] in filteredPacks.chunked(packsPerRow).withIndex()) {
-                        if (index > 0) {
-                            item(
-                                contentType = "packSpacing"
-                            ) {
-                                Spacer(Modifier.height(24.dp))
-                            }
-                        }
-                        stickyHeader(
+                    for (group in filteredPacks.chunked(packsPerRow)) {
+                        item(
                             key = group.first().url,
                             contentType = "header"
                         ) {
                             Row(
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .background(MaterialTheme.colorScheme.background)
-                                    .pointerInput(Unit) {},
+                                modifier = Modifier.fillMaxWidth(),
                                 horizontalArrangement = Arrangement.spacedBy(32.dp)
                             ) {
                                 for (pack in group) {
@@ -295,7 +255,7 @@ fun MainContent() {
 
             if (packs.isNotEmpty() && filteredPacks.isEmpty()) {
                 Column(
-                    modifier = Modifier.fillMaxWidth(),
+                    modifier = Modifier.padding(innerPadding).fillMaxWidth(),
                     verticalArrangement = Arrangement.Center,
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
