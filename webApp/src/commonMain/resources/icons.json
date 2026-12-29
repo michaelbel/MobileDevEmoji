@@ -4,7 +4,8 @@
     "name": "Android",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -12,7 +13,8 @@
     "name": "Android",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -20,7 +22,8 @@
     "name": "Android",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -29,7 +32,8 @@
     "filters": [
       "google",
       "android",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
@@ -37,7 +41,8 @@
     "name": "Android Jetpack",
     "filters": [
       "google",
-      "android"
+      "android",
+      "library"
     ]
   },
   {
@@ -45,7 +50,10 @@
     "name": "Jetpack Compose",
     "filters": [
       "google",
-      "android"
+      "android",
+      "framework",
+      "kotlin",
+      "programming"
     ]
   },
   {
@@ -62,7 +70,9 @@
     "name": "Flutter",
     "filters": [
       "google",
-      "android"
+      "android",
+      "framework",
+      "programming"
     ]
   },
   {
@@ -79,28 +89,34 @@
     "id": "google-firebase",
     "name": "Google Firebase",
     "filters": [
-      "google"
+      "google",
+      "cloud"
     ]
   },
   {
     "id": "google-play-console",
     "name": "Google Play Console",
     "filters": [
-      "google"
+      "google",
+      "store",
+      "android"
     ]
   },
   {
     "id": "google-play",
     "name": "Google Play",
     "filters": [
-      "google"
+      "google",
+      "store",
+      "android"
     ]
   },
   {
     "id": "google",
     "name": "Google",
     "filters": [
-      "google"
+      "google",
+      "search"
     ]
   },
   {
@@ -131,7 +147,8 @@
     "id": "google-drive",
     "name": "Google Drive",
     "filters": [
-      "google"
+      "google",
+      "storage"
     ]
   },
   {
@@ -147,14 +164,17 @@
     "name": "Google Meet",
     "filters": [
       "google",
-      "messenger"
+      "messenger",
+      "video"
     ]
   },
   {
     "id": "google-podcasts",
     "name": "Google Podcasts",
     "filters": [
-      "google"
+      "google",
+      "podcast",
+      "audio"
     ]
   },
   {
@@ -178,7 +198,8 @@
     "name": "Android 5 Lollipop",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -186,7 +207,8 @@
     "name": "Android 6 Marshmallow",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -194,7 +216,8 @@
     "name": "Android 7 Nougat",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -202,7 +225,8 @@
     "name": "Android 8 Oreo",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -210,7 +234,8 @@
     "name": "Android 9 Pie",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -218,7 +243,8 @@
     "name": "Android 10 Q",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -226,7 +252,8 @@
     "name": "Android 11 Red Velvet Cake",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -234,7 +261,8 @@
     "name": "Android 12 Snow Cone",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -242,7 +270,8 @@
     "name": "Android 13 Tiramisu",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -250,7 +279,8 @@
     "name": "Android 14 Upside Down Cake",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -258,7 +288,8 @@
     "name": "Android 15 Vanilla Ice Cream",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
@@ -291,7 +322,8 @@
     "id": "google-mlkit",
     "name": "Google ML Kit",
     "filters": [
-      "google"
+      "google",
+      "ai"
     ]
   },
   {
@@ -306,196 +338,228 @@
     "id": "google-tensorflow",
     "name": "Google TensorFlow",
     "filters": [
-      "google"
+      "google",
+      "ai"
     ]
   },
   {
     "id": "google-wearos",
     "name": "Google WearOS",
     "filters": [
-      "google"
+      "google",
+      "wearable",
+      "android"
     ]
   },
   {
     "id": "google-assistant",
     "name": "Google Assistant",
     "filters": [
-      "google"
+      "google",
+      "ai"
     ]
   },
   {
     "id": "google-angular",
     "name": "Angular",
     "filters": [
-      "google"
+      "google",
+      "web",
+      "framework",
+      "javascript",
+      "programming"
     ]
   },
   {
     "id": "google-home",
     "name": "Google Home",
     "filters": [
-      "google"
+      "google",
+      "iot"
     ]
   },
   {
     "id": "google-cloud",
     "name": "Google Cloud",
     "filters": [
-      "google"
+      "google",
+      "cloud"
     ]
   },
   {
     "id": "google-docs-editors",
     "name": "Google Docs Editors",
     "filters": [
-      "google"
+      "google",
+      "office"
     ]
   },
   {
     "id": "google-docs",
     "name": "Google Docs",
     "filters": [
-      "google"
+      "google",
+      "office"
     ]
   },
   {
     "id": "google-sheets",
     "name": "Google Sheets",
     "filters": [
-      "google"
+      "google",
+      "office"
     ]
   },
   {
     "id": "google-slides",
     "name": "Google Slides",
     "filters": [
-      "google"
+      "google",
+      "office"
     ]
   },
   {
     "id": "google-forms",
     "name": "Google Forms",
     "filters": [
-      "google"
+      "google",
+      "office"
     ]
   },
   {
     "id": "google-palm",
     "name": "Google Palm",
     "filters": [
-      "google"
+      "google",
+      "ai"
     ]
   },
   {
     "id": "google-news",
     "name": "Google News",
     "filters": [
-      "google"
+      "google",
+      "news"
     ]
   },
   {
     "id": "google-fonts",
     "name": "Google Fonts",
     "filters": [
-      "google"
+      "google",
+      "design"
     ]
   },
   {
     "id": "google-travel",
     "name": "Google Travel",
     "filters": [
-      "google"
+      "google",
+      "travel"
     ]
   },
   {
     "id": "google-family-link",
     "name": "Google Family Link",
     "filters": [
-      "google"
+      "google",
+      "security"
     ]
   },
   {
     "id": "google-play-pass",
     "name": "Google Play Pass",
     "filters": [
-      "google"
+      "google",
+      "gaming"
     ]
   },
   {
     "id": "google-classroom",
     "name": "Google Classroom",
     "filters": [
-      "google"
+      "google",
+      "education"
     ]
   },
   {
     "id": "google-street-view",
     "name": "Google Street View",
     "filters": [
-      "google"
+      "google",
+      "maps"
     ]
   },
   {
     "id": "google-authenticator",
     "name": "Google Authenticator",
     "filters": [
-      "google"
+      "google",
+      "security"
     ]
   },
   {
     "id": "google-fi-wireless",
     "name": "Google Fi Eireless",
     "filters": [
-      "google"
+      "google",
+      "telecom"
     ]
   },
   {
     "id": "google-files",
     "name": "Google Files",
     "filters": [
-      "google"
+      "google",
+      "storage"
     ]
   },
   {
     "id": "google-messages",
     "name": "Google Messages",
     "filters": [
-      "google"
+      "google",
+      "messenger"
     ]
   },
   {
     "id": "google-currents",
     "name": "Google Currents",
     "filters": [
-      "google"
+      "google",
+      "social"
     ]
   },
   {
     "id": "google-identity-platform",
     "name": "Google Identity Platform",
     "filters": [
-      "google"
+      "google",
+      "security"
     ]
   },
   {
     "id": "google-developers",
     "name": "Google Developers",
     "filters": [
-      "google"
+      "google",
+      "programming"
     ]
   },
   {
     "id": "google-shopping",
     "name": "Google Shopping",
     "filters": [
-      "google"
+      "google",
+      "shopping"
     ]
   },
   {
     "id": "jetbrains",
     "name": "JetBrains",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "programming"
     ]
   },
   {
@@ -503,7 +567,8 @@
     "name": "JetBrains IntelliJ IDEA",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
@@ -511,7 +576,8 @@
     "name": "JetBrains Fleet",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "editor"
     ]
   },
   {
@@ -520,7 +586,8 @@
     "filters": [
       "jetbrains",
       "programming",
-      "language"
+      "language",
+      "kotlin"
     ]
   },
   {
@@ -529,91 +596,111 @@
     "filters": [
       "jetbrains",
       "programming",
-      "language"
+      "language",
+      "kotlin"
     ]
   },
   {
     "id": "jetbrains-kotlin-multiplatform-1",
     "name": "Kotlin Multiplatform",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "framework",
+      "kotlin",
+      "programming"
     ]
   },
   {
     "id": "jetbrains-kotlin-multiplatform-2",
     "name": "Kotlin Multiplatform",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "framework",
+      "kotlin",
+      "programming"
     ]
   },
   {
     "id": "jetbrains-ktor",
     "name": "Ktor",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "framework",
+      "kotlin",
+      "programming"
     ]
   },
   {
     "id": "apple",
     "name": "Apple",
     "filters": [
-      "apple"
+      "apple",
+      "hardware"
     ]
   },
   {
     "id": "apple-ios",
     "name": "iOS",
     "filters": [
-      "apple"
+      "apple",
+      "os"
     ]
   },
   {
     "id": "apple-ipados",
     "name": "iPadOS",
     "filters": [
-      "apple"
+      "apple",
+      "os"
     ]
   },
   {
     "id": "apple-macos",
     "name": "macOS",
     "filters": [
-      "apple"
+      "apple",
+      "os"
     ]
   },
   {
     "id": "apple-watchos",
     "name": "watchOS",
     "filters": [
-      "apple"
+      "apple",
+      "os"
     ]
   },
   {
     "id": "apple-tvos",
     "name": "tvOS",
     "filters": [
-      "apple"
+      "apple",
+      "os"
     ]
   },
   {
     "id": "apple-visionos",
     "name": "visionOS",
     "filters": [
-      "apple"
+      "apple",
+      "os"
     ]
   },
   {
     "id": "apple-tv",
     "name": "Apple TV",
     "filters": [
-      "apple"
+      "apple",
+      "video"
     ]
   },
   {
     "id": "apple-appstore",
     "name": "AppStore",
     "filters": [
-      "apple"
+      "apple",
+      "store",
+      "ios"
     ]
   },
   {
@@ -622,7 +709,8 @@
     "filters": [
       "apple",
       "programming",
-      "language"
+      "language",
+      "ios"
     ]
   },
   {
@@ -630,28 +718,34 @@
     "name": "Xcode",
     "filters": [
       "apple",
-      "ide"
+      "ide",
+      "ios",
+      "programming"
     ]
   },
   {
     "id": "apple-metal",
     "name": "Apple Metal",
     "filters": [
-      "apple"
+      "apple",
+      "graphics"
     ]
   },
   {
     "id": "apple-cocoapods",
     "name": "Cocoapods",
     "filters": [
-      "apple"
+      "apple",
+      "packages",
+      "ios"
     ]
   },
   {
     "id": "apple-terminal",
     "name": "Terminal",
     "filters": [
-      "apple"
+      "apple",
+      "terminal"
     ]
   },
   {
@@ -666,35 +760,42 @@
     "id": "apple-podcasts",
     "name": "Apple Podcasts",
     "filters": [
-      "apple"
+      "apple",
+      "podcast",
+      "audio"
     ]
   },
   {
     "id": "apple-home-kit",
     "name": "Apple HomeKit",
     "filters": [
-      "apple"
+      "apple",
+      "iot"
     ]
   },
   {
     "id": "microsoft",
     "name": "Microsoft",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "software"
     ]
   },
   {
     "id": "microsoft-windows",
     "name": "Windows",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "os"
     ]
   },
   {
     "id": "microsoft-net",
     "name": ".NET Framework",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "framework",
+      "programming"
     ]
   },
   {
@@ -702,7 +803,8 @@
     "name": "Visual Studio",
     "filters": [
       "microsoft",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
@@ -710,7 +812,8 @@
     "name": "Visual Studio Code",
     "filters": [
       "microsoft",
-      "ide"
+      "ide",
+      "editor"
     ]
   },
   {
@@ -727,7 +830,10 @@
     "name": "GitHub",
     "filters": [
       "microsoft",
-      "github"
+      "github",
+      "vcs",
+      "git",
+      "programming"
     ]
   },
   {
@@ -735,14 +841,16 @@
     "name": "Microsoft Copilot",
     "filters": [
       "microsoft",
-      "github"
+      "github",
+      "ai"
     ]
   },
   {
     "id": "microsoft-onedrive",
     "name": "Microsoft OneDrive",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "storage"
     ]
   },
   {
@@ -766,28 +874,33 @@
     "name": "Microsoft Teams",
     "filters": [
       "microsoft",
-      "messenger"
+      "messenger",
+      "collaboration"
     ]
   },
   {
     "id": "microsoft-xbox",
     "name": "Xbox",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "gaming"
     ]
   },
   {
     "id": "microsoft-xamarin",
     "name": "Xamarin",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "framework",
+      "programming"
     ]
   },
   {
     "id": "meta",
     "name": "Meta",
     "filters": [
-      "meta"
+      "meta",
+      "social"
     ]
   },
   {
@@ -836,14 +949,18 @@
     "id": "meta-react",
     "name": "React",
     "filters": [
-      "meta"
+      "meta",
+      "framework",
+      "javascript",
+      "programming"
     ]
   },
   {
     "id": "yandex",
     "name": "Yandex",
     "filters": [
-      "yandex"
+      "yandex",
+      "search"
     ]
   },
   {
@@ -858,21 +975,25 @@
     "id": "yandex-alisa",
     "name": "Yandex Alise",
     "filters": [
-      "yandex"
+      "yandex",
+      "ai"
     ]
   },
   {
     "id": "yandex-disk",
     "name": "Yandex Disk",
     "filters": [
-      "yandex"
+      "yandex",
+      "storage"
     ]
   },
   {
     "id": "yandex-music",
     "name": "Yandex Music",
     "filters": [
-      "yandex"
+      "yandex",
+      "music",
+      "audio"
     ]
   },
   {
@@ -905,21 +1026,26 @@
     "name": "VK Clips",
     "filters": [
       "vk",
-      "social"
+      "social",
+      "video"
     ]
   },
   {
     "id": "vk-music",
     "name": "VK Music",
     "filters": [
-      "vk"
+      "vk",
+      "music",
+      "audio"
     ]
   },
   {
     "id": "vk-rustore",
     "name": "RuStore",
     "filters": [
-      "vk"
+      "vk",
+      "store",
+      "android"
     ]
   },
   {
@@ -927,35 +1053,41 @@
     "name": "Dzen",
     "filters": [
       "vk",
-      "social"
+      "social",
+      "news"
     ]
   },
   {
     "id": "huawei",
     "name": "Huawei",
     "filters": [
-      "huawei"
+      "huawei",
+      "hardware"
     ]
   },
   {
     "id": "huawei-appgallery",
     "name": "Huawei AppGallery",
     "filters": [
-      "huawei"
+      "huawei",
+      "store",
+      "android"
     ]
   },
   {
     "id": "oracle",
     "name": "Oracle",
     "filters": [
-      "oracle"
+      "oracle",
+      "software"
     ]
   },
   {
     "id": "oracle-plsql",
     "name": "Oracle PL/SQL",
     "filters": [
-      "oracle"
+      "oracle",
+      "database"
     ]
   },
   {
@@ -980,35 +1112,42 @@
     "id": "telegraph",
     "name": "Telegraph",
     "filters": [
-      "telegram"
+      "telegram",
+      "publishing"
     ]
   },
   {
     "id": "atlassian-jira",
     "name": "Atlassian Jira",
     "filters": [
-      "atlassian"
+      "atlassian",
+      "productivity"
     ]
   },
   {
     "id": "atlassian-confluence",
     "name": "Atlassian Confluence",
     "filters": [
-      "atlassian"
+      "atlassian",
+      "collaboration"
     ]
   },
   {
     "id": "atlassian-bitbucket",
     "name": "Atlassian Bitbucket",
     "filters": [
-      "atlassian"
+      "atlassian",
+      "vcs",
+      "git",
+      "programming"
     ]
   },
   {
     "id": "atlassian-trello",
     "name": "Atlassian Trello",
     "filters": [
-      "atlassian"
+      "atlassian",
+      "productivity"
     ]
   },
   {
@@ -1030,21 +1169,25 @@
     "id": "openai-chatgpt",
     "name": "ChatGPT",
     "filters": [
-      "ai"
+      "ai",
+      "openai"
     ]
   },
   {
     "id": "openai-sora",
     "name": "OpenAI Sora",
     "filters": [
-      "ai"
+      "ai",
+      "video",
+      "openai"
     ]
   },
   {
     "id": "midjourney",
     "name": "Midjourney",
     "filters": [
-      "ai"
+      "ai",
+      "design"
     ]
   },
   {
@@ -1070,33 +1213,52 @@
   },
   {
     "id": "appbazar",
-    "name": "AppBazar (Apps Store)"
+    "name": "AppBazar (Apps Store)",
+    "filters": [
+      "store",
+      "android"
+    ]
   },
   {
     "id": "onestore",
-    "name": "OneStore (Apps Store)"
+    "name": "OneStore (Apps Store)",
+    "filters": [
+      "store",
+      "android"
+    ]
   },
   {
     "id": "samsung-galaxy-store",
     "name": "Galaxy Store",
     "filters": [
-      "samsung"
+      "samsung",
+      "store",
+      "android"
     ]
   },
   {
     "id": "apptoide",
-    "name": "Aptoide (Apps Store)"
+    "name": "Aptoide (Apps Store)",
+    "filters": [
+      "store",
+      "android"
+    ]
   },
   {
     "id": "fdroid",
-    "name": "F-Droid"
+    "name": "F-Droid",
+    "filters": [
+      "store",
+      "android"
+    ]
   },
   {
     "id": "linkedin",
     "name": "LinkedIn",
     "filters": [
       "microsoft",
-      "social"
+      "social",
+      "jobs"
     ]
   },
   {
@@ -1112,7 +1274,8 @@
     "name": "Slack",
     "filters": [
       "messenger",
-      "social"
+      "social",
+      "collaboration"
     ]
   },
   {
@@ -1127,7 +1290,8 @@
     "name": "TikTok",
     "filters": [
       "social",
-      "bytedance"
+      "bytedance",
+      "video"
     ]
   },
   {
@@ -1139,7 +1303,10 @@
   },
   {
     "id": "medium-1",
-    "name": "Medium"
+    "name": "Medium",
+    "filters": [
+      "publishing"
+    ]
   },
   {
     "id": "kakaotalk",
@@ -1214,25 +1381,35 @@
     "id": "notion",
     "name": "Notion",
     "filters": [
-      "notion"
+      "notion",
+      "productivity"
     ]
   },
   {
     "id": "sublime-text",
     "name": "Sublime Text",
     "filters": [
-      "ide"
+      "ide",
+      "editor"
     ]
   },
   {
     "id": "gitlab",
-    "name": "GitLab"
+    "name": "GitLab",
+    "filters": [
+      "vcs",
+      "ci",
+      "git",
+      "devops",
+      "programming"
+    ]
   },
   {
     "id": "git",
     "name": "Git",
     "filters": [
-      "vcs"
+      "vcs",
+      "programming"
     ]
   },
   {
@@ -1244,11 +1421,18 @@
   },
   {
     "id": "habr",
-    "name": "Habr"
+    "name": "Habr",
+    "filters": [
+      "programming",
+      "news"
+    ]
   },
   {
     "id": "rx",
-    "name": "ReactiveX"
+    "name": "ReactiveX",
+    "filters": [
+      "library"
+    ]
   },
   {
     "id": "realm",
@@ -1261,7 +1445,8 @@
     "id": "zoom",
     "name": "Zoom",
     "filters": [
-      "messenger"
+      "messenger",
+      "video"
     ]
   },
   {
@@ -1275,35 +1460,42 @@
     "id": "stackoverflow",
     "name": "Stack Overflow",
     "filters": [
-      "qa"
+      "qa",
+      "programming"
     ]
   },
   {
     "id": "gradle",
     "name": "Gradle",
     "filters": [
-      "android"
+      "android",
+      "build"
     ]
   },
   {
     "id": "coil",
     "name": "Coil",
     "filters": [
-      "android"
+      "android",
+      "library",
+      "kotlin"
     ]
   },
   {
     "id": "detekt",
     "name": "Detekt",
     "filters": [
-      "android"
+      "android",
+      "qa",
+      "kotlin"
     ]
   },
   {
     "id": "pwa",
     "name": "Progressive Web Apps",
     "filters": [
-      "pwa"
+      "pwa",
+      "web"
     ]
   },
   {
@@ -1401,7 +1593,8 @@
     "id": "motorola",
     "name": "Motorola",
     "filters": [
-      "phone"
+      "phone",
+      "hardware"
     ]
   },
   {
@@ -1416,7 +1609,8 @@
     "id": "samsung-one-ui",
     "name": "Samsung One UI",
     "filters": [
-      "samsung"
+      "samsung",
+      "android"
     ]
   },
   {
@@ -1431,7 +1625,8 @@
     "name": "Sony",
     "filters": [
       "sony",
-      "phone"
+      "phone",
+      "hardware"
     ]
   },
   {
@@ -1592,84 +1787,96 @@
     "id": "amazon",
     "name": "Amazon",
     "filters": [
-      "amazon"
+      "amazon",
+      "shopping"
     ]
   },
   {
     "id": "amazon-web-services",
     "name": "Amazon Web Services",
     "filters": [
-      "amazon"
+      "amazon",
+      "cloud"
     ]
   },
   {
     "id": "amazon-alexa",
     "name": "Amazon Alexa",
     "filters": [
-      "amazon"
+      "amazon",
+      "ai"
     ]
   },
   {
     "id": "linux",
     "name": "Linux",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "linux-ubuntu",
     "name": "Ubuntu (Linux Distribution)",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "linux-debian",
     "name": "Debian (Linux Distribution)",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "wireguard",
     "name": "WireGuard",
     "filters": [
-      "vpn"
+      "vpn",
+      "security"
     ]
   },
   {
     "id": "openvpn",
     "name": "OpenVPN",
     "filters": [
-      "vpn"
+      "vpn",
+      "security"
     ]
   },
   {
     "id": "steam",
     "name": "Steam",
     "filters": [
-      "gaming"
+      "gaming",
+      "store"
     ]
   },
   {
     "id": "unity",
     "name": "Unity (Game Engine)",
     "filters": [
-      "gaming"
+      "gaming",
+      "engine"
     ]
   },
   {
     "id": "unreal-engine",
     "name": "Unreal Engine (Game Engine)",
     "filters": [
-      "gaming"
+      "gaming",
+      "engine"
     ]
   },
   {
     "id": "frostbite",
     "name": "Frostbite",
     "filters": [
-      "gaming"
+      "gaming",
+      "engine"
     ]
   },
   {
@@ -1811,11 +2018,17 @@
   },
   {
     "id": "nvidia",
-    "name": "Nvidia"
+    "name": "Nvidia",
+    "filters": [
+      "semiconductors"
+    ]
   },
   {
     "id": "broadcom",
-    "name": "Broadcom"
+    "name": "Broadcom",
+    "filters": [
+      "semiconductors"
+    ]
   },
   {
     "id": "arm",
@@ -1833,214 +2046,297 @@
   },
   {
     "id": "mediatek",
-    "name": "MediaTek"
+    "name": "MediaTek",
+    "filters": [
+      "semiconductors"
+    ]
   },
   {
     "id": "ibm",
-    "name": "IBM"
+    "name": "IBM",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "asml",
-    "name": "ASML"
+    "name": "ASML",
+    "filters": [
+      "hardware",
+      "semiconductors"
+    ]
   },
   {
     "id": "acer",
-    "name": "Acer"
+    "name": "Acer",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "dell",
-    "name": "Dell"
+    "name": "Dell",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "hp",
-    "name": "HP"
+    "name": "HP",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "canon",
-    "name": "Canon"
+    "name": "Canon",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "jbl",
-    "name": "JBL"
+    "name": "JBL",
+    "filters": [
+      "audio"
+    ]
   },
   {
     "id": "lg",
-    "name": "LG"
+    "name": "LG",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "beats-electronics",
     "name": "Beats Electronics",
     "filters": [
-      "apple"
+      "apple",
+      "audio"
     ]
   },
   {
     "id": "soundcloud",
-    "name": "SoundCloud"
+    "name": "SoundCloud",
+    "filters": [
+      "music",
+      "audio"
+    ]
   },
   {
     "id": "storytel",
-    "name": "Storytel"
+    "name": "Storytel",
+    "filters": [
+      "audio"
+    ]
   },
   {
     "id": "castbox",
-    "name": "Castbox"
+    "name": "Castbox",
+    "filters": [
+      "podcast",
+      "audio"
+    ]
   },
   {
     "id": "spotify",
-    "name": "Spotify"
+    "name": "Spotify",
+    "filters": [
+      "music",
+      "audio"
+    ]
   },
   {
     "id": "deezer",
-    "name": "Deezer"
+    "name": "Deezer",
+    "filters": [
+      "music",
+      "audio"
+    ]
   },
   {
     "id": "behance",
-    "name": "Behance"
+    "name": "Behance",
+    "filters": [
+      "design",
+      "social"
+    ]
   },
   {
     "id": "pinterest",
-    "name": "Pinterest"
+    "name": "Pinterest",
+    "filters": [
+      "design",
+      "social"
+    ]
   },
   {
     "id": "dribbble",
-    "name": "Dribbble"
+    "name": "Dribbble",
+    "filters": [
+      "design",
+      "social"
+    ]
   },
   {
     "id": "canva",
-    "name": "Canva"
+    "name": "Canva",
+    "filters": [
+      "design"
+    ]
   },
   {
     "id": "adobe",
     "name": "Adobe",
     "filters": [
-      "adobe"
+      "adobe",
+      "design"
     ]
   },
   {
     "id": "adobe-acrobat",
     "name": "Adobe Acrobat",
     "filters": [
-      "adobe"
+      "adobe",
+      "office"
     ]
   },
   {
     "id": "adobe-firefly",
     "name": "Adobe Firefly",
     "filters": [
-      "adobe"
+      "adobe",
+      "ai",
+      "design"
     ]
   },
   {
     "id": "adobe-after-effects",
     "name": "Adobe After Effects",
     "filters": [
-      "adobe"
+      "adobe",
+      "video"
     ]
   },
   {
     "id": "adobe-illustrator",
     "name": "Adobe Illustrator",
     "filters": [
-      "adobe"
+      "adobe",
+      "design"
     ]
   },
   {
     "id": "adobe-animate",
     "name": "Adobe Animate",
     "filters": [
-      "adobe"
+      "adobe",
+      "animation"
     ]
   },
   {
     "id": "adobe-aero",
     "name": "Adobe Aero",
     "filters": [
-      "adobe"
+      "adobe",
+      "design"
     ]
   },
   {
     "id": "adobe-audition",
     "name": "Adobe Audition",
     "filters": [
-      "adobe"
+      "adobe",
+      "audio"
     ]
   },
   {
     "id": "adobe-bridge",
     "name": "Adobe Bridge",
     "filters": [
-      "adobe"
+      "adobe",
+      "photography"
     ]
   },
   {
     "id": "adobe-character-animator",
     "name": "Adobe Character Animator",
     "filters": [
-      "adobe"
+      "adobe",
+      "animation"
     ]
   },
   {
     "id": "adobe-dimension",
     "name": "Adobe Dimension",
     "filters": [
-      "adobe"
+      "adobe",
+      "graphics"
     ]
   },
   {
     "id": "adobe-dreamweaver",
     "name": "Adobe Dreamweaver",
     "filters": [
-      "adobe"
+      "adobe",
+      "web"
     ]
   },
   {
     "id": "adobe-indesign",
     "name": "Adobe InDesign",
     "filters": [
-      "adobe"
+      "adobe",
+      "publishing"
     ]
   },
   {
     "id": "adobe-lightroom",
     "name": "Adobe Lightroom",
     "filters": [
-      "adobe"
+      "adobe",
+      "photography"
     ]
   },
   {
     "id": "adobe-fresco",
     "name": "Adobe Fresco",
     "filters": [
-      "adobe"
+      "adobe",
+      "design"
     ]
   },
   {
     "id": "adobe-media-encoder",
     "name": "Adobe Media Encoder",
     "filters": [
-      "adobe"
+      "adobe",
+      "video"
     ]
   },
   {
     "id": "adobe-premiere-pro",
     "name": "Adobe Premiere Pro",
     "filters": [
-      "adobe"
+      "adobe",
+      "video"
     ]
   },
   {
     "id": "adobe-photoshop",
     "name": "Adobe Photoshop",
     "filters": [
-      "adobe"
+      "adobe",
+      "photography"
     ]
   },
   {
     "id": "adobe-pdf",
     "name": "Adobe PDF",
     "filters": [
-      "adobe"
+      "adobe",
+      "office"
     ]
   },
   {
@@ -2093,30 +2389,53 @@
   },
   {
     "id": "django",
-    "name": "Django (Web Framework)"
+    "name": "Django (Web Framework)",
+    "filters": [
+      "framework",
+      "web",
+      "python",
+      "programming"
+    ]
   },
   {
     "id": "vue",
-    "name": "Vue (JavaScript Framework)"
+    "name": "Vue (JavaScript Framework)",
+    "filters": [
+      "framework",
+      "web",
+      "javascript",
+      "programming"
+    ]
   },
   {
     "id": "html5",
-    "name": "HTML5"
+    "name": "HTML5",
+    "filters": [
+      "web"
+    ]
   },
   {
     "id": "css",
-    "name": "CSS"
+    "name": "CSS",
+    "filters": [
+      "web"
+    ]
   },
   {
     "id": "docker",
-    "name": "Docker"
+    "name": "Docker",
+    "filters": [
+      "devops",
+      "containers"
+    ]
   },
   {
     "id": "js",
     "name": "JavaScript (Programming Language)",
     "filters": [
       "programming",
-      "language"
+      "language",
+      "javascript"
     ]
   },
   {
@@ -2124,7 +2443,8 @@
     "name": "TypeScript (Programming Language)",
     "filters": [
       "programming",
-      "language"
+      "language",
+      "javascript"
     ]
   },
   {
@@ -2138,7 +2458,11 @@
   },
   {
     "id": "webassembly",
-    "name": "WebAssembly (Programming Language)"
+    "name": "WebAssembly (Programming Language)",
+    "filters": [
+      "programming",
+      "web"
+    ]
   },
   {
     "id": "delphi",
@@ -2166,19 +2490,35 @@
   },
   {
     "id": "json",
-    "name": "JSON"
+    "name": "JSON",
+    "filters": [
+      "data"
+    ]
   },
   {
     "id": "xml",
-    "name": "XML"
+    "name": "XML",
+    "filters": [
+      "data"
+    ]
   },
   {
     "id": "nodejs",
-    "name": "Node.js (JavaScript Runtime)"
+    "name": "Node.js (JavaScript Runtime)",
+    "filters": [
+      "javascript",
+      "backend"
+    ]
   },
   {
     "id": "nestjs",
-    "name": "NestJS (Framework)"
+    "name": "NestJS (Framework)",
+    "filters": [
+      "framework",
+      "backend",
+      "javascript",
+      "programming"
+    ]
   },
   {
     "id": "gleam",
@@ -2198,178 +2538,279 @@
   },
   {
     "id": "utorrent",
-    "name": "μTorrent"
+    "name": "μTorrent",
+    "filters": [
+      "torrent"
+    ]
   },
   {
     "id": "bittorrent",
-    "name": "BitTorrent"
+    "name": "BitTorrent",
+    "filters": [
+      "torrent"
+    ]
   },
   {
     "id": "wikipedia",
-    "name": "Wikipedia"
+    "name": "Wikipedia",
+    "filters": [
+      "education"
+    ]
   },
   {
     "id": "mit",
-    "name": "The MIT License"
+    "name": "The MIT License",
+    "filters": [
+      "license"
+    ]
   },
   {
     "id": "salesforce",
-    "name": "Salesforce"
+    "name": "Salesforce",
+    "filters": [
+      "business"
+    ]
   },
   {
     "id": "wired",
-    "name": "Wired"
+    "name": "Wired",
+    "filters": [
+      "news"
+    ]
   },
   {
     "id": "dropbox",
-    "name": "Dropbox"
+    "name": "Dropbox",
+    "filters": [
+      "storage"
+    ]
   },
   {
     "id": "rss",
-    "name": "RSS"
+    "name": "RSS",
+    "filters": [
+      "news"
+    ]
   },
   {
     "id": "quora",
     "name": "Quora",
     "filters": [
-      "qa"
+      "qa",
+      "social"
     ]
   },
   {
     "id": "tumblr",
-    "name": "Tumblr"
+    "name": "Tumblr",
+    "filters": [
+      "social",
+      "publishing"
+    ]
   },
   {
     "id": "duckduckgo",
-    "name": "DuckDuckGo"
+    "name": "DuckDuckGo",
+    "filters": [
+      "search"
+    ]
   },
   {
     "id": "blender",
     "name": "Blender",
     "filters": [
-      "design"
+      "design",
+      "graphics"
     ]
   },
   {
     "id": "apache",
     "name": "Apache",
     "filters": [
-      "apache"
+      "apache",
+      "software"
     ]
   },
   {
     "id": "apache-kafka",
     "name": "Apache Kafka",
     "filters": [
-      "apache"
+      "apache",
+      "data"
     ]
   },
   {
     "id": "evernote",
-    "name": "Evernote"
+    "name": "Evernote",
+    "filters": [
+      "productivity"
+    ]
   },
   {
     "id": "upwork",
-    "name": "Upwork"
+    "name": "Upwork",
+    "filters": [
+      "jobs"
+    ]
   },
   {
     "id": "ted",
-    "name": "TED"
+    "name": "TED",
+    "filters": [
+      "education"
+    ]
   },
   {
     "id": "netflix",
     "name": "Netflix",
     "filters": [
-      "video"
+      "video",
+      "streaming"
     ]
   },
   {
     "id": "pornhub",
     "name": "Pornhub",
     "filters": [
-      "video"
+      "video",
+      "streaming"
     ]
   },
   {
     "id": "twitch",
     "name": "Twitch",
     "filters": [
-      "video"
+      "video",
+      "streaming"
     ]
   },
   {
     "id": "rutube",
     "name": "Rutube",
     "filters": [
-      "video"
+      "video",
+      "streaming"
     ]
   },
   {
     "id": "vulkan",
-    "name": "Vulkan"
+    "name": "Vulkan",
+    "filters": [
+      "graphics",
+      "api"
+    ]
   },
   {
     "id": "onlyfans",
-    "name": "OnlyFans"
+    "name": "OnlyFans",
+    "filters": [
+      "social"
+    ]
   },
   {
     "id": "redis",
-    "name": "Redis"
+    "name": "Redis",
+    "filters": [
+      "database"
+    ]
   },
   {
     "id": "rabbitmq",
-    "name": "RabbitMQ"
+    "name": "RabbitMQ",
+    "filters": [
+      "messaging"
+    ]
   },
   {
     "id": "npm",
-    "name": "Npm"
+    "name": "Npm",
+    "filters": [
+      "packages",
+      "javascript"
+    ]
   },
   {
     "id": "raspberry-pi",
-    "name": "Raspberry Pi"
+    "name": "Raspberry Pi",
+    "filters": [
+      "hardware",
+      "iot"
+    ]
   },
   {
     "id": "redux",
-    "name": "Redux (JavaScript Library)"
+    "name": "Redux (JavaScript Library)",
+    "filters": [
+      "javascript"
+    ]
   },
   {
     "id": "drawio",
     "name": "Draw.io",
     "filters": [
-      "uml"
+      "uml",
+      "design"
     ]
   },
   {
     "id": "garmin",
-    "name": "Garmin"
+    "name": "Garmin",
+    "filters": [
+      "wearable"
+    ]
   },
   {
     "id": "parallels",
-    "name": "Parallels"
+    "name": "Parallels",
+    "filters": [
+      "virtualization"
+    ]
   },
   {
     "id": "gnu-bash",
-    "name": "Bash (Unix Shell)"
+    "name": "Bash (Unix Shell)",
+    "filters": [
+      "terminal"
+    ]
   },
   {
     "id": "clickhouse",
-    "name": "ClickHouse"
+    "name": "ClickHouse",
+    "filters": [
+      "database",
+      "sql"
+    ]
   },
   {
     "id": "spring",
-    "name": "Spring Framework"
+    "name": "Spring Framework",
+    "filters": [
+      "framework",
+      "backend",
+      "programming"
+    ]
   },
   {
     "id": "nginx",
-    "name": "Nginx"
+    "name": "Nginx",
+    "filters": [
+      "server"
+    ]
   },
   {
     "id": "rumble",
-    "name": "Rumble"
+    "name": "Rumble",
+    "filters": [
+      "streaming",
+      "video"
+    ]
   },
   {
     "id": "digital-ocean",
-    "name": "DigitalOcean"
+    "name": "DigitalOcean",
+    "filters": [
+      "cloud"
+    ]
   },
   {
     "id": "mysql",
@@ -2406,98 +2847,112 @@
     "id": "microsoft-office",
     "name": "Microsoft Office",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "office"
     ]
   },
   {
     "id": "microsoft-365",
     "name": "Microsoft 365",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "office"
     ]
   },
   {
     "id": "microsoft-word",
     "name": "Microsoft Word",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "office"
     ]
   },
   {
     "id": "microsoft-excel",
     "name": "Microsoft Excel",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "office"
     ]
   },
   {
     "id": "microsoft-powerpoint",
     "name": "Microsoft PowerPoint",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "office"
     ]
   },
   {
     "id": "microsoft-access",
     "name": "Microsoft Access",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "database"
     ]
   },
   {
     "id": "microsoft-onenote",
     "name": "Microsoft OneNote",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "office"
     ]
   },
   {
     "id": "microsoft-outlook",
     "name": "Microsoft Outlook",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "mail"
     ]
   },
   {
     "id": "microsoft-project",
     "name": "Microsoft Project",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "productivity"
     ]
   },
   {
     "id": "microsoft-sharepoint",
     "name": "Microsoft SharePoint",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "collaboration"
     ]
   },
   {
     "id": "microsoft-publisher",
     "name": "Microsoft Publisher",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "publishing"
     ]
   },
   {
     "id": "microsoft-forms",
     "name": "Microsoft Forms",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "office"
     ]
   },
   {
     "id": "microsoft-azure",
     "name": "Microsoft Azure",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "cloud"
     ]
   },
   {
     "id": "microsoft-todo",
     "name": "Microsoft Todo",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "productivity"
     ]
   },
   {
@@ -2539,14 +2994,16 @@
     "id": "jetbrains-2",
     "name": "JetBrains",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "programming"
     ]
   },
   {
     "id": "jetbrains-toolbox",
     "name": "JetBrains Toolbox",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "productivity"
     ]
   },
   {
@@ -2554,7 +3011,8 @@
     "name": "Jetbrains Aqua",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "qa"
     ]
   },
   {
@@ -2562,7 +3020,8 @@
     "name": "Jetbrains CLion",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
@@ -2570,7 +3029,8 @@
     "name": "Jetbrains DataGrip",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "database"
     ]
   },
   {
@@ -2578,7 +3038,8 @@
     "name": "Jetbrains Datalore",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "data"
     ]
   },
   {
@@ -2586,7 +3047,8 @@
     "name": "Jetbrains DataSpell",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "data"
     ]
   },
   {
@@ -2594,7 +3056,8 @@
     "name": "Jetbrains DotCover",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "qa"
     ]
   },
   {
@@ -2602,7 +3065,8 @@
     "name": "Jetbrains DotMemory",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "profiling"
     ]
   },
   {
@@ -2610,7 +3074,8 @@
     "name": "Jetbrains DotPeek",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
@@ -2618,7 +3083,8 @@
     "name": "Jetbrains DotTrace",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "profiling"
     ]
   },
   {
@@ -2626,14 +3092,16 @@
     "name": "Jetbrains GoLand",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
     "id": "jetbrains-hub",
     "name": "Jetbrains Hub",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "collaboration"
     ]
   },
   {
@@ -2641,7 +3109,8 @@
     "name": "Jetbrains PhpStorm",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
@@ -2649,7 +3118,8 @@
     "name": "Jetbrains PyCharm",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
@@ -2657,7 +3127,8 @@
     "name": "Jetbrains Qodana",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "qa"
     ]
   },
   {
@@ -2665,7 +3136,8 @@
     "name": "Jetbrains ReSharper",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
@@ -2673,7 +3145,8 @@
     "name": "Jetbrains ReSharper C++",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
@@ -2681,7 +3154,8 @@
     "name": "Jetbrains Rider",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
@@ -2689,7 +3163,8 @@
     "name": "Jetbrains RiderFlow",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "gaming"
     ]
   },
   {
@@ -2697,7 +3172,8 @@
     "name": "Jetbrains RubyMine",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
@@ -2705,7 +3181,8 @@
     "name": "Jetbrains RustRover",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
@@ -2713,7 +3190,8 @@
     "name": "Jetbrains TeamCity",
     "filters": [
       "jetbrains",
-      "ci"
+      "ci",
+      "devops"
     ]
   },
   {
@@ -2721,92 +3199,127 @@
     "name": "Jetbrains WebStorm",
     "filters": [
       "jetbrains",
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
     "id": "jetbrains-youtrack",
     "name": "Jetbrains YouTrack",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "productivity"
     ]
   },
   {
     "id": "coursera",
-    "name": "Coursera"
+    "name": "Coursera",
+    "filters": [
+      "education"
+    ]
   },
   {
     "id": "udacity",
-    "name": "Udacity"
+    "name": "Udacity",
+    "filters": [
+      "education"
+    ]
   },
   {
     "id": "treehouse",
-    "name": "Treehouse"
+    "name": "Treehouse",
+    "filters": [
+      "education"
+    ]
   },
   {
     "id": "duolingo",
-    "name": "Duolingo"
+    "name": "Duolingo",
+    "filters": [
+      "education"
+    ]
   },
   {
     "id": "udemy",
-    "name": "Udemy"
+    "name": "Udemy",
+    "filters": [
+      "education"
+    ]
   },
   {
     "id": "khan-academy",
-    "name": "Khan Academy"
+    "name": "Khan Academy",
+    "filters": [
+      "education"
+    ]
   },
   {
     "id": "uber",
     "name": "Uber",
     "filters": [
-      "taxi"
+      "taxi",
+      "transport"
     ]
   },
   {
     "id": "lyft",
     "name": "Lyft",
     "filters": [
-      "taxi"
+      "taxi",
+      "transport"
     ]
   },
   {
     "id": "bolt",
     "name": "Bolt",
     "filters": [
-      "taxi"
+      "taxi",
+      "transport"
     ]
   },
   {
     "id": "indeed",
-    "name": "Indeed (Job Search)"
+    "name": "Indeed (Job Search)",
+    "filters": [
+      "jobs"
+    ]
   },
   {
     "id": "hh",
-    "name": "HeadHunter"
+    "name": "HeadHunter",
+    "filters": [
+      "jobs"
+    ]
   },
   {
     "id": "glassdoor",
-    "name": "Glassdoor"
+    "name": "Glassdoor",
+    "filters": [
+      "jobs"
+    ]
   },
   {
     "id": "apple-pay",
     "name": "Apple Pay",
     "filters": [
-      "apple"
+      "apple",
+      "payment"
     ]
   },
   {
     "id": "apple-webkit",
     "name": "Apple WebKit",
     "filters": [
-      "apple"
+      "apple",
+      "browser"
     ]
   },
   {
     "id": "apple-carplay",
     "name": "Apple CarPlay",
     "filters": [
-      "apple"
+      "apple",
+      "transport"
     ]
   },
   {
@@ -2814,14 +3327,17 @@
     "name": "Apple Wallet",
     "filters": [
       "apple",
-      "payment"
+      "payment",
+      "wallet"
     ]
   },
   {
     "id": "apple-pkl",
     "name": "Apple Pkl (Programming Language)",
     "filters": [
-      "apple"
+      "apple",
+      "language",
+      "programming"
     ]
   },
   {
@@ -2836,7 +3352,8 @@
     "id": "google-amp",
     "name": "AMP (Accelerated Mobile Pages)",
     "filters": [
-      "google"
+      "google",
+      "web"
     ]
   },
   {
@@ -2844,14 +3361,16 @@
     "name": "Android Auto",
     "filters": [
       "google",
-      "android"
+      "android",
+      "transport"
     ]
   },
   {
     "id": "google-blogger",
     "name": "Blogger",
     "filters": [
-      "google"
+      "google",
+      "publishing"
     ]
   },
   {
@@ -2875,56 +3394,66 @@
     "name": "Google Wallet",
     "filters": [
       "google",
-      "payment"
+      "payment",
+      "wallet"
     ]
   },
   {
     "id": "google-admob",
     "name": "Google AdMob",
     "filters": [
-      "google"
+      "google",
+      "advertising"
     ]
   },
   {
     "id": "google-youtube-music",
     "name": "YouTube Music",
     "filters": [
-      "google"
+      "google",
+      "music",
+      "audio"
     ]
   },
   {
     "id": "google-webrtc",
     "name": "Google WebRTC",
     "filters": [
-      "google"
+      "google",
+      "video"
     ]
   },
   {
     "id": "google-io",
     "name": "Google I/O",
     "filters": [
-      "google"
+      "google",
+      "conference"
     ]
   },
   {
     "id": "google-web-toolkit",
     "name": "Google Web Toolkit",
     "filters": [
-      "google"
+      "google",
+      "web"
     ]
   },
   {
     "id": "google-kubernetes",
     "name": "Kubernetes",
     "filters": [
-      "google"
+      "google",
+      "containers",
+      "devops"
     ]
   },
   {
     "id": "google-arcore",
     "name": "Google ARCore",
     "filters": [
-      "google"
+      "google",
+      "graphics"
     ]
   },
   {
@@ -2940,140 +3469,161 @@
     "name": "Google Play Games",
     "filters": [
       "google",
-      "android"
+      "android",
+      "gaming"
     ]
   },
   {
     "id": "google-fuchsia",
     "name": "Google Fuchsia",
     "filters": [
-      "google"
+      "google",
+      "os"
     ]
   },
   {
     "id": "google-earth",
     "name": "Google Earth",
     "filters": [
-      "google"
+      "google",
+      "maps"
     ]
   },
   {
     "id": "google-lighthouse",
     "name": "Google Lighthouse",
     "filters": [
-      "google"
+      "google",
+      "qa"
     ]
   },
   {
     "id": "google-domains",
     "name": "Google Domains",
     "filters": [
-      "google"
+      "google",
+      "web"
     ]
   },
   {
     "id": "google-adsense",
     "name": "Google AdSense",
     "filters": [
-      "google"
+      "google",
+      "advertising"
     ]
   },
   {
     "id": "google-ads",
     "name": "Google Ads",
     "filters": [
-      "google"
+      "google",
+      "advertising"
     ]
   },
   {
     "id": "google-tag-manager",
     "name": "Google Tag Manager",
     "filters": [
-      "google"
+      "google",
+      "analytics"
     ]
   },
   {
     "id": "google-optimize",
     "name": "Google Optimize",
     "filters": [
-      "google"
+      "google",
+      "analytics"
     ]
   },
   {
     "id": "google-fit",
     "name": "Google Fit",
     "filters": [
-      "google"
+      "google",
+      "health"
     ]
   },
   {
     "id": "google-marketing-platform",
     "name": "Google Marketing Platform",
     "filters": [
-      "google"
+      "google",
+      "advertising"
     ]
   },
   {
     "id": "google-one",
     "name": "Google One",
     "filters": [
-      "google"
+      "google",
+      "storage"
     ]
   },
   {
     "id": "google-search-console",
     "name": "Google Search Console",
     "filters": [
-      "google"
+      "google",
+      "analytics"
     ]
   },
   {
     "id": "google-arts-culture",
     "name": "Google Arts Culture",
     "filters": [
-      "google"
+      "google",
+      "education"
     ]
   },
   {
     "id": "google-finance",
     "name": "Google Finance",
     "filters": [
-      "google"
+      "google",
+      "finance"
     ]
   },
   {
     "id": "google-analytics",
     "name": "Google Analytics",
     "filters": [
-      "google"
+      "google",
+      "analytics"
     ]
   },
   {
     "id": "google-cloud-code",
     "name": "Google Cloud Code",
     "filters": [
-      "google"
+      "google",
+      "ide",
+      "programming"
     ]
   },
   {
     "id": "microsoft-bing",
     "name": "Microsoft Bing",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "search"
     ]
   },
   {
     "id": "microsoft-paint",
     "name": "Microsoft Paint",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "design"
     ]
   },
   {
     "id": "microsoft-designer",
     "name": "Microsoft Designer",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "design"
     ]
   },
   {
@@ -3087,162 +3637,219 @@
   },
   {
     "id": "recaptcha",
-    "name": "reCAPTCHA"
+    "name": "reCAPTCHA",
+    "filters": [
+      "security",
+      "google"
+    ]
   },
   {
     "id": "hcaptcha",
-    "name": "hCaptcha"
+    "name": "hCaptcha",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "jenkins",
     "name": "Jenkins",
     "filters": [
-      "ci"
+      "ci",
+      "devops"
     ]
   },
   {
     "id": "circleci",
     "name": "CircleCI",
     "filters": [
-      "ci"
+      "ci",
+      "devops"
     ]
   },
   {
     "id": "travis-ci",
     "name": "Travis CI",
     "filters": [
-      "ci"
+      "ci",
+      "devops"
     ]
   },
   {
     "id": "fastlane",
     "name": "Fastlane",
     "filters": [
-      "ci"
+      "ci",
+      "automation"
     ]
   },
   {
     "id": "obsidian",
-    "name": "Obsidian"
+    "name": "Obsidian",
+    "filters": [
+      "productivity"
+    ]
   },
   {
     "id": "coda",
-    "name": "Coda"
+    "name": "Coda",
+    "filters": [
+      "productivity"
+    ]
   },
   {
     "id": "todoist",
-    "name": "Todoist"
+    "name": "Todoist",
+    "filters": [
+      "productivity"
+    ]
   },
   {
     "id": "airtable",
-    "name": "Airtable"
+    "name": "Airtable",
+    "filters": [
+      "database"
+    ]
   },
   {
     "id": "calendly",
     "name": "Calendly",
     "filters": [
-      "calendar"
+      "calendar",
+      "productivity"
     ]
   },
   {
     "id": "zeplin",
-    "name": "Zeplin"
+    "name": "Zeplin",
+    "filters": [
+      "design"
+    ]
   },
   {
     "id": "pitch",
-    "name": "Pitch"
+    "name": "Pitch",
+    "filters": [
+      "office"
+    ]
   },
   {
     "id": "monday",
-    "name": "Monday"
+    "name": "Monday",
+    "filters": [
+      "productivity"
+    ]
   },
   {
     "id": "asana",
-    "name": "Asana"
+    "name": "Asana",
+    "filters": [
+      "productivity"
+    ]
   },
   {
     "id": "hubspot",
-    "name": "HubSpot"
+    "name": "HubSpot",
+    "filters": [
+      "business"
+    ]
   },
   {
     "id": "quip",
-    "name": "Quip"
+    "name": "Quip",
+    "filters": [
+      "collaboration"
+    ]
   },
   {
     "id": "jetbrains-space",
     "name": "JetBrains Space",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "collaboration"
     ]
   },
   {
     "id": "jetbrains-mps",
     "name": "JetBrains MPS",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "programming"
     ]
   },
   {
     "id": "apache-groovy",
     "name": "Apache Groovy",
     "filters": [
-      "apache"
+      "apache",
+      "language",
+      "programming"
     ]
   },
   {
     "id": "apache-tomcat",
     "name": "Apache Tomcat",
     "filters": [
-      "apache"
+      "apache",
+      "server"
     ]
   },
   {
     "id": "apache-netbeans",
     "name": "Apache NetBeans",
     "filters": [
-      "apache"
+      "apache",
+      "ide",
+      "programming"
     ]
   },
   {
     "id": "apache-subversion",
     "name": "Apache Subversion",
     "filters": [
-      "apache"
+      "apache",
+      "vcs",
+      "programming"
     ]
   },
   {
     "id": "apache-mahout",
     "name": "Apache Mahout",
     "filters": [
-      "apache"
+      "apache",
+      "ai"
     ]
   },
   {
     "id": "linux-rocky",
     "name": "Rocky (Linux Distribution)",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "linux-manjaro",
     "name": "Manjaro (Linux Distribution)",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "linux-fedora",
     "name": "Fedora (Linux Distribution)",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "linux-kali",
     "name": "Kali (Linux Distribution)",
     "filters": [
-      "linux"
+      "linux",
+      "os",
+      "security"
     ]
   },
   {
@@ -3347,50 +3954,92 @@
   },
   {
     "id": "neo",
-    "name": "Neo"
-  },
-  {
-    "id": "metamask",
-    "name": "MetaMask",
+    "name": "Neo",
     "filters": [
       "crypto"
     ]
   },
   {
+    "id": "metamask",
+    "name": "MetaMask",
+    "filters": [
+      "crypto",
+      "wallet"
+    ]
+  },
+  {
     "id": "codewars",
-    "name": "Codewars"
+    "name": "Codewars",
+    "filters": [
+      "programming",
+      "education"
+    ]
   },
   {
     "id": "leetcode",
-    "name": "LeetCode"
+    "name": "LeetCode",
+    "filters": [
+      "programming",
+      "education"
+    ]
   },
   {
     "id": "hackerrank",
-    "name": "HackerRank"
+    "name": "HackerRank",
+    "filters": [
+      "programming",
+      "education"
+    ]
   },
   {
     "id": "codechef",
-    "name": "CodeChef"
+    "name": "CodeChef",
+    "filters": [
+      "programming",
+      "education"
+    ]
   },
   {
     "id": "codepen",
-    "name": "CodePen"
+    "name": "CodePen",
+    "filters": [
+      "editor",
+      "web"
+    ]
   },
   {
     "id": "node-red",
-    "name": "Node-RED"
+    "name": "Node-RED",
+    "filters": [
+      "automation"
+    ]
   },
   {
     "id": "nuxt",
-    "name": "Nuxt"
+    "name": "Nuxt",
+    "filters": [
+      "framework",
+      "web",
+      "javascript",
+      "programming"
+    ]
   },
   {
     "id": "tailwind-css",
-    "name": "Tailwind CSS"
+    "name": "Tailwind CSS",
+    "filters": [
+      "web"
+    ]
   },
   {
     "id": "fastify",
-    "name": "Fastify"
+    "name": "Fastify",
+    "filters": [
+      "framework",
+      "backend",
+      "javascript",
+      "programming"
+    ]
   },
   {
     "id": "lua",
@@ -3402,77 +4051,146 @@
   },
   {
     "id": "vitejs",
-    "name": "Vite"
+    "name": "Vite",
+    "filters": [
+      "build",
+      "javascript"
+    ]
   },
   {
     "id": "fuelphp",
-    "name": "FuelPHP"
+    "name": "FuelPHP",
+    "filters": [
+      "framework",
+      "php",
+      "programming"
+    ]
   },
   {
     "id": "yaml",
-    "name": "YAML"
+    "name": "YAML",
+    "filters": [
+      "data"
+    ]
   },
   {
     "id": "cakephp",
-    "name": "CakePHP"
+    "name": "CakePHP",
+    "filters": [
+      "framework",
+      "php",
+      "programming"
+    ]
   },
   {
     "id": "phalcon",
-    "name": "Phalcon"
+    "name": "Phalcon",
+    "filters": [
+      "framework",
+      "php",
+      "programming"
+    ]
   },
   {
     "id": "symfony",
-    "name": "Symfony"
+    "name": "Symfony",
+    "filters": [
+      "framework",
+      "php",
+      "programming"
+    ]
   },
   {
     "id": "laravel",
-    "name": "Laravel"
+    "name": "Laravel",
+    "filters": [
+      "framework",
+      "php",
+      "programming"
+    ]
   },
   {
     "id": "fortran",
-    "name": "Fortran"
+    "name": "Fortran",
+    "filters": [
+      "language",
+      "programming"
+    ]
   },
   {
     "id": "toml",
-    "name": "TOML"
+    "name": "TOML",
+    "filters": [
+      "data"
+    ]
   },
   {
     "id": "haskell",
-    "name": "Haskell"
+    "name": "Haskell",
+    "filters": [
+      "language",
+      "programming"
+    ]
   },
   {
     "id": "clojure",
-    "name": "Clojure"
+    "name": "Clojure",
+    "filters": [
+      "language",
+      "programming"
+    ]
   },
   {
     "id": "material-ui",
-    "name": "Material UI"
+    "name": "Material UI",
+    "filters": [
+      "design",
+      "framework",
+      "programming"
+    ]
   },
   {
     "id": "pytorch",
-    "name": "PyTorch"
+    "name": "PyTorch",
+    "filters": [
+      "ai",
+      "framework",
+      "python",
+      "programming"
+    ]
   },
   {
     "id": "qt",
     "name": "Qt",
     "filters": [
-      "ide"
+      "ide",
+      "framework",
+      "programming"
     ]
   },
   {
     "id": "grpc",
     "name": "gRPC",
     "filters": [
-      "google"
+      "google",
+      "api"
     ]
   },
   {
     "id": "electron",
-    "name": "Electron"
+    "name": "Electron",
+    "filters": [
+      "framework",
+      "programming"
+    ]
   },
   {
     "id": "coffeescript",
-    "name": "CoffeeScript"
+    "name": "CoffeeScript",
+    "filters": [
+      "language",
+      "programming"
+    ]
   },
   {
     "id": "ada",
@@ -3484,7 +4202,13 @@
   },
   {
     "id": "solidjs",
-    "name": "SolidJS"
+    "name": "SolidJS",
+    "filters": [
+      "framework",
+      "web",
+      "javascript",
+      "programming"
+    ]
   },
   {
     "id": "erlang",
@@ -3496,62 +4220,94 @@
   },
   {
     "id": "polymer",
-    "name": "Polymer"
+    "name": "Polymer",
+    "filters": [
+      "web"
+    ]
   },
   {
     "id": "codeigniter",
-    "name": "CodeIgniter"
+    "name": "CodeIgniter",
+    "filters": [
+      "framework",
+      "php",
+      "programming"
+    ]
   },
   {
     "id": "cyanogenmod",
-    "name": "CyanogenMod"
+    "name": "CyanogenMod",
+    "filters": [
+      "android",
+      "os"
+    ]
   },
   {
     "id": "lineageos",
-    "name": "LineageOS"
+    "name": "LineageOS",
+    "filters": [
+      "android",
+      "os"
+    ]
   },
   {
     "id": "mobileiron",
-    "name": "MobileIron"
+    "name": "MobileIron",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "huawei-harmonyos",
     "name": "Huawei HarmonyOS",
     "filters": [
-      "huawei"
+      "huawei",
+      "os"
     ]
   },
   {
     "id": "microg",
-    "name": "MicroG"
+    "name": "MicroG",
+    "filters": [
+      "android"
+    ]
   },
   {
     "id": "mi-home",
     "name": "Mi Home",
     "filters": [
-      "xiaomi"
+      "xiaomi",
+      "iot"
     ]
   },
   {
     "id": "svg",
-    "name": "SVG"
+    "name": "SVG",
+    "filters": [
+      "graphics"
+    ]
   },
   {
     "id": "jpeg",
-    "name": "JPEG"
+    "name": "JPEG",
+    "filters": [
+      "photography"
+    ]
   },
   {
     "id": "eclipse",
     "name": "Eclipse",
     "filters": [
-      "ide"
+      "ide",
+      "programming"
     ]
   },
   {
     "id": "neovim",
     "name": "Neovim",
     "filters": [
-      "ide"
+      "ide",
+      "editor"
     ]
   },
   {
@@ -3570,7 +4326,10 @@
   },
   {
     "id": "nintendo-switch",
-    "name": "Nintendo Switch"
+    "name": "Nintendo Switch",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "dice",
@@ -3583,7 +4342,8 @@
     "id": "cry-engine",
     "name": "Cry Engine",
     "filters": [
-      "gaming"
+      "gaming",
+      "engine"
     ]
   },
   {
@@ -3616,7 +4376,10 @@
   },
   {
     "id": "session-app",
-    "name": "Session App"
+    "name": "Session App",
+    "filters": [
+      "messenger"
+    ]
   },
   {
     "id": "vimeo",
@@ -3637,465 +4400,636 @@
     "id": "tinder",
     "name": "Tinder",
     "filters": [
-      "social"
+      "social",
+      "dating"
     ]
   },
   {
     "id": "medium",
     "name": "Medium",
     "filters": [
-      "social"
+      "social",
+      "publishing"
     ]
   },
   {
     "id": "crowdstrike",
-    "name": "CrowdStrike"
+    "name": "CrowdStrike",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "paloaltonetworks",
-    "name": "Palo Alto Networks"
+    "name": "Palo Alto Networks",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "cloudflare",
-    "name": "Cloudflare"
+    "name": "Cloudflare",
+    "filters": [
+      "cloud",
+      "network"
+    ]
   },
   {
     "id": "verizon",
-    "name": "Verizon"
+    "name": "Verizon",
+    "filters": [
+      "telecom"
+    ]
   },
   {
     "id": "snowflake",
-    "name": "Snowflake"
+    "name": "Snowflake",
+    "filters": [
+      "database",
+      "cloud"
+    ]
   },
   {
     "id": "cisco",
-    "name": "Cisco"
+    "name": "Cisco",
+    "filters": [
+      "network",
+      "hardware"
+    ]
   },
   {
     "id": "micron",
-    "name": "Micron"
+    "name": "Micron",
+    "filters": [
+      "semiconductors"
+    ]
   },
   {
     "id": "sun-microsystems",
-    "name": "Sun Microsystems"
+    "name": "Sun Microsystems",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "siemens",
-    "name": "Siemens"
+    "name": "Siemens",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "msi",
-    "name": "MSI"
+    "name": "MSI",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "vivaldi",
-    "name": "Vivaldi"
+    "name": "Vivaldi",
+    "filters": [
+      "browser"
+    ]
   },
   {
     "id": "gplv3",
-    "name": "GPLv3"
+    "name": "GPLv3",
+    "filters": [
+      "license"
+    ]
   },
   {
     "id": "freebsd",
-    "name": "FreeBSD"
+    "name": "FreeBSD",
+    "filters": [
+      "os"
+    ]
   },
   {
     "id": "redis-2",
-    "name": "Redis"
+    "name": "Redis",
+    "filters": [
+      "database"
+    ]
   },
   {
     "id": "graphql",
-    "name": "GraphQL"
+    "name": "GraphQL",
+    "filters": [
+      "api"
+    ]
   },
   {
     "id": "wampserver",
-    "name": "WampServer"
+    "name": "WampServer",
+    "filters": [
+      "server"
+    ]
   },
   {
     "id": "xampp",
-    "name": "XAMPP"
+    "name": "XAMPP",
+    "filters": [
+      "server"
+    ]
   },
   {
     "id": "algolia",
-    "name": "Algolia"
+    "name": "Algolia",
+    "filters": [
+      "search"
+    ]
   },
   {
     "id": "sonatype",
-    "name": "Sonatype"
+    "name": "Sonatype",
+    "filters": [
+      "packages"
+    ]
   },
   {
     "id": "http",
-    "name": "HTTP"
+    "name": "HTTP",
+    "filters": [
+      "network"
+    ]
   },
   {
     "id": "atlassian-loom",
     "name": "Atlassian Loom",
     "filters": [
-      "atlassian"
+      "atlassian",
+      "video"
     ]
   },
   {
     "id": "sentry",
-    "name": "Sentry"
+    "name": "Sentry",
+    "filters": [
+      "monitoring"
+    ]
   },
   {
     "id": "opengl",
-    "name": "OpenGL"
+    "name": "OpenGL",
+    "filters": [
+      "graphics",
+      "api"
+    ]
   },
   {
     "id": "gnome",
-    "name": "Gnome"
+    "name": "Gnome",
+    "filters": [
+      "linux"
+    ]
   },
   {
     "id": "webpack",
-    "name": "Webpack"
+    "name": "Webpack",
+    "filters": [
+      "build",
+      "javascript"
+    ]
   },
   {
     "id": "adobe-frameio",
     "name": "Adobe Frame.io",
     "filters": [
-      "adobe"
+      "adobe",
+      "video"
     ]
   },
   {
     "id": "grav",
-    "name": "Grav"
+    "name": "Grav",
+    "filters": [
+      "publishing"
+    ]
   },
   {
     "id": "wordpress",
-    "name": "WordPress"
+    "name": "WordPress",
+    "filters": [
+      "publishing"
+    ]
   },
   {
     "id": "mercurial",
     "name": "Mercurial",
     "filters": [
-      "vcs"
+      "vcs",
+      "programming"
     ]
   },
   {
     "id": "gnu",
-    "name": "GNU"
+    "name": "GNU",
+    "filters": [
+      "software"
+    ]
   },
   {
     "id": "gitea",
     "name": "Gitea",
     "filters": [
-      "vcs"
+      "vcs",
+      "git",
+      "programming"
     ]
   },
   {
     "id": "unix",
-    "name": "Unix"
+    "name": "Unix",
+    "filters": [
+      "os"
+    ]
   },
   {
     "id": "dependabot",
     "name": "Dependabot",
     "filters": [
-      "github"
+      "github",
+      "security"
     ]
   },
   {
     "id": "grafana",
-    "name": "Grafana"
+    "name": "Grafana",
+    "filters": [
+      "monitoring"
+    ]
   },
   {
     "id": "brave",
-    "name": "Brave"
+    "name": "Brave",
+    "filters": [
+      "browser"
+    ]
   },
   {
     "id": "apache-maven",
     "name": "Apache Maven",
     "filters": [
-      "apache"
+      "apache",
+      "build"
     ]
   },
   {
     "id": "tor",
     "name": "Tor",
     "filters": [
-      "browser"
+      "browser",
+      "privacy"
     ]
   },
   {
     "id": "atlassian",
     "name": "Atlassian",
     "filters": [
-      "atlassian"
+      "atlassian",
+      "software"
     ]
   },
   {
     "id": "shopify",
-    "name": "Shopify"
+    "name": "Shopify",
+    "filters": [
+      "shopping"
+    ]
   },
   {
     "id": "ruby-on-rails",
-    "name": "Ruby on Rails"
+    "name": "Ruby on Rails",
+    "filters": [
+      "framework",
+      "web",
+      "programming"
+    ]
   },
   {
     "id": "broadcom-wmvare",
-    "name": "WMvare"
+    "name": "WMvare",
+    "filters": [
+      "virtualization"
+    ]
   },
   {
     "id": "creative-commons",
-    "name": "Creative Commons"
+    "name": "Creative Commons",
+    "filters": [
+      "license"
+    ]
   },
   {
     "id": "atom",
-    "name": "Atom"
+    "name": "Atom",
+    "filters": [
+      "editor"
+    ]
   },
   {
     "id": "tilda",
-    "name": "Tilda"
+    "name": "Tilda",
+    "filters": [
+      "web"
+    ]
   },
   {
     "id": "jfrog",
-    "name": "JFrog"
+    "name": "JFrog",
+    "filters": [
+      "packages"
+    ]
   },
   {
     "id": "kaspersky",
-    "name": "Kaspersky"
+    "name": "Kaspersky",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "yahoo",
-    "name": "Yahoo"
+    "name": "Yahoo",
+    "filters": [
+      "search"
+    ]
   },
   {
     "id": "google-android16",
     "name": "Android 16 Baklava",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
     "id": "google-chrome-web-store",
     "name": "Google Chrome Web Store",
     "filters": [
-      "google"
+      "google",
+      "store"
     ]
   },
   {
     "id": "google-keep",
     "name": "Google Keep",
     "filters": [
-      "google"
+      "google",
+      "productivity"
     ]
   },
   {
     "id": "google-lens",
     "name": "Google Lens",
     "filters": [
-      "google"
+      "google",
+      "ai"
     ]
   },
   {
     "id": "google-snapseed",
     "name": "Snapseed",
     "filters": [
-      "google"
+      "google",
+      "photography"
     ]
   },
   {
     "id": "google-waymo",
     "name": "Waymo",
     "filters": [
-      "google"
+      "google",
+      "transport"
     ]
   },
   {
     "id": "google-x",
     "name": "Google X",
     "filters": [
-      "google"
+      "google",
+      "research"
     ]
   },
   {
     "id": "google-alphabet",
     "name": "Alphabet",
     "filters": [
-      "google"
+      "google",
+      "business"
     ]
   },
   {
     "id": "google-deepmind",
     "name": "Google Deepmind",
     "filters": [
-      "google"
+      "google",
+      "ai"
     ]
   },
   {
     "id": "google-looker",
     "name": "Google Looker",
     "filters": [
-      "google"
+      "google",
+      "analytics"
     ]
   },
   {
     "id": "google-my-business",
     "name": "Google My Business",
     "filters": [
-      "google"
+      "google",
+      "business"
     ]
   },
   {
     "id": "google-scholar",
     "name": "Google Scholar",
     "filters": [
-      "google"
+      "google",
+      "education"
     ]
   },
   {
     "id": "apple-icloud",
     "name": "Apple iCloud",
     "filters": [
-      "apple"
+      "apple",
+      "storage"
     ]
   },
   {
     "id": "apple-intelligence-1",
     "name": "Apple Intelligence",
     "filters": [
-      "apple"
+      "apple",
+      "ai"
     ]
   },
   {
     "id": "apple-numbers",
     "name": "Numbers",
     "filters": [
-      "apple"
+      "apple",
+      "office"
     ]
   },
   {
     "id": "apple-pages",
     "name": "Pages",
     "filters": [
-      "apple"
+      "apple",
+      "office"
     ]
   },
   {
     "id": "apple-shazam",
     "name": "Shazam",
     "filters": [
-      "apple"
+      "apple",
+      "music",
+      "audio"
     ]
   },
   {
     "id": "microsoft-notepad",
     "name": "Microsoft Notepad",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "editor"
     ]
   },
   {
     "id": "microsoft-cortana",
     "name": "Microsoft Cortana",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "ai"
     ]
   },
   {
     "id": "microsoft-github-copilot",
     "name": "Github Copilot",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "ai"
     ]
   },
   {
     "id": "microsoft-minecraft",
     "name": "Minecraft",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "gaming"
     ]
   },
   {
     "id": "microsoft-powershell",
     "name": "Microsoft Powershell",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "terminal"
     ]
   },
   {
     "id": "apache-airflow",
     "name": "Apache Airflow",
     "filters": [
-      "apache"
+      "apache",
+      "data"
     ]
   },
   {
     "id": "apache-flink",
     "name": "Apache Flink",
     "filters": [
-      "apache"
+      "apache",
+      "data"
     ]
   },
   {
     "id": "apache-nifi",
     "name": "Apache NiFi",
     "filters": [
-      "apache"
+      "apache",
+      "data"
     ]
   },
   {
     "id": "apache-spark",
     "name": "Apache Spark",
     "filters": [
-      "apache"
+      "apache",
+      "data"
     ]
   },
   {
     "id": "meta-oculus",
     "name": "Oculus",
     "filters": [
-      "meta"
+      "meta",
+      "hardware"
     ]
   },
   {
     "id": "samsung-pay",
     "name": "Samsung Pay",
     "filters": [
-      "samsung"
+      "samsung",
+      "payment"
     ]
   },
   {
     "id": "samsung-bixby",
     "name": "Samsung Bixby",
     "filters": [
-      "samsung"
+      "samsung",
+      "ai"
     ]
   },
   {
     "id": "yandex-mail",
     "name": "Yandex Mail",
     "filters": [
-      "yandex"
+      "yandex",
+      "mail"
     ]
   },
   {
     "id": "yandex-coderun",
     "name": "Yandex CodeRun",
     "filters": [
-      "yandex"
+      "yandex",
+      "education"
     ]
   },
   {
     "id": "jetbrains-upsource",
     "name": "JetBrains Upsource",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "vcs",
+      "programming"
     ]
   },
   {
     "id": "jetbrains-junie",
     "name": "JetBrains Junie",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "ai"
     ]
   },
   {
     "id": "adobe-magento",
     "name": "Adobe Magento",
     "filters": [
-      "adobe"
+      "adobe",
+      "shopping"
     ]
   },
   {
@@ -4135,43 +5069,61 @@
   },
   {
     "id": "kucoin",
-    "name": "KuCoin"
+    "name": "KuCoin",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "polymarket",
-    "name": "Polymarket"
+    "name": "Polymarket",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "dai",
-    "name": "Dai"
+    "name": "Dai",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "polkadot",
-    "name": "Polkadot"
+    "name": "Polkadot",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "imdb",
     "name": "IMDb",
     "filters": [
-      "social"
+      "social",
+      "movies"
     ]
   },
   {
     "id": "tmdb",
-    "name": "The Movie Database (TMDB)"
+    "name": "The Movie Database (TMDB)",
+    "filters": [
+      "movies"
+    ]
   },
   {
     "id": "outline-vpn",
     "name": "Outline VPN",
     "filters": [
-      "vpn"
+      "vpn",
+      "security"
     ]
   },
   {
     "id": "tunnelbear",
     "name": "TunnelBear",
     "filters": [
-      "vpn"
+      "vpn",
+      "security"
     ]
   },
   {
@@ -4192,7 +5144,8 @@
     "id": "recraft",
     "name": "Recraft",
     "filters": [
-      "ai"
+      "ai",
+      "design"
     ]
   },
   {
@@ -4206,14 +5159,16 @@
     "id": "higgsfield",
     "name": "Higgsfield AI",
     "filters": [
-      "ai"
+      "ai",
+      "video"
     ]
   },
   {
     "id": "data-ai",
     "name": "Data.ai",
     "filters": [
-      "ai"
+      "ai",
+      "analytics"
     ]
   },
   {
@@ -4232,31 +5187,52 @@
   },
   {
     "id": "unsplash",
-    "name": "Unsplash"
+    "name": "Unsplash",
+    "filters": [
+      "photography"
+    ]
   },
   {
     "id": "shutterstock",
-    "name": "Shutterstock"
+    "name": "Shutterstock",
+    "filters": [
+      "photography"
+    ]
   },
   {
     "id": "imgur",
-    "name": "Imgur"
+    "name": "Imgur",
+    "filters": [
+      "photography"
+    ]
   },
   {
     "id": "giphy",
-    "name": "Giphy"
+    "name": "Giphy",
+    "filters": [
+      "animation"
+    ]
   },
   {
     "id": "flickr",
-    "name": "Flickr"
+    "name": "Flickr",
+    "filters": [
+      "photography"
+    ]
   },
   {
     "id": "deviantart",
-    "name": "DeviantArt"
+    "name": "DeviantArt",
+    "filters": [
+      "design"
+    ]
   },
   {
     "id": "pixabay",
-    "name": "Pixabay"
+    "name": "Pixabay",
+    "filters": [
+      "photography"
+    ]
   },
   {
     "id": "fortnite",
@@ -4295,11 +5271,17 @@
   },
   {
     "id": "cisco-splunk",
-    "name": "Splunk Technology"
+    "name": "Splunk Technology",
+    "filters": [
+      "monitoring"
+    ]
   },
   {
     "id": "cisco-webex",
-    "name": "Cisco Webex"
+    "name": "Cisco Webex",
+    "filters": [
+      "video"
+    ]
   },
   {
     "id": "objective-c",
@@ -4327,15 +5309,27 @@
   },
   {
     "id": "racket",
-    "name": "Racket"
+    "name": "Racket",
+    "filters": [
+      "language",
+      "programming"
+    ]
   },
   {
     "id": "julia",
-    "name": "Julia"
+    "name": "Julia",
+    "filters": [
+      "language",
+      "programming"
+    ]
   },
   {
     "id": "clojurescript",
-    "name": "ClojureScript"
+    "name": "ClojureScript",
+    "filters": [
+      "language",
+      "programming"
+    ]
   },
   {
     "id": "perl",
@@ -4363,11 +5357,18 @@
   },
   {
     "id": "purescript",
-    "name": "PureScript"
+    "name": "PureScript",
+    "filters": [
+      "language",
+      "programming"
+    ]
   },
   {
     "id": "matlab",
-    "name": "MATLAB"
+    "name": "MATLAB",
+    "filters": [
+      "programming"
+    ]
   },
   {
     "id": "nim",
@@ -4379,55 +5380,98 @@
   },
   {
     "id": "svelte",
-    "name": "Svelte"
+    "name": "Svelte",
+    "filters": [
+      "framework",
+      "web",
+      "javascript",
+      "programming"
+    ]
   },
   {
     "id": "deepnote",
-    "name": "Deepnote"
+    "name": "Deepnote",
+    "filters": [
+      "data"
+    ]
   },
   {
     "id": "amplitude",
-    "name": "Amplitude"
+    "name": "Amplitude",
+    "filters": [
+      "analytics"
+    ]
   },
   {
     "id": "startpage",
-    "name": "Startpage"
+    "name": "Startpage",
+    "filters": [
+      "search"
+    ]
   },
   {
     "id": "qwant",
-    "name": "Qwant"
+    "name": "Qwant",
+    "filters": [
+      "search"
+    ]
   },
   {
     "id": "ecosia",
-    "name": "Ecosia"
+    "name": "Ecosia",
+    "filters": [
+      "search"
+    ]
   },
   {
     "id": "linux-zorin",
-    "name": "Zorin (Linux Distribution)"
+    "name": "Zorin (Linux Distribution)",
+    "filters": [
+      "linux",
+      "os"
+    ]
   },
   {
     "id": "languagetool",
-    "name": "LanguageTool"
+    "name": "LanguageTool",
+    "filters": [
+      "writing"
+    ]
   },
   {
     "id": "grammarly",
-    "name": "Grammarly"
+    "name": "Grammarly",
+    "filters": [
+      "writing"
+    ]
   },
   {
     "id": "nasdaq",
-    "name": "Nasdaq"
+    "name": "Nasdaq",
+    "filters": [
+      "finance"
+    ]
   },
   {
     "id": "ycombinator",
-    "name": "Y Combinator"
+    "name": "Y Combinator",
+    "filters": [
+      "startup"
+    ]
   },
   {
     "id": "citrix",
-    "name": "Citrix Systems"
+    "name": "Citrix Systems",
+    "filters": [
+      "virtualization"
+    ]
   },
   {
     "id": "citrix-gotomeeting",
-    "name": "GoTo Meeting"
+    "name": "GoTo Meeting",
+    "filters": [
+      "video"
+    ]
   },
   {
     "id": "bluesky",
@@ -4452,294 +5496,517 @@
   },
   {
     "id": "flipboard",
-    "name": "Flipboard"
+    "name": "Flipboard",
+    "filters": [
+      "news"
+    ]
   },
   {
     "id": "foursquare",
     "name": "Foursquare",
     "filters": [
-      "social"
+      "social",
+      "maps"
     ]
   },
   {
     "id": "valkey",
-    "name": "Valkey"
+    "name": "Valkey",
+    "filters": [
+      "database"
+    ]
   },
   {
     "id": "mariadb",
-    "name": "MariaDB"
+    "name": "MariaDB",
+    "filters": [
+      "database",
+      "sql"
+    ]
   },
   {
     "id": "supabase",
-    "name": "Supabase"
+    "name": "Supabase",
+    "filters": [
+      "database",
+      "cloud"
+    ]
   },
   {
     "id": "influxdb",
-    "name": "InfluxDB"
+    "name": "InfluxDB",
+    "filters": [
+      "database"
+    ]
   },
   {
     "id": "neo4j",
-    "name": "Neo4J"
+    "name": "Neo4J",
+    "filters": [
+      "database"
+    ]
   },
   {
     "id": "datadog",
-    "name": "Datadog"
+    "name": "Datadog",
+    "filters": [
+      "monitoring"
+    ]
   },
   {
     "id": "memcached",
-    "name": "Memcached"
+    "name": "Memcached",
+    "filters": [
+      "database"
+    ]
   },
   {
     "id": "dbeaver",
-    "name": "DBeaver"
+    "name": "DBeaver",
+    "filters": [
+      "database",
+      "sql"
+    ]
   },
   {
     "id": "framer",
-    "name": "Framer"
+    "name": "Framer",
+    "filters": [
+      "design",
+      "web"
+    ]
   },
   {
     "id": "excalidraw",
-    "name": "Excalidraw"
+    "name": "Excalidraw",
+    "filters": [
+      "design"
+    ]
   },
   {
     "id": "mermaidchart",
-    "name": "Mermaid Chart"
+    "name": "Mermaid Chart",
+    "filters": [
+      "design",
+      "uml"
+    ]
   },
   {
     "id": "tableau",
-    "name": "Tableau"
+    "name": "Tableau",
+    "filters": [
+      "analytics"
+    ]
   },
   {
     "id": "skia",
-    "name": "Skia Graphics Engine"
+    "name": "Skia Graphics Engine",
+    "filters": [
+      "graphics"
+    ]
   },
   {
     "id": "invision",
-    "name": "Invision"
+    "name": "Invision",
+    "filters": [
+      "design"
+    ]
   },
   {
     "id": "robot-framework",
-    "name": "Robot Framework"
+    "name": "Robot Framework",
+    "filters": [
+      "qa"
+    ]
   },
   {
     "id": "cucumber",
-    "name": "Cucumber"
+    "name": "Cucumber",
+    "filters": [
+      "qa"
+    ]
   },
   {
     "id": "katalon",
-    "name": "Katalon"
+    "name": "Katalon",
+    "filters": [
+      "qa"
+    ]
   },
   {
     "id": "bitrise",
-    "name": "Bitrise"
+    "name": "Bitrise",
+    "filters": [
+      "ci",
+      "devops"
+    ]
   },
   {
     "id": "appium",
-    "name": "Appium"
+    "name": "Appium",
+    "filters": [
+      "qa"
+    ]
   },
   {
     "id": "pinia",
-    "name": "Pinia"
+    "name": "Pinia",
+    "filters": [
+      "javascript"
+    ]
   },
   {
     "id": "lodash",
-    "name": "Lodash"
+    "name": "Lodash",
+    "filters": [
+      "javascript"
+    ]
   },
   {
     "id": "zapier",
-    "name": "Zapier"
+    "name": "Zapier",
+    "filters": [
+      "automation"
+    ]
   },
   {
     "id": "vercel",
-    "name": "Vercel"
+    "name": "Vercel",
+    "filters": [
+      "cloud"
+    ]
   },
   {
     "id": "webflow",
-    "name": "Webflow"
+    "name": "Webflow",
+    "filters": [
+      "web"
+    ]
   },
   {
     "id": "wix",
-    "name": "Wix"
+    "name": "Wix",
+    "filters": [
+      "web"
+    ]
   },
   {
     "id": "vuex",
-    "name": "Vuex"
+    "name": "Vuex",
+    "filters": [
+      "javascript"
+    ]
   },
   {
     "id": "pandas",
-    "name": "Pandas"
+    "name": "Pandas",
+    "filters": [
+      "data",
+      "python"
+    ]
   },
   {
     "id": "deepl",
-    "name": "Deepl"
+    "name": "Deepl",
+    "filters": [
+      "translation"
+    ]
   },
   {
     "id": "unicode",
-    "name": "Unicode"
+    "name": "Unicode",
+    "filters": [
+      "programming"
+    ]
   },
   {
     "id": "pastebin",
-    "name": "Pastebin"
+    "name": "Pastebin",
+    "filters": [
+      "programming"
+    ]
   },
   {
     "id": "palantir",
-    "name": "Palantir"
+    "name": "Palantir",
+    "filters": [
+      "data"
+    ]
   },
   {
     "id": "dovetail",
-    "name": "Dovetail"
+    "name": "Dovetail",
+    "filters": [
+      "research"
+    ]
   },
   {
     "id": "mediawiki",
-    "name": "MediaWiki"
+    "name": "MediaWiki",
+    "filters": [
+      "publishing"
+    ]
   },
   {
     "id": "arduino",
-    "name": "Arduino"
+    "name": "Arduino",
+    "filters": [
+      "hardware",
+      "iot"
+    ]
   },
   {
     "id": "kickstarter",
-    "name": "Kickstarter"
+    "name": "Kickstarter",
+    "filters": [
+      "donation"
+    ]
   },
   {
     "id": "ifttt",
-    "name": "IFTTT"
+    "name": "IFTTT",
+    "filters": [
+      "automation"
+    ]
   },
   {
     "id": "dolby",
-    "name": "Dolby"
+    "name": "Dolby",
+    "filters": [
+      "audio"
+    ]
   },
   {
     "id": "wolfram",
-    "name": "Wolfram"
+    "name": "Wolfram",
+    "filters": [
+      "data"
+    ]
   },
   {
     "id": "1c",
-    "name": "1C Company"
+    "name": "1C Company",
+    "filters": [
+      "business"
+    ]
   },
   {
     "id": "tesla",
-    "name": "Tesla"
+    "name": "Tesla",
+    "filters": [
+      "transport"
+    ]
   },
   {
     "id": "neuralink",
-    "name": "Neuralink"
+    "name": "Neuralink",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "robinhood",
-    "name": "Robinhood"
+    "name": "Robinhood",
+    "filters": [
+      "finance"
+    ]
   },
   {
     "id": "downdetektor",
-    "name": "Downdetektor"
+    "name": "Downdetektor",
+    "filters": [
+      "monitoring"
+    ]
   },
   {
     "id": "airbnb",
-    "name": "Airbnb"
+    "name": "Airbnb",
+    "filters": [
+      "travel"
+    ]
   },
   {
     "id": "ansible",
-    "name": "Ansible"
+    "name": "Ansible",
+    "filters": [
+      "devops",
+      "automation"
+    ]
   },
   {
     "id": "sisense",
-    "name": "Sisense"
+    "name": "Sisense",
+    "filters": [
+      "analytics"
+    ]
   },
   {
     "id": "tencent",
-    "name": "Tencent"
+    "name": "Tencent",
+    "filters": [
+      "software"
+    ]
   },
   {
     "id": "alipay",
-    "name": "Alipay"
+    "name": "Alipay",
+    "filters": [
+      "payment"
+    ]
   },
   {
     "id": "techcrunch",
-    "name": "TechCrunch"
+    "name": "TechCrunch",
+    "filters": [
+      "news"
+    ]
   },
   {
     "id": "at&t",
-    "name": "AT&T"
+    "name": "AT&T",
+    "filters": [
+      "telecom"
+    ]
   },
   {
     "id": "pocket",
-    "name": "Pocket"
+    "name": "Pocket",
+    "filters": [
+      "reading"
+    ]
   },
   {
     "id": "heroku",
-    "name": "Heroku"
+    "name": "Heroku",
+    "filters": [
+      "cloud"
+    ]
   },
   {
     "id": "mobius",
-    "name": "Mobius"
+    "name": "Mobius",
+    "filters": [
+      "conference"
+    ]
   },
   {
     "id": "shareit",
-    "name": "Shareit"
+    "name": "Shareit",
+    "filters": [
+      "storage"
+    ]
   },
   {
     "id": "internet-archive",
-    "name": "Internet Archive"
+    "name": "Internet Archive",
+    "filters": [
+      "archive"
+    ]
   },
   {
     "id": "riskified",
-    "name": "Riskified"
+    "name": "Riskified",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "notepad++",
-    "name": "Notepad++"
+    "name": "Notepad++",
+    "filters": [
+      "editor"
+    ]
   },
   {
     "id": "linode",
-    "name": "Linode"
+    "name": "Linode",
+    "filters": [
+      "cloud"
+    ]
   },
   {
     "id": "positive-technologies",
-    "name": "Positive Technologies"
+    "name": "Positive Technologies",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "aol",
-    "name": "AOL"
+    "name": "AOL",
+    "filters": [
+      "search"
+    ]
   },
   {
     "id": "obs-studio",
-    "name": "OBS Studio"
+    "name": "OBS Studio",
+    "filters": [
+      "video"
+    ]
   },
   {
     "id": "winrar",
-    "name": "WinRAR"
+    "name": "WinRAR",
+    "filters": [
+      "archive"
+    ]
   },
   {
     "id": "terraform",
-    "name": "Terraform"
+    "name": "Terraform",
+    "filters": [
+      "devops"
+    ]
   },
   {
     "id": "logitech",
-    "name": "Logitech"
+    "name": "Logitech",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "revenuecat",
-    "name": "RevenueCat"
+    "name": "RevenueCat",
+    "filters": [
+      "payment"
+    ]
   },
   {
     "id": "abbyy",
-    "name": "ABBYY"
+    "name": "ABBYY",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "uipath",
-    "name": "UiPath"
+    "name": "UiPath",
+    "filters": [
+      "automation"
+    ]
   },
   {
     "id": "bitly",
-    "name": "Bitly"
+    "name": "Bitly",
+    "filters": [
+      "web"
+    ]
   },
   {
     "id": "homebrew",
-    "name": "Homebrew"
+    "name": "Homebrew",
+    "filters": [
+      "packages"
+    ]
   },
   {
     "id": "kong",
-    "name": "Kong"
+    "name": "Kong",
+    "filters": [
+      "api"
+    ]
   },
   {
     "id": "arc-browser",
@@ -4752,131 +6019,227 @@
     "id": "bytedance",
     "name": "ByteDance",
     "filters": [
-      "bytedance"
+      "bytedance",
+      "social"
     ]
   },
   {
     "id": "gobot",
-    "name": "Gobot"
+    "name": "Gobot",
+    "filters": [
+      "iot"
+    ]
   },
   {
     "id": "baidu",
-    "name": "Baidu"
+    "name": "Baidu",
+    "filters": [
+      "search"
+    ]
   },
   {
     "id": "strava",
-    "name": "Strava"
+    "name": "Strava",
+    "filters": [
+      "fitness",
+      "health"
+    ]
   },
   {
     "id": "gerrit",
-    "name": "Gerrit"
+    "name": "Gerrit",
+    "filters": [
+      "vcs",
+      "git",
+      "programming"
+    ]
   },
   {
     "id": "typeform",
-    "name": "Typeform"
+    "name": "Typeform",
+    "filters": [
+      "productivity"
+    ]
   },
   {
     "id": "sourceforge",
-    "name": "SourceForge"
+    "name": "SourceForge",
+    "filters": [
+      "vcs",
+      "programming"
+    ]
   },
   {
     "id": "drupal",
-    "name": "Drupal"
+    "name": "Drupal",
+    "filters": [
+      "publishing"
+    ]
   },
   {
     "id": "markdown",
-    "name": "Markdown"
+    "name": "Markdown",
+    "filters": [
+      "writing"
+    ]
   },
   {
     "id": "compiler-explorer",
-    "name": "Compiler Explorer"
+    "name": "Compiler Explorer",
+    "filters": [
+      "programming"
+    ]
   },
   {
     "id": "replit",
-    "name": "Replit"
+    "name": "Replit",
+    "filters": [
+      "ide",
+      "programming"
+    ]
   },
   {
     "id": "adguard",
-    "name": "Adguard"
+    "name": "Adguard",
+    "filters": [
+      "privacy"
+    ]
   },
   {
     "id": "zendesk",
-    "name": "Zendesk"
+    "name": "Zendesk",
+    "filters": [
+      "business"
+    ]
   },
   {
     "id": "godaddy",
-    "name": "GoDaddy"
+    "name": "GoDaddy",
+    "filters": [
+      "web"
+    ]
   },
   {
     "id": "gravatar",
-    "name": "Gravatar"
+    "name": "Gravatar",
+    "filters": [
+      "social"
+    ]
   },
   {
     "id": "clickup",
-    "name": "Clickup"
+    "name": "Clickup",
+    "filters": [
+      "productivity"
+    ]
   },
   {
     "id": "latex",
-    "name": "Latex"
+    "name": "Latex",
+    "filters": [
+      "publishing"
+    ]
   },
   {
     "id": "codeimage",
-    "name": "CodeImage"
+    "name": "CodeImage",
+    "filters": [
+      "design"
+    ]
   },
   {
     "id": "autodesk",
-    "name": "Autodesk"
+    "name": "Autodesk",
+    "filters": [
+      "design"
+    ]
   },
   {
     "id": "vlc",
-    "name": "VLC Media Player"
+    "name": "VLC Media Player",
+    "filters": [
+      "video"
+    ]
   },
   {
     "id": "bluetooth",
-    "name": "Bluetooth"
+    "name": "Bluetooth",
+    "filters": [
+      "network"
+    ]
   },
   {
     "id": "geekbench",
-    "name": "Geekbench"
+    "name": "Geekbench",
+    "filters": [
+      "benchmark"
+    ]
   },
   {
     "id": "snapdragon",
-    "name": "Snapdragon"
+    "name": "Snapdragon",
+    "filters": [
+      "semiconductors"
+    ]
   },
   {
     "id": "debezium",
-    "name": "Debezium"
+    "name": "Debezium",
+    "filters": [
+      "data"
+    ]
   },
   {
     "id": "zebra",
-    "name": "Zebra Technologies"
+    "name": "Zebra Technologies",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "beamery",
-    "name": "Beamery"
+    "name": "Beamery",
+    "filters": [
+      "jobs"
+    ]
   },
   {
     "id": "opencv",
-    "name": "OpenCV"
+    "name": "OpenCV",
+    "filters": [
+      "ai",
+      "graphics"
+    ]
   },
   {
     "id": "openxr",
-    "name": "OpenXR"
+    "name": "OpenXR",
+    "filters": [
+      "graphics"
+    ]
   },
   {
     "id": "helm",
-    "name": "Helm"
+    "name": "Helm",
+    "filters": [
+      "devops"
+    ]
   },
   {
     "id": "prometheus",
-    "name": "Prometheus"
+    "name": "Prometheus",
+    "filters": [
+      "monitoring"
+    ]
   },
   {
     "id": "google-android-studio-nightly",
     "name": "Android Studio Nightly",
     "filters": [
       "google",
-      "android"
+      "android",
+      "ide",
+      "programming"
     ]
   },
   {
@@ -4885,7 +6248,9 @@
     "filters": [
       "google",
       "android",
-      "ai"
+      "ai",
+      "ide",
+      "programming"
     ]
   },
   {
@@ -4900,28 +6265,33 @@
     "id": "google-idx",
     "name": "Google Project IDX",
     "filters": [
-      "google"
+      "google",
+      "ide",
+      "programming"
     ]
   },
   {
     "id": "google-colab",
     "name": "Google Colab",
     "filters": [
-      "google"
+      "google",
+      "data"
     ]
   },
   {
     "id": "google-youtube-kids",
     "name": "YouTube Kids",
     "filters": [
-      "google"
+      "google",
+      "video"
     ]
   },
   {
     "id": "google-dialogflow",
     "name": "Google Dialogflow",
     "filters": [
-      "google"
+      "google",
+      "ai"
     ]
   },
   {
@@ -4936,14 +6306,17 @@
     "id": "google-fitbit",
     "name": "Google Fitbit",
     "filters": [
-      "google"
+      "google",
+      "fitness",
+      "health"
     ]
   },
   {
     "id": "google-gemma",
     "name": "Google Gemma",
     "filters": [
-      "google"
+      "google",
+      "ai"
     ]
   },
   {
@@ -4966,7 +6339,8 @@
     "id": "google-web-dev",
     "name": "Google web.dev",
     "filters": [
-      "google"
+      "google",
+      "education"
     ]
   },
   {
@@ -4981,21 +6355,24 @@
     "id": "google-photos",
     "name": "Google Photos",
     "filters": [
-      "google"
+      "google",
+      "photography"
     ]
   },
   {
     "id": "google-tv",
     "name": "Google TV",
     "filters": [
-      "google"
+      "google",
+      "video"
     ]
   },
   {
     "id": "google-cast",
     "name": "Google Cast",
     "filters": [
-      "google"
+      "google",
+      "video"
     ]
   },
   {
@@ -5018,84 +6395,96 @@
     "id": "google-password-manager",
     "name": "Google Password Manager",
     "filters": [
-      "google"
+      "google",
+      "security"
     ]
   },
   {
     "id": "google-apps-script",
     "name": "Google Apps Script",
     "filters": [
-      "google"
+      "google",
+      "programming"
     ]
   },
   {
     "id": "google-gboard",
     "name": "Gboard",
     "filters": [
-      "google"
+      "google",
+      "android"
     ]
   },
   {
     "id": "google-translate",
     "name": "Google Translate",
     "filters": [
-      "google"
+      "google",
+      "translation"
     ]
   },
   {
     "id": "google-play-books",
     "name": "Google Play Books",
     "filters": [
-      "google"
+      "google",
+      "reading"
     ]
   },
   {
     "id": "google-contacts",
     "name": "Google Contacts",
     "filters": [
-      "google"
+      "google",
+      "productivity"
     ]
   },
   {
     "id": "google-voice",
     "name": "Google Voice",
     "filters": [
-      "google"
+      "google",
+      "telecom"
     ]
   },
   {
     "id": "google-tasks",
     "name": "Google Tasks",
     "filters": [
-      "google"
+      "google",
+      "productivity"
     ]
   },
   {
     "id": "google-appsheet",
     "name": "Google AppSheet",
     "filters": [
-      "google"
+      "google",
+      "automation"
     ]
   },
   {
     "id": "google-sites",
     "name": "Google Sites",
     "filters": [
-      "google"
+      "google",
+      "web"
     ]
   },
   {
     "id": "google-vids",
     "name": "Google Vids",
     "filters": [
-      "google"
+      "google",
+      "video"
     ]
   },
   {
     "id": "google-recorder",
     "name": "Google Recorder",
     "filters": [
-      "google"
+      "google",
+      "audio"
     ]
   },
   {
@@ -5110,49 +6499,57 @@
     "id": "microsoft-viva-engage",
     "name": "Microsoft Viva Engage",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "social"
     ]
   },
   {
     "id": "microsoft-defender",
     "name": "Microsoft Defender",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "security"
     ]
   },
   {
     "id": "microsoft-editor",
     "name": "Microsoft Editor",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "writing"
     ]
   },
   {
     "id": "microsoft-clipchamp",
     "name": "Microsoft Clipchamp",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "video"
     ]
   },
   {
     "id": "apple-music",
     "name": "Apple Music",
     "filters": [
-      "apple"
+      "apple",
+      "music",
+      "audio"
     ]
   },
   {
     "id": "apple-shortcuts",
     "name": "Apple Shortcuts",
     "filters": [
-      "apple"
+      "apple",
+      "automation"
     ]
   },
   {
     "id": "apple-facetime",
     "name": "FaceTime",
     "filters": [
-      "apple"
+      "apple",
+      "video"
     ]
   },
   {
@@ -5167,7 +6564,8 @@
     "id": "apple-journal",
     "name": "Apple Journal",
     "filters": [
-      "apple"
+      "apple",
+      "writing"
     ]
   },
   {
@@ -5182,14 +6580,19 @@
     "id": "jetbrains-kotlin-conf",
     "name": "KotlinConf",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "conference",
+      "kotlin"
     ]
   },
   {
     "id": "jetbrains-compose-multiplatform",
     "name": "Compose Multiplatform",
     "filters": [
-      "jetbrains"
+      "jetbrains",
+      "framework",
+      "kotlin",
+      "programming"
     ]
   },
   {
@@ -5204,35 +6607,41 @@
     "id": "yandex-divkit",
     "name": "DivKit",
     "filters": [
-      "yandex"
+      "yandex",
+      "framework",
+      "programming"
     ]
   },
   {
     "id": "yandex-cloud",
     "name": "Yandex Cloud",
     "filters": [
-      "yandex"
+      "yandex",
+      "cloud"
     ]
   },
   {
     "id": "yandex-360",
     "name": "Яндекс 360",
     "filters": [
-      "yandex"
+      "yandex",
+      "office"
     ]
   },
   {
     "id": "yandex-internet",
     "name": "Яндекс Интернетометр",
     "filters": [
-      "yandex"
+      "yandex",
+      "network"
     ]
   },
   {
     "id": "yandex-books",
     "name": "Яндекс Книги",
     "filters": [
-      "yandex"
+      "yandex",
+      "reading"
     ]
   },
   {
@@ -5240,28 +6649,32 @@
     "name": "Кинопоиск",
     "filters": [
       "yandex",
-      "video"
+      "video",
+      "movies"
     ]
   },
   {
     "id": "yandex-go",
     "name": "Яндекс Go",
     "filters": [
-      "yandex"
+      "yandex",
+      "transport"
     ]
   },
   {
     "id": "yandex-eats",
     "name": "Яндекс Еда",
     "filters": [
-      "yandex"
+      "yandex",
+      "delivery"
     ]
   },
   {
     "id": "yandex-market",
     "name": "Яндекс Маркет",
     "filters": [
-      "yandex"
+      "yandex",
+      "shopping"
     ]
   },
   {
@@ -5284,21 +6697,24 @@
     "id": "yandex-plus",
     "name": "Яндекс Плюс",
     "filters": [
-      "yandex"
+      "yandex",
+      "subscription"
     ]
   },
   {
     "id": "yandex-appmetrica",
     "name": "Яндекс AppMetrica",
     "filters": [
-      "yandex"
+      "yandex",
+      "analytics"
     ]
   },
   {
     "id": "amazon-nova",
     "name": "Amazon Nova",
     "filters": [
-      "amazon"
+      "amazon",
+      "ai"
     ]
   },
   {
@@ -5306,7 +6722,8 @@
     "name": "Amazon Prime Video",
     "filters": [
       "amazon",
-      "video"
+      "video",
+      "streaming"
     ]
   },
   {
@@ -5329,7 +6746,8 @@
     "id": "vk-youla",
     "name": "Юла",
     "filters": [
-      "vk"
+      "vk",
+      "shopping"
     ]
   },
   {
@@ -5352,70 +6770,81 @@
     "id": "linux-kaios",
     "name": "Linux KaiOS",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "linux-nixos",
     "name": "Linux NixOS",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "linux-mint",
     "name": "Linux Mint",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "linux-arch",
     "name": "Arch Linux",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "linux-gentoo",
     "name": "Gentoo Linux",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "linux-red-hat-enterprise",
     "name": "Red Hat Enterprise Linux",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "linux-alpine",
     "name": "Alpine Linux",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "linux-suse",
     "name": "SUSE Linux",
     "filters": [
-      "linux"
+      "linux",
+      "os"
     ]
   },
   {
     "id": "linux-parrotos",
     "name": "Parrot OS",
     "filters": [
-      "linux"
+      "linux",
+      "os",
+      "security"
     ]
   },
   {
     "id": "oracle-virtualbox",
     "name": "Oracle VirtualBox",
     "filters": [
-      "oracle"
+      "oracle",
+      "virtualization"
     ]
   },
   {
@@ -5438,115 +6867,159 @@
     "id": "elastic",
     "name": "Elastic",
     "filters": [
-      "elastic"
+      "elastic",
+      "software"
     ]
   },
   {
     "id": "elastic-search",
     "name": "Elastic Search",
     "filters": [
-      "elastic"
+      "elastic",
+      "search"
     ]
   },
   {
     "id": "elastic-logstash",
     "name": "Elastic Logstash",
     "filters": [
-      "elastic"
+      "elastic",
+      "data"
     ]
   },
   {
     "id": "elastic-kibana",
     "name": "Elastic Kibana",
     "filters": [
-      "elastic"
+      "elastic",
+      "analytics"
     ]
   },
   {
     "id": "elastic-cloud",
     "name": "Elastic Cloud",
     "filters": [
-      "elastic"
+      "elastic",
+      "cloud"
     ]
   },
   {
     "id": "elastic-observability",
     "name": "Elastic Observability",
     "filters": [
-      "elastic"
+      "elastic",
+      "monitoring"
     ]
   },
   {
     "id": "elastic-stack",
     "name": "Elastic Stack",
     "filters": [
-      "elastic"
+      "elastic",
+      "monitoring"
     ]
   },
   {
     "id": "elastic-beats",
     "name": "Elastic Beats",
     "filters": [
-      "elastic"
+      "elastic",
+      "monitoring"
     ]
   },
   {
     "id": "elastic-apm",
     "name": "Elastic APM",
     "filters": [
-      "elastic"
+      "elastic",
+      "monitoring"
     ]
   },
   {
     "id": "mts",
-    "name": "МТС"
+    "name": "МТС",
+    "filters": [
+      "telecom"
+    ]
   },
   {
     "id": "megafon",
-    "name": "Мегафон"
+    "name": "Мегафон",
+    "filters": [
+      "telecom"
+    ]
   },
   {
     "id": "beeline",
-    "name": "Билайн"
+    "name": "Билайн",
+    "filters": [
+      "telecom"
+    ]
   },
   {
     "id": "t2",
-    "name": "T2"
+    "name": "T2",
+    "filters": [
+      "telecom"
+    ]
   },
   {
     "id": "yota",
-    "name": "Yota"
+    "name": "Yota",
+    "filters": [
+      "telecom"
+    ]
   },
   {
     "id": "tbank",
-    "name": "Т-Банк"
+    "name": "Т-Банк",
+    "filters": [
+      "bank",
+      "finance"
+    ]
   },
   {
     "id": "rostelecom",
-    "name": "Ростелеком"
+    "name": "Ростелеком",
+    "filters": [
+      "telecom"
+    ]
   },
   {
     "id": "lamoda-tech",
-    "name": "Lamoda Tech"
+    "name": "Lamoda Tech",
+    "filters": [
+      "shopping"
+    ]
   },
   {
     "id": "gosuslugi",
-    "name": "Госуслуги"
+    "name": "Госуслуги",
+    "filters": [
+      "government"
+    ]
   },
   {
     "id": "bell-integrator",
-    "name": "Bell Integrator"
+    "name": "Bell Integrator",
+    "filters": [
+      "software"
+    ]
   },
   {
     "id": "ibs",
-    "name": "IBS"
+    "name": "IBS",
+    "filters": [
+      "software"
+    ]
   },
   {
     "id": "sber-tech",
     "name": "Sber Tech",
     "filters": [
       "sber",
-      "bank"
+      "bank",
+      "software"
     ]
   },
   {
@@ -5554,178 +7027,271 @@
     "name": "ЮMoney",
     "filters": [
       "sber",
-      "bank"
+      "bank",
+      "payment"
     ]
   },
   {
     "id": "magnit-tech",
-    "name": "Magnit Tech"
+    "name": "Magnit Tech",
+    "filters": [
+      "shopping"
+    ]
   },
   {
     "id": "lanit",
-    "name": "Ланит"
+    "name": "Ланит",
+    "filters": [
+      "software"
+    ]
   },
   {
     "id": "x5-tech",
-    "name": "X5 Tech"
+    "name": "X5 Tech",
+    "filters": [
+      "shopping"
+    ]
   },
   {
     "id": "avito-tech",
-    "name": "Avito Tech"
+    "name": "Avito Tech",
+    "filters": [
+      "shopping"
+    ]
   },
   {
     "id": "rostec",
-    "name": "Ростех"
+    "name": "Ростех",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "avrora",
-    "name": "ОС Аврора"
+    "name": "ОС Аврора",
+    "filters": [
+      "os"
+    ]
   },
   {
     "id": "mvideo",
-    "name": "М.Видео"
+    "name": "М.Видео",
+    "filters": [
+      "shopping"
+    ]
   },
   {
     "id": "bank131",
     "name": "Банк 131",
     "filters": [
-      "bank"
+      "bank",
+      "finance"
     ]
   },
   {
     "id": "renessans-bank",
     "name": "Ренессанс Банк",
     "filters": [
-      "bank"
+      "bank",
+      "finance"
     ]
   },
   {
     "id": "litres",
-    "name": "ЛитРес"
+    "name": "ЛитРес",
+    "filters": [
+      "reading"
+    ]
   },
   {
     "id": "bank-domrf",
     "name": "Банк ДОМ.РФ",
     "filters": [
-      "bank"
+      "bank",
+      "finance"
     ]
   },
   {
     "id": "mts-link",
     "name": "МТС Линк",
     "filters": [
-      "messenger"
+      "messenger",
+      "video"
     ]
   },
   {
     "id": "cdek",
-    "name": "CDEK"
+    "name": "CDEK",
+    "filters": [
+      "delivery"
+    ]
   },
   {
     "id": "иннотех",
-    "name": "Иннотех"
+    "name": "Иннотех",
+    "filters": [
+      "software"
+    ]
   },
   {
     "id": "alfa-bank",
     "name": "Альфа-Банк",
     "filters": [
-      "bank"
+      "bank",
+      "finance"
     ]
   },
   {
     "id": "ozon",
-    "name": "Ozon"
+    "name": "Ozon",
+    "filters": [
+      "shopping"
+    ]
   },
   {
     "id": "купибилет",
-    "name": "Купибилет"
+    "name": "Купибилет",
+    "filters": [
+      "travel"
+    ]
   },
   {
     "id": "gazprombank",
     "name": "Газпромбанк",
     "filters": [
-      "bank"
+      "bank",
+      "finance"
     ]
   },
   {
     "id": "cloudtips",
     "name": "CloudTips",
     "filters": [
-      "payment"
+      "payment",
+      "donation"
     ]
   },
   {
     "id": "avito",
-    "name": "Авито"
+    "name": "Авито",
+    "filters": [
+      "shopping"
+    ]
   },
   {
     "id": "flowwow",
-    "name": "Flowwow"
+    "name": "Flowwow",
+    "filters": [
+      "delivery"
+    ]
   },
   {
     "id": "vtb",
     "name": "ВТБ",
     "filters": [
-      "bank"
+      "bank",
+      "finance"
     ]
   },
   {
     "id": "psb",
     "name": "ПСБ",
     "filters": [
-      "bank"
+      "bank",
+      "finance"
     ]
   },
   {
     "id": "rkn",
-    "name": "Роскомнадзор"
+    "name": "Роскомнадзор",
+    "filters": [
+      "government"
+    ]
   },
   {
     "id": "минцифры",
-    "name": "Минцифры"
+    "name": "Минцифры",
+    "filters": [
+      "government"
+    ]
   },
   {
     "id": "dodo",
-    "name": "Dodo Brands"
+    "name": "Dodo Brands",
+    "filters": [
+      "delivery"
+    ]
   },
   {
     "id": "ред-софт",
-    "name": "Ред Софт"
+    "name": "Ред Софт",
+    "filters": [
+      "software"
+    ]
   },
   {
     "id": "aviasales",
-    "name": "Aviasales"
+    "name": "Aviasales",
+    "filters": [
+      "travel"
+    ]
   },
   {
     "id": "cian",
-    "name": "Циан"
+    "name": "Циан",
+    "filters": [
+      "realestate"
+    ]
   },
   {
     "id": "risc-v",
-    "name": "RISC-V"
+    "name": "RISC-V",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "hibernate",
-    "name": "Hibernate"
+    "name": "Hibernate",
+    "filters": [
+      "framework",
+      "database",
+      "programming"
+    ]
   },
   {
     "id": "bootstrap",
-    "name": "Bootstrap"
+    "name": "Bootstrap",
+    "filters": [
+      "framework",
+      "web",
+      "programming"
+    ]
   },
   {
     "id": "max",
-    "name": "Max (HBO)"
+    "name": "Max (HBO)",
+    "filters": [
+      "video",
+      "streaming"
+    ]
   },
   {
     "id": "cursor",
     "name": "Cursor",
     "filters": [
-      "ai"
+      "ai",
+      "editor",
+      "ide",
+      "programming"
     ]
   },
   {
     "id": "teamviewer",
-    "name": "TeamViewer"
+    "name": "TeamViewer",
+    "filters": [
+      "remote"
+    ]
   },
   {
     "id": "qwen",
@@ -5736,37 +7302,58 @@
   },
   {
     "id": "cline",
-    "name": "Cline"
+    "name": "Cline",
+    "filters": [
+      "ai",
+      "programming"
+    ]
   },
   {
     "id": "grab",
-    "name": "Grab"
+    "name": "Grab",
+    "filters": [
+      "taxi"
+    ]
   },
   {
     "id": "devin",
     "name": "Devin AI",
     "filters": [
-      "ai"
+      "ai",
+      "programming"
     ]
   },
   {
     "id": "elm",
-    "name": "Elm"
+    "name": "Elm",
+    "filters": [
+      "language",
+      "programming"
+    ]
   },
   {
     "id": "sequoia-capital",
-    "name": "Sequoia Capital"
+    "name": "Sequoia Capital",
+    "filters": [
+      "startup"
+    ]
   },
   {
     "id": "windsurf",
     "name": "Windsurf",
     "filters": [
-      "ai"
+      "ai",
+      "ide",
+      "programming"
     ]
   },
   {
     "id": "haxe",
-    "name": "Haxe"
+    "name": "Haxe",
+    "filters": [
+      "language",
+      "programming"
+    ]
   },
   {
     "id": "character-ai",
@@ -5777,23 +7364,41 @@
   },
   {
     "id": "astro",
-    "name": "Astro"
+    "name": "Astro",
+    "filters": [
+      "framework",
+      "web",
+      "programming"
+    ]
   },
   {
     "id": "anydesk",
-    "name": "AnyDesk"
+    "name": "AnyDesk",
+    "filters": [
+      "remote"
+    ]
   },
   {
     "id": "alibaba-cloud",
-    "name": "Alibaba Cloud"
+    "name": "Alibaba Cloud",
+    "filters": [
+      "cloud"
+    ]
   },
   {
     "id": "replicate",
-    "name": "Replicate"
+    "name": "Replicate",
+    "filters": [
+      "ai",
+      "cloud"
+    ]
   },
   {
     "id": "sensor-tower",
-    "name": "SensorTower"
+    "name": "SensorTower",
+    "filters": [
+      "analytics"
+    ]
   },
   {
     "id": "2gis",
@@ -5806,23 +7411,32 @@
     "id": "snap-zenly",
     "name": "Zenly",
     "filters": [
-      "snap"
+      "snap",
+      "maps"
     ]
   },
   {
     "id": "likee",
-    "name": "Likee"
+    "name": "Likee",
+    "filters": [
+      "social",
+      "video"
+    ]
   },
   {
     "id": "valve-dota-2",
     "name": "Dota 2",
     "filters": [
-      "valve"
+      "valve",
+      "gaming"
     ]
   },
   {
     "id": "nebius",
-    "name": "Nebius"
+    "name": "Nebius",
+    "filters": [
+      "cloud"
+    ]
   },
   {
     "id": "movavi",
@@ -5842,12 +7456,16 @@
     "id": "shadowsocks",
     "name": "Shadowsocks",
     "filters": [
-      "vpn"
+      "vpn",
+      "privacy"
     ]
   },
   {
     "id": "corning",
-    "name": "Corning"
+    "name": "Corning",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "element",
@@ -5874,39 +7492,50 @@
   },
   {
     "id": "boston-dynamics",
-    "name": "Boston Dynamics"
+    "name": "Boston Dynamics",
+    "filters": [
+      "robotics"
+    ]
   },
   {
     "id": "suno",
     "name": "Suno",
     "filters": [
       "ai",
-      "audio"
+      "audio",
+      "music"
     ]
   },
   {
     "id": "uzum",
     "name": "Uzum Technologies",
     "filters": [
-      "bank"
+      "bank",
+      "shopping"
     ]
   },
   {
     "id": "codeberg",
     "name": "Codeberg",
     "filters": [
-      "vcs"
+      "vcs",
+      "git",
+      "programming"
     ]
   },
   {
     "id": "ebay",
-    "name": "eBay"
+    "name": "eBay",
+    "filters": [
+      "shopping"
+    ]
   },
   {
     "id": "disney-plus",
     "name": "Disney+",
     "filters": [
-      "video"
+      "video",
+      "streaming"
     ]
   },
   {
@@ -5918,37 +7547,55 @@
   },
   {
     "id": "similarweb",
-    "name": "Similarweb"
+    "name": "Similarweb",
+    "filters": [
+      "analytics"
+    ]
   },
   {
     "id": "linear",
-    "name": "Linear"
+    "name": "Linear",
+    "filters": [
+      "productivity"
+    ]
   },
   {
     "id": "xda",
-    "name": "XDA"
+    "name": "XDA",
+    "filters": [
+      "android"
+    ]
   },
   {
     "id": "tauri",
-    "name": "Tauri"
+    "name": "Tauri",
+    "filters": [
+      "framework",
+      "programming"
+    ]
   },
   {
     "id": "ramp",
     "name": "Ramp",
     "filters": [
-      "payment"
+      "payment",
+      "finance"
     ]
   },
   {
     "id": "hulu",
     "name": "Hulu",
     "filters": [
-      "video"
+      "video",
+      "streaming"
     ]
   },
   {
     "id": "hackerone",
-    "name": "HackerOne"
+    "name": "HackerOne",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "keras",
@@ -5959,31 +7606,53 @@
   },
   {
     "id": "yappy",
-    "name": "Yappy"
+    "name": "Yappy",
+    "filters": [
+      "social",
+      "video"
+    ]
   },
   {
     "id": "render",
-    "name": "Render"
+    "name": "Render",
+    "filters": [
+      "cloud"
+    ]
   },
   {
     "id": "booking",
-    "name": "Booking"
+    "name": "Booking",
+    "filters": [
+      "travel"
+    ]
   },
   {
     "id": "rode",
-    "name": "RØDE"
+    "name": "RØDE",
+    "filters": [
+      "audio"
+    ]
   },
   {
     "id": "rotten-tomatoes",
-    "name": "Rotten Tomatoes"
+    "name": "Rotten Tomatoes",
+    "filters": [
+      "movies"
+    ]
   },
   {
     "id": "metacritic",
-    "name": "Metacritic"
+    "name": "Metacritic",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "opencritic",
-    "name": "OpenCritic"
+    "name": "OpenCritic",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "rovio",
@@ -5994,19 +7663,31 @@
   },
   {
     "id": "zulip",
-    "name": "Zulip"
+    "name": "Zulip",
+    "filters": [
+      "messenger"
+    ]
   },
   {
     "id": "mattermost",
-    "name": "Mattermost"
+    "name": "Mattermost",
+    "filters": [
+      "messenger"
+    ]
   },
   {
     "id": "yelp",
-    "name": "Yelp"
+    "name": "Yelp",
+    "filters": [
+      "travel"
+    ]
   },
   {
     "id": "bitwarden",
-    "name": "Bitwarden"
+    "name": "Bitwarden",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "based-labs-ai",
@@ -6017,11 +7698,18 @@
   },
   {
     "id": "graphene-os",
-    "name": "GrapheneOS"
+    "name": "GrapheneOS",
+    "filters": [
+      "android",
+      "os"
+    ]
   },
   {
     "id": "kiloo",
-    "name": "Kiloo"
+    "name": "Kiloo",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "leonardo-ai",
@@ -6032,289 +7720,514 @@
   },
   {
     "id": "centos",
-    "name": "CentOS"
+    "name": "CentOS",
+    "filters": [
+      "linux",
+      "os"
+    ]
   },
   {
     "id": "flask",
-    "name": "Flask"
+    "name": "Flask",
+    "filters": [
+      "framework",
+      "web",
+      "python",
+      "programming"
+    ]
   },
   {
     "id": "waze",
-    "name": "Waze"
+    "name": "Waze",
+    "filters": [
+      "maps"
+    ]
   },
   {
     "id": "netlify",
-    "name": "Netlify"
+    "name": "Netlify",
+    "filters": [
+      "cloud"
+    ]
   },
   {
     "id": "zabbix",
-    "name": "Zabbix"
+    "name": "Zabbix",
+    "filters": [
+      "monitoring"
+    ]
   },
   {
     "id": "opensearch",
-    "name": "OpenSearch"
+    "name": "OpenSearch",
+    "filters": [
+      "search"
+    ]
   },
   {
     "id": "tiobe",
-    "name": "TIOBE Index"
+    "name": "TIOBE Index",
+    "filters": [
+      "programming"
+    ]
   },
   {
     "id": "box",
-    "name": "Box"
+    "name": "Box",
+    "filters": [
+      "storage"
+    ]
   },
   {
     "id": "revolut",
     "name": "Revolut",
     "filters": [
-      "bank"
+      "bank",
+      "finance"
     ]
   },
   {
     "id": "google-developer-program",
     "name": "Google Developer Program",
     "filters": [
-      "google"
+      "google",
+      "programming"
     ]
   },
   {
     "id": "google-ad-manager",
     "name": "Google Ad Manager",
     "filters": [
-      "google"
+      "google",
+      "advertising"
     ]
   },
   {
     "id": "google-code-wiki",
-    "name": "Google Code Wiki"
+    "name": "Google Code Wiki",
+    "filters": [
+      "programming",
+      "google"
+    ]
   },
   {
     "id": "google-feedburner",
-    "name": "FeedBurner"
+    "name": "FeedBurner",
+    "filters": [
+      "news",
+      "google"
+    ]
   },
   {
     "id": "google-youtube-create",
-    "name": "Youtube Create"
+    "name": "Youtube Create",
+    "filters": [
+      "video",
+      "google"
+    ]
   },
   {
     "id": "google-youtube-gaming",
-    "name": "Youtube Gaming"
+    "name": "Youtube Gaming",
+    "filters": [
+      "gaming",
+      "video",
+      "google"
+    ]
   },
   {
     "id": "yandex-afisha",
-    "name": "Яндекс Афиша"
+    "name": "Яндекс Афиша",
+    "filters": [
+      "entertainment",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-delivery",
-    "name": "Яндекс Деливери"
+    "name": "Яндекс Деливери",
+    "filters": [
+      "delivery",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-lavka",
-    "name": "Яндекс Лавка"
+    "name": "Яндекс Лавка",
+    "filters": [
+      "delivery",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-fuel",
-    "name": "Яндекс Заправки"
+    "name": "Яндекс Заправки",
+    "filters": [
+      "transport",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-praktikum",
-    "name": "Яндекс Практикум"
+    "name": "Яндекс Практикум",
+    "filters": [
+      "education",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-sourcecraft",
-    "name": "Yandex SourceCraft"
+    "name": "Yandex SourceCraft",
+    "filters": [
+      "vcs",
+      "yandex",
+      "programming"
+    ]
   },
   {
     "id": "proton-authenticator",
-    "name": "Proton Authenticator"
+    "name": "Proton Authenticator",
+    "filters": [
+      "security",
+      "proton"
+    ]
   },
   {
     "id": "proton-drive",
-    "name": "Proton Drive"
+    "name": "Proton Drive",
+    "filters": [
+      "storage",
+      "proton"
+    ]
   },
   {
     "id": "proton-pass",
-    "name": "Proton Pass"
+    "name": "Proton Pass",
+    "filters": [
+      "security",
+      "proton"
+    ]
   },
   {
     "id": "proton-vpn",
     "name": "Proton VPN",
     "filters": [
-      "vpn"
+      "vpn",
+      "proton",
+      "security"
     ]
   },
   {
     "id": "proton-wallet",
-    "name": "Proton Wallet"
+    "name": "Proton Wallet",
+    "filters": [
+      "wallet",
+      "crypto",
+      "proton"
+    ]
   },
   {
     "id": "proton-calendar",
     "name": "Proton Calendar",
     "filters": [
-      "calendar"
+      "calendar",
+      "proton"
     ]
   },
   {
     "id": "proton-meet",
-    "name": "Proton Meet"
+    "name": "Proton Meet",
+    "filters": [
+      "video",
+      "proton"
+    ]
   },
   {
     "id": "proton-lumo",
     "name": "Proton Lumo",
     "filters": [
-      "ai"
+      "ai",
+      "proton"
     ]
   },
   {
     "id": "proton-docs",
-    "name": "Proton Docs"
+    "name": "Proton Docs",
+    "filters": [
+      "office",
+      "proton"
+    ]
   },
   {
     "id": "proton-sheets",
-    "name": "Proton Sheets"
+    "name": "Proton Sheets",
+    "filters": [
+      "office",
+      "proton"
+    ]
   },
   {
     "id": "amazon-luna",
-    "name": "Amazon Luna"
+    "name": "Amazon Luna",
+    "filters": [
+      "gaming",
+      "amazon"
+    ]
   },
   {
     "id": "sony-interactive-entertainment",
-    "name": "Sony Interactive Entertainment"
+    "name": "Sony Interactive Entertainment",
+    "filters": [
+      "gaming",
+      "sony"
+    ]
   },
   {
     "id": "microsoft-planner",
-    "name": "Microsoft Planner"
+    "name": "Microsoft Planner",
+    "filters": [
+      "productivity",
+      "microsoft"
+    ]
   },
   {
     "id": "microsoft-playwright",
-    "name": "Microsoft PlayWright"
+    "name": "Microsoft PlayWright",
+    "filters": [
+      "qa",
+      "microsoft"
+    ]
   },
   {
     "id": "apache-activemq",
-    "name": "Apache ActiveMQ"
+    "name": "Apache ActiveMQ",
+    "filters": [
+      "messaging",
+      "apache"
+    ]
   },
   {
     "id": "apache-druid",
-    "name": "Apache Druid"
+    "name": "Apache Druid",
+    "filters": [
+      "database",
+      "apache"
+    ]
   },
   {
     "id": "apache-cordova",
-    "name": "Apache Cordova"
+    "name": "Apache Cordova",
+    "filters": [
+      "framework",
+      "apache",
+      "programming"
+    ]
   },
   {
     "id": "atlassian-rovo",
-    "name": "Atlassian Rovo"
+    "name": "Atlassian Rovo",
+    "filters": [
+      "ai",
+      "atlassian"
+    ]
   },
   {
     "id": "meta-facebook-gaming",
-    "name": "Facebook Gaming"
+    "name": "Facebook Gaming",
+    "filters": [
+      "gaming",
+      "meta"
+    ]
   },
   {
     "id": "nvidia-nemotron",
-    "name": "NVIDEA Nemotron"
+    "name": "NVIDEA Nemotron",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "opera-mini",
-    "name": "Opera Mini"
+    "name": "Opera Mini",
+    "filters": [
+      "browser"
+    ]
   },
   {
     "id": "opera-gx",
-    "name": "Opera GX"
+    "name": "Opera GX",
+    "filters": [
+      "browser",
+      "gaming"
+    ]
   },
   {
     "id": "paypal-pyusd",
-    "name": "PayPal PYUSD"
+    "name": "PayPal PYUSD",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "remedy-entertainment",
-    "name": "Remedy Entertainment"
+    "name": "Remedy Entertainment",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "insomniac-games",
-    "name": "Insomniac Games"
+    "name": "Insomniac Games",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "capcom",
-    "name": "Capcom"
+    "name": "Capcom",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "obsidian-entertainment",
-    "name": "Obsidian Entertainment"
+    "name": "Obsidian Entertainment",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "relic-entertainment",
-    "name": "Relic Entertainment"
+    "name": "Relic Entertainment",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "guerrilla-games",
-    "name": "Guerrilla Games"
+    "name": "Guerrilla Games",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "creative-assembly",
-    "name": "Creative Assembly"
+    "name": "Creative Assembly",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "gearbox-software",
-    "name": "Gearbox Software"
+    "name": "Gearbox Software",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "sucker-punch",
-    "name": "Sucker Punch"
+    "name": "Sucker Punch",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "machine-games",
-    "name": "Machine Games"
+    "name": "Machine Games",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "half-life",
-    "name": "Half-Life"
+    "name": "Half-Life",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "hazelight-studios",
-    "name": "Hazelight Studios"
+    "name": "Hazelight Studios",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "hangar-13",
-    "name": "Hangar 13"
+    "name": "Hangar 13",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "warhorse-studios",
-    "name": "Warhorse Studios"
+    "name": "Warhorse Studios",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "2k",
-    "name": "2K Games"
+    "name": "2K Games",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "deep-silver",
-    "name": "Deep Silver"
+    "name": "Deep Silver",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "chainlink",
-    "name": "Chainlink"
+    "name": "Chainlink",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "hyper-foundation",
-    "name": "Hyper Foundation"
+    "name": "Hyper Foundation",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "sui",
-    "name": "Sui"
+    "name": "Sui",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "cardano",
-    "name": "Cardano"
+    "name": "Cardano",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "shiba-inu",
-    "name": "Shiba Inu"
+    "name": "Shiba Inu",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "avalanche",
-    "name": "Avalanche"
+    "name": "Avalanche",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "zcash",
-    "name": "Zcash"
+    "name": "Zcash",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "xrp",
@@ -6325,58 +8238,101 @@
   },
   {
     "id": "uml",
-    "name": "UML"
+    "name": "UML",
+    "filters": [
+      "design"
+    ]
   },
   {
     "id": "fastapi",
-    "name": "FastAPI"
+    "name": "FastAPI",
+    "filters": [
+      "framework",
+      "api",
+      "python",
+      "programming"
+    ]
   },
   {
     "id": "sber-gigachat",
     "name": "Giga Chat",
     "filters": [
-      "ai"
+      "ai",
+      "sber"
     ]
   },
   {
     "id": "wink",
-    "name": "Wink"
+    "name": "Wink",
+    "filters": [
+      "streaming",
+      "video"
+    ]
   },
   {
     "id": "firecrawl",
-    "name": "Firecrawl"
+    "name": "Firecrawl",
+    "filters": [
+      "data"
+    ]
   },
   {
     "id": "dynatrace",
-    "name": "Dynatrace"
+    "name": "Dynatrace",
+    "filters": [
+      "monitoring"
+    ]
   },
   {
     "id": "tproger",
-    "name": "Tproger"
+    "name": "Tproger",
+    "filters": [
+      "programming",
+      "news"
+    ]
   },
   {
     "id": "heygen",
-    "name": "Heygen"
+    "name": "Heygen",
+    "filters": [
+      "ai",
+      "video"
+    ]
   },
   {
     "id": "mapbox",
-    "name": "Mapbox"
+    "name": "Mapbox",
+    "filters": [
+      "maps"
+    ]
   },
   {
     "id": "segment",
-    "name": "Segment"
+    "name": "Segment",
+    "filters": [
+      "analytics"
+    ]
   },
   {
     "id": "whatwg",
-    "name": "WHATWG"
+    "name": "WHATWG",
+    "filters": [
+      "web"
+    ]
   },
   {
     "id": "jasmine",
-    "name": "Jasmine"
+    "name": "Jasmine",
+    "filters": [
+      "qa"
+    ]
   },
   {
     "id": "powersync",
-    "name": "PowerSync"
+    "name": "PowerSync",
+    "filters": [
+      "database"
+    ]
   },
   {
     "id": "zen-browser",
@@ -6387,30 +8343,47 @@
   },
   {
     "id": "ahrefs",
-    "name": "Ahrefs"
+    "name": "Ahrefs",
+    "filters": [
+      "analytics"
+    ]
   },
   {
     "id": "semrush",
-    "name": "Semrush"
+    "name": "Semrush",
+    "filters": [
+      "analytics"
+    ]
   },
   {
     "id": "sourcegraph",
-    "name": "Sourcegraph"
+    "name": "Sourcegraph",
+    "filters": [
+      "programming"
+    ]
   },
   {
     "id": "tidal",
     "name": "Tidal",
     "filters": [
-      "audio"
+      "audio",
+      "music"
     ]
   },
   {
     "id": "zig",
-    "name": "Zig"
+    "name": "Zig",
+    "filters": [
+      "language",
+      "programming"
+    ]
   },
   {
     "id": "sass",
-    "name": "Sass"
+    "name": "Sass",
+    "filters": [
+      "web"
+    ]
   },
   {
     "id": "model-context-protocol",
@@ -6421,15 +8394,25 @@
   },
   {
     "id": "eslint",
-    "name": "ESLint"
+    "name": "ESLint",
+    "filters": [
+      "qa",
+      "javascript"
+    ]
   },
   {
     "id": "elementor",
-    "name": "Elementor"
+    "name": "Elementor",
+    "filters": [
+      "web"
+    ]
   },
   {
     "id": "pulumi",
-    "name": "Pulumi"
+    "name": "Pulumi",
+    "filters": [
+      "devops"
+    ]
   },
   {
     "id": "factory-ai",
@@ -6440,15 +8423,26 @@
   },
   {
     "id": "mubi",
-    "name": "Mubi"
+    "name": "Mubi",
+    "filters": [
+      "movies",
+      "entertainment"
+    ]
   },
   {
     "id": "accenture",
-    "name": "Accenture"
+    "name": "Accenture",
+    "filters": [
+      "software"
+    ]
   },
   {
     "id": "hedra",
-    "name": "Hedra"
+    "name": "Hedra",
+    "filters": [
+      "ai",
+      "video"
+    ]
   },
   {
     "id": "firefiles",
@@ -6459,21 +8453,34 @@
   },
   {
     "id": "weshop",
-    "name": "WeShop"
+    "name": "WeShop",
+    "filters": [
+      "ai",
+      "design"
+    ]
   },
   {
     "id": "sider",
-    "name": "Sider"
+    "name": "Sider",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "ideogram",
-    "name": "Ideogram"
+    "name": "Ideogram",
+    "filters": [
+      "ai",
+      "design"
+    ]
   },
   {
     "id": "udio",
     "name": "Udio",
     "filters": [
-      "ai"
+      "ai",
+      "music",
+      "audio"
     ]
   },
   {
@@ -6487,12 +8494,16 @@
     "id": "kling",
     "name": "Kling AI",
     "filters": [
-      "ai"
+      "ai",
+      "video"
     ]
   },
   {
     "id": "warp",
-    "name": "Warp"
+    "name": "Warp",
+    "filters": [
+      "terminal"
+    ]
   },
   {
     "id": "civitai",
@@ -6503,307 +8514,548 @@
   },
   {
     "id": "vodafone",
-    "name": "Vodafone"
+    "name": "Vodafone",
+    "filters": [
+      "telecom"
+    ]
   },
   {
     "id": "opentelemetry",
-    "name": "OpenTelemetry"
+    "name": "OpenTelemetry",
+    "filters": [
+      "monitoring"
+    ]
   },
   {
     "id": "mixpanel",
-    "name": "Mixpanel"
+    "name": "Mixpanel",
+    "filters": [
+      "analytics"
+    ]
   },
   {
     "id": "n8n",
-    "name": "n8n"
+    "name": "n8n",
+    "filters": [
+      "automation"
+    ]
   },
   {
     "id": "expedia",
-    "name": "Expedia"
+    "name": "Expedia",
+    "filters": [
+      "travel"
+    ]
   },
   {
     "id": "hostinger",
-    "name": "Hostinger"
+    "name": "Hostinger",
+    "filters": [
+      "cloud"
+    ]
   },
   {
     "id": "minimax",
-    "name": "MiniMax"
+    "name": "MiniMax",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "qoder",
-    "name": "Qoder"
+    "name": "Qoder",
+    "filters": [
+      "ai",
+      "ide",
+      "programming"
+    ]
   },
   {
     "id": "edvibe",
-    "name": "Edvibe"
+    "name": "Edvibe",
+    "filters": [
+      "education"
+    ]
   },
   {
     "id": "stepik",
-    "name": "Stepik"
+    "name": "Stepik",
+    "filters": [
+      "education"
+    ]
   },
   {
     "id": "openapi",
-    "name": "OpenAPI"
+    "name": "OpenAPI",
+    "filters": [
+      "api"
+    ]
   },
   {
     "id": "vcru",
-    "name": "vc.ru"
+    "name": "vc.ru",
+    "filters": [
+      "news"
+    ]
   },
   {
     "id": "dtf",
-    "name": "DTF"
+    "name": "DTF",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "whoosh",
-    "name": "Whoosh"
+    "name": "Whoosh",
+    "filters": [
+      "transport"
+    ]
   },
   {
     "id": "мтс-музыка",
-    "name": "МТС Музыка"
+    "name": "МТС Музыка",
+    "filters": [
+      "music",
+      "audio"
+    ]
   },
   {
     "id": "ublock-origin",
-    "name": "uBlock Origin"
+    "name": "uBlock Origin",
+    "filters": [
+      "privacy"
+    ]
   },
   {
     "id": "meetup",
-    "name": "Meetup"
+    "name": "Meetup",
+    "filters": [
+      "social"
+    ]
   },
   {
     "id": "product-hunt",
-    "name": "Product Hunt"
+    "name": "Product Hunt",
+    "filters": [
+      "startup"
+    ]
   },
   {
     "id": "techradar",
-    "name": "TechRadar"
+    "name": "TechRadar",
+    "filters": [
+      "news"
+    ]
   },
   {
     "id": "trip-com",
-    "name": "Trip.com"
+    "name": "Trip.com",
+    "filters": [
+      "travel"
+    ]
   },
   {
     "id": "dev-to",
-    "name": "DEV Community"
+    "name": "DEV Community",
+    "filters": [
+      "programming",
+      "social"
+    ]
   },
   {
     "id": "tripadvisor",
-    "name": "Tripadvisor"
+    "name": "Tripadvisor",
+    "filters": [
+      "travel"
+    ]
   },
   {
     "id": "wikihow",
-    "name": "wikiHow"
+    "name": "wikiHow",
+    "filters": [
+      "education"
+    ]
   },
   {
     "id": "home-assistant",
-    "name": "Home Assistant"
+    "name": "Home Assistant",
+    "filters": [
+      "iot"
+    ]
   },
   {
     "id": "litres-livelib",
-    "name": "LiveLib"
+    "name": "LiveLib",
+    "filters": [
+      "reading"
+    ]
   },
   {
     "id": "mockoon",
-    "name": "Mockoon"
+    "name": "Mockoon",
+    "filters": [
+      "api",
+      "qa"
+    ]
   },
   {
     "id": "supremo",
-    "name": "Supremo"
+    "name": "Supremo",
+    "filters": [
+      "remote"
+    ]
   },
   {
     "id": "block",
-    "name": "Block"
+    "name": "Block",
+    "filters": [
+      "payment"
+    ]
   },
   {
     "id": "apollo",
-    "name": "Apollo"
+    "name": "Apollo",
+    "filters": [
+      "api"
+    ]
   },
   {
     "id": "insomnia",
-    "name": "Insomnia"
+    "name": "Insomnia",
+    "filters": [
+      "api"
+    ]
   },
   {
     "id": "hinge",
-    "name": "Hinge"
+    "name": "Hinge",
+    "filters": [
+      "dating"
+    ]
   },
   {
     "id": "calm",
-    "name": "Calm"
+    "name": "Calm",
+    "filters": [
+      "health"
+    ]
   },
   {
     "id": "kaggle",
-    "name": "Kaggle"
+    "name": "Kaggle",
+    "filters": [
+      "ai",
+      "data"
+    ]
   },
   {
     "id": "roo-code",
-    "name": "Roo Code"
+    "name": "Roo Code",
+    "filters": [
+      "ai",
+      "programming"
+    ]
   },
   {
     "id": "hugging-face",
-    "name": "Hugging Face"
+    "name": "Hugging Face",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "openshift",
-    "name": "OpenShift"
+    "name": "OpenShift",
+    "filters": [
+      "containers",
+      "devops"
+    ]
   },
   {
     "id": "capcut",
-    "name": "CapCut"
+    "name": "CapCut",
+    "filters": [
+      "video"
+    ]
   },
   {
     "id": "keydb",
-    "name": "KeyDB"
+    "name": "KeyDB",
+    "filters": [
+      "database"
+    ]
   },
   {
     "id": "proxmox",
-    "name": "Proxmox"
+    "name": "Proxmox",
+    "filters": [
+      "virtualization"
+    ]
   },
   {
     "id": "keycloak",
-    "name": "Keycloak"
+    "name": "Keycloak",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "thanos",
-    "name": "Thanos"
+    "name": "Thanos",
+    "filters": [
+      "monitoring"
+    ]
   },
   {
     "id": "qemu",
-    "name": "Qemu"
+    "name": "Qemu",
+    "filters": [
+      "virtualization"
+    ]
   },
   {
     "id": "sonar",
-    "name": "Sonar"
+    "name": "Sonar",
+    "filters": [
+      "qa"
+    ]
   },
   {
     "id": "avast",
-    "name": "Avast"
+    "name": "Avast",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "istio",
-    "name": "Istio"
+    "name": "Istio",
+    "filters": [
+      "network"
+    ]
   },
   {
     "id": "haproxy",
-    "name": "Haproxy"
+    "name": "Haproxy",
+    "filters": [
+      "server"
+    ]
   },
   {
     "id": "starrocks",
-    "name": "StarRocks"
+    "name": "StarRocks",
+    "filters": [
+      "database"
+    ]
   },
   {
     "id": "minio",
-    "name": "MinIO"
+    "name": "MinIO",
+    "filters": [
+      "storage"
+    ]
   },
   {
     "id": "ceph",
-    "name": "Ceph"
+    "name": "Ceph",
+    "filters": [
+      "storage"
+    ]
   },
   {
     "id": "gog",
-    "name": "GOG.com"
+    "name": "GOG.com",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "anysphere",
-    "name": "Anysphere"
+    "name": "Anysphere",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "hackster",
-    "name": "Hackster"
+    "name": "Hackster",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "langfuse",
-    "name": "Langfuse"
+    "name": "Langfuse",
+    "filters": [
+      "monitoring"
+    ]
   },
   {
     "id": "spaceship",
-    "name": "Spaceship"
+    "name": "Spaceship",
+    "filters": [
+      "web"
+    ]
   },
   {
     "id": "quizlet",
-    "name": "Quizlet"
+    "name": "Quizlet",
+    "filters": [
+      "education"
+    ]
   },
   {
     "id": "funplus",
-    "name": "FunPlus"
+    "name": "FunPlus",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "shopee",
-    "name": "Shopee"
+    "name": "Shopee",
+    "filters": [
+      "shopping"
+    ]
   },
   {
     "id": "trino",
-    "name": "Trino"
+    "name": "Trino",
+    "filters": [
+      "sql",
+      "database"
+    ]
   },
   {
     "id": "wrike",
-    "name": "Wrike"
+    "name": "Wrike",
+    "filters": [
+      "productivity"
+    ]
   },
   {
     "id": "liquibase",
-    "name": "Liquibase"
+    "name": "Liquibase",
+    "filters": [
+      "database"
+    ]
   },
   {
     "id": "groq",
-    "name": "Groq"
+    "name": "Groq",
+    "filters": [
+      "ai",
+      "semiconductors"
+    ]
   },
   {
     "id": "assembly-script",
-    "name": "Assembly Script"
+    "name": "Assembly Script",
+    "filters": [
+      "language",
+      "programming"
+    ]
   },
   {
     "id": "oneplus-oxygenos",
-    "name": "Oneplus OxygenOS"
+    "name": "Oneplus OxygenOS",
+    "filters": [
+      "android",
+      "os"
+    ]
   },
   {
     "id": "swebench",
-    "name": "SWE-bench"
+    "name": "SWE-bench",
+    "filters": [
+      "ai",
+      "benchmark"
+    ]
   },
   {
     "id": "redlab",
-    "name": "RedLab"
+    "name": "RedLab",
+    "filters": [
+      "software"
+    ]
   },
   {
     "id": "worldline",
-    "name": "Worldline"
+    "name": "Worldline",
+    "filters": [
+      "payment"
+    ]
   },
   {
     "id": "konami",
-    "name": "Konami"
+    "name": "Konami",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "asobo-studio",
-    "name": "Asobo Studio"
+    "name": "Asobo Studio",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "fanatics",
-    "name": "Fanatics"
+    "name": "Fanatics",
+    "filters": [
+      "shopping"
+    ]
   },
   {
     "id": "flyr",
-    "name": "FLYR"
+    "name": "FLYR",
+    "filters": [
+      "travel"
+    ]
   },
   {
     "id": "innogames",
-    "name": "InnoGames"
+    "name": "InnoGames",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "momentive",
-    "name": "Momentive"
+    "name": "Momentive",
+    "filters": [
+      "analytics"
+    ]
   },
   {
     "id": "feedly",
-    "name": "Feedly"
+    "name": "Feedly",
+    "filters": [
+      "news"
+    ]
   },
   {
     "id": "weave",
-    "name": "Weave"
+    "name": "Weave",
+    "filters": [
+      "software"
+    ]
   },
   {
     "id": "naver",
-    "name": "NAVER"
+    "name": "NAVER",
+    "filters": [
+      "search"
+    ]
   },
   {
     "id": "langchain",
-    "name": "LangChain"
+    "name": "LangChain",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "moonshot-ai",
@@ -6821,74 +9073,129 @@
   },
   {
     "id": "bio-renderer",
-    "name": "BioRenderer"
+    "name": "BioRenderer",
+    "filters": [
+      "design"
+    ]
   },
   {
     "id": "alpaca",
-    "name": "Alpaca"
+    "name": "Alpaca",
+    "filters": [
+      "finance"
+    ]
   },
   {
     "id": "blinkist",
-    "name": "Blinkist"
+    "name": "Blinkist",
+    "filters": [
+      "reading"
+    ]
   },
   {
     "id": "drata",
-    "name": "Drata"
+    "name": "Drata",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "egnyte",
-    "name": "Egnyte"
+    "name": "Egnyte",
+    "filters": [
+      "storage"
+    ]
   },
   {
     "id": "hex",
-    "name": "Hex"
+    "name": "Hex",
+    "filters": [
+      "data"
+    ]
   },
   {
     "id": "jam",
-    "name": "Jam AI"
+    "name": "Jam AI",
+    "filters": [
+      "ai",
+      "qa"
+    ]
   },
   {
     "id": "prettier",
-    "name": "Prettier"
+    "name": "Prettier",
+    "filters": [
+      "programming"
+    ]
   },
   {
     "id": "gitkraken",
-    "name": "GitKraken"
+    "name": "GitKraken",
+    "filters": [
+      "vcs",
+      "git",
+      "programming"
+    ]
   },
   {
     "id": "d3",
-    "name": "D3"
+    "name": "D3",
+    "filters": [
+      "graphics",
+      "javascript"
+    ]
   },
   {
     "id": "alltrails",
-    "name": "AllTrails"
+    "name": "AllTrails",
+    "filters": [
+      "maps"
+    ]
   },
   {
     "id": "gulp-js",
-    "name": "gulp.js"
+    "name": "gulp.js",
+    "filters": [
+      "build",
+      "javascript"
+    ]
   },
   {
     "id": "lmarena-ai",
     "name": "LMArena",
     "filters": [
-      "ai"
+      "ai",
+      "benchmark"
     ]
   },
   {
     "id": "rollup",
-    "name": "Rollup"
+    "name": "Rollup",
+    "filters": [
+      "build",
+      "javascript"
+    ]
   },
   {
     "id": "widevine",
-    "name": "Widevine"
+    "name": "Widevine",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "scaleway",
-    "name": "Scaleway"
+    "name": "Scaleway",
+    "filters": [
+      "cloud"
+    ]
   },
   {
     "id": "quantic-dream",
-    "name": "Quantic Dream"
+    "name": "Quantic Dream",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "novita-ai",
@@ -6906,7 +9213,10 @@
   },
   {
     "id": "cohere",
-    "name": "Cohere"
+    "name": "Cohere",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "fal-ai",
@@ -6917,618 +9227,1157 @@
   },
   {
     "id": "codescene",
-    "name": "CodeScene"
+    "name": "CodeScene",
+    "filters": [
+      "qa"
+    ]
   },
   {
     "id": "nscale",
-    "name": "Nscale"
+    "name": "Nscale",
+    "filters": [
+      "cloud"
+    ]
   },
   {
     "id": "t-mobile",
-    "name": "T-Mobile"
+    "name": "T-Mobile",
+    "filters": [
+      "telecom"
+    ]
   },
   {
     "id": "frontiermath",
-    "name": "FrontierMath"
+    "name": "FrontierMath",
+    "filters": [
+      "benchmark"
+    ]
   },
   {
     "id": "kioxia",
-    "name": "Kioxia"
+    "name": "Kioxia",
+    "filters": [
+      "semiconductors"
+    ]
   },
   {
     "id": "android-studio-nightly",
-    "name": "Android Studio Nightly"
+    "name": "Android Studio Nightly",
+    "filters": [
+      "android",
+      "ide",
+      "google",
+      "programming"
+    ]
   },
   {
     "id": "android-studio-preview",
-    "name": "Android Studio Preview"
+    "name": "Android Studio Preview",
+    "filters": [
+      "android",
+      "ide",
+      "google",
+      "programming"
+    ]
   },
   {
     "id": "google-android17",
     "name": "Android 17",
     "filters": [
       "google",
-      "android"
+      "android",
+      "os"
     ]
   },
   {
     "id": "google-antigravity",
-    "name": "Google Antigravity"
+    "name": "Google Antigravity",
+    "filters": [
+      "ai",
+      "ide",
+      "google",
+      "programming"
+    ]
   },
   {
     "id": "google-journal",
-    "name": "Google Journal"
+    "name": "Google Journal",
+    "filters": [
+      "writing",
+      "google"
+    ]
   },
   {
     "id": "google-health",
-    "name": "Google Health"
+    "name": "Google Health",
+    "filters": [
+      "health",
+      "google"
+    ]
   },
   {
     "id": "google-find-hub",
-    "name": "Google Find Hub"
+    "name": "Google Find Hub",
+    "filters": [
+      "maps",
+      "google"
+    ]
   },
   {
     "id": "google-apigee",
     "name": "Google Apigee",
     "filters": [
-      "google"
+      "google",
+      "api"
     ]
   },
   {
     "id": "google-fiber",
-    "name": "Google Fiber"
+    "name": "Google Fiber",
+    "filters": [
+      "telecom",
+      "google"
+    ]
   },
   {
     "id": "google-bigquery",
-    "name": "Google BigQuery"
+    "name": "Google BigQuery",
+    "filters": [
+      "database",
+      "sql",
+      "google"
+    ]
   },
   {
     "id": "google-data-studio",
-    "name": "Google Data Studio"
+    "name": "Google Data Studio",
+    "filters": [
+      "analytics",
+      "google"
+    ]
   },
   {
     "id": "apple-swiftui",
-    "name": "SwiftUI"
+    "name": "SwiftUI",
+    "filters": [
+      "framework",
+      "apple",
+      "ios",
+      "programming"
+    ]
   },
   {
     "id": "apple-testflight",
-    "name": "TestFlight"
+    "name": "TestFlight",
+    "filters": [
+      "qa",
+      "apple",
+      "ios"
+    ]
   },
   {
     "id": "apple-airdrop",
-    "name": "AirDrop"
+    "name": "AirDrop",
+    "filters": [
+      "storage",
+      "apple"
+    ]
   },
   {
     "id": "apple-maps",
-    "name": "Apple Maps"
+    "name": "Apple Maps",
+    "filters": [
+      "maps",
+      "apple"
+    ]
   },
   {
     "id": "apple-notes",
-    "name": "Apple Notes"
+    "name": "Apple Notes",
+    "filters": [
+      "productivity",
+      "apple"
+    ]
   },
   {
     "id": "apple-photos",
-    "name": "Apple Photos"
+    "name": "Apple Photos",
+    "filters": [
+      "photography",
+      "apple"
+    ]
   },
   {
     "id": "apple-passwords",
-    "name": "Apple Passwords"
+    "name": "Apple Passwords",
+    "filters": [
+      "security",
+      "apple"
+    ]
   },
   {
     "id": "apple-news-plus",
-    "name": "Apple News+"
+    "name": "Apple News+",
+    "filters": [
+      "news",
+      "apple"
+    ]
   },
   {
     "id": "apple-health",
-    "name": "Apple Health"
+    "name": "Apple Health",
+    "filters": [
+      "health",
+      "apple"
+    ]
   },
   {
     "id": "apple-fitness",
-    "name": "Apple Fitness"
+    "name": "Apple Fitness",
+    "filters": [
+      "fitness",
+      "apple",
+      "health"
+    ]
   },
   {
     "id": "apple-find-my",
-    "name": "Find My"
+    "name": "Find My",
+    "filters": [
+      "maps",
+      "apple"
+    ]
   },
   {
     "id": "apple-sports",
-    "name": "Apple Sports"
+    "name": "Apple Sports",
+    "filters": [
+      "sports",
+      "apple"
+    ]
   },
   {
     "id": "apple-games",
-    "name": "Apple Games"
+    "name": "Apple Games",
+    "filters": [
+      "gaming",
+      "apple"
+    ]
   },
   {
     "id": "apple-arcade",
-    "name": "Apple Arcade"
+    "name": "Apple Arcade",
+    "filters": [
+      "gaming",
+      "apple"
+    ]
   },
   {
     "id": "apple-motion",
-    "name": "Motion"
+    "name": "Motion",
+    "filters": [
+      "video",
+      "apple"
+    ]
   },
   {
     "id": "apple-compressor",
-    "name": "Compressor"
+    "name": "Compressor",
+    "filters": [
+      "video",
+      "apple"
+    ]
   },
   {
     "id": "apple-freeform",
-    "name": "Freeform"
+    "name": "Freeform",
+    "filters": [
+      "design",
+      "apple"
+    ]
   },
   {
     "id": "apple-keynote",
-    "name": "Keynote"
+    "name": "Keynote",
+    "filters": [
+      "office",
+      "apple"
+    ]
   },
   {
     "id": "apple-imovie",
-    "name": "iMovie"
+    "name": "iMovie",
+    "filters": [
+      "video",
+      "apple"
+    ]
   },
   {
     "id": "apple-mainstage",
-    "name": "MainStage"
+    "name": "MainStage",
+    "filters": [
+      "audio",
+      "apple"
+    ]
   },
   {
     "id": "apple-pixelmator-pro",
-    "name": "Pixelmator Pro"
+    "name": "Pixelmator Pro",
+    "filters": [
+      "design",
+      "apple"
+    ]
   },
   {
     "id": "apple-final-cut-pro",
-    "name": "Final Cut Pro"
+    "name": "Final Cut Pro",
+    "filters": [
+      "video",
+      "apple"
+    ]
   },
   {
     "id": "apple-logic-pro",
-    "name": "Logic Pro"
+    "name": "Logic Pro",
+    "filters": [
+      "audio",
+      "apple"
+    ]
   },
   {
     "id": "microsoft-network",
-    "name": "Microsoft Network"
+    "name": "Microsoft Network",
+    "filters": [
+      "news",
+      "microsoft"
+    ]
   },
   {
     "id": "microsoft-intune",
-    "name": "Microsoft Intune"
+    "name": "Microsoft Intune",
+    "filters": [
+      "security",
+      "microsoft"
+    ]
   },
   {
     "id": "microsoft-sql-server",
-    "name": "Microsoft SQL Server"
+    "name": "Microsoft SQL Server",
+    "filters": [
+      "database",
+      "sql",
+      "microsoft"
+    ]
   },
   {
     "id": "microsoft-visio",
-    "name": "Microsoft Visio"
+    "name": "Microsoft Visio",
+    "filters": [
+      "design",
+      "microsoft"
+    ]
   },
   {
     "id": "microsoft-loop",
     "name": "Microsoft Loop",
     "filters": [
-      "microsoft"
+      "microsoft",
+      "productivity"
     ]
   },
   {
     "id": "linux-artix",
-    "name": "Artix Linux"
+    "name": "Artix Linux",
+    "filters": [
+      "linux",
+      "os"
+    ]
   },
   {
     "id": "yandex-forms",
-    "name": "Yandex Forms"
+    "name": "Yandex Forms",
+    "filters": [
+      "productivity",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-pay",
-    "name": "Yandex Pay"
+    "name": "Yandex Pay",
+    "filters": [
+      "payment",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-alice-ai",
-    "name": "Alice AI"
+    "name": "Alice AI",
+    "filters": [
+      "ai",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-drive",
-    "name": "Yandex Drive"
+    "name": "Yandex Drive",
+    "filters": [
+      "transport",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-arenda",
-    "name": "Yandex Arenda"
+    "name": "Yandex Arenda",
+    "filters": [
+      "realestate",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-weather",
-    "name": "Yandex Weather"
+    "name": "Yandex Weather",
+    "filters": [
+      "weather",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-home",
-    "name": "Yandex Home"
+    "name": "Yandex Home",
+    "filters": [
+      "iot",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-translate",
-    "name": "Yandex Translate"
+    "name": "Yandex Translate",
+    "filters": [
+      "translation",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-calendar",
-    "name": "Yandex Calendar"
+    "name": "Yandex Calendar",
+    "filters": [
+      "calendar",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-telemost",
-    "name": "Yandex Telemost"
+    "name": "Yandex Telemost",
+    "filters": [
+      "video",
+      "yandex"
+    ]
   },
   {
     "id": "yandex-shedevrum",
-    "name": "Shedevrum"
+    "name": "Shedevrum",
+    "filters": [
+      "ai",
+      "design",
+      "yandex"
+    ]
   },
   {
     "id": "apache-couchdb",
     "name": "Apache CouchDB",
     "filters": [
-      "apache"
+      "apache",
+      "database"
     ]
   },
   {
     "id": "openai-codex",
     "name": "OpenAI Codex",
     "filters": [
-      "openai"
+      "openai",
+      "ai"
     ]
   },
   {
     "id": "jetbrains-central",
-    "name": "JetBrains Central"
+    "name": "JetBrains Central",
+    "filters": [
+      "programming",
+      "jetbrains"
+    ]
   },
   {
     "id": "jetbrains-air",
-    "name": "JetBrains Air"
+    "name": "JetBrains Air",
+    "filters": [
+      "ai",
+      "ide",
+      "jetbrains",
+      "programming"
+    ]
   },
   {
     "id": "jetbrains-ideavim",
-    "name": "IdeaVim"
+    "name": "IdeaVim",
+    "filters": [
+      "editor",
+      "jetbrains"
+    ]
   },
   {
     "id": "meta-muse",
-    "name": "Meta Muse"
+    "name": "Meta Muse",
+    "filters": [
+      "ai",
+      "meta"
+    ]
   },
   {
     "id": "instagram-edits",
-    "name": "Edits"
+    "name": "Edits",
+    "filters": [
+      "video",
+      "meta"
+    ]
   },
   {
     "id": "starlink",
-    "name": "Starlink"
+    "name": "Starlink",
+    "filters": [
+      "telecom"
+    ]
   },
   {
     "id": "grok-bot",
-    "name": "Grok"
+    "name": "Grok",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "vk-teams",
-    "name": "VK Teams"
+    "name": "VK Teams",
+    "filters": [
+      "messenger",
+      "vk"
+    ]
   },
   {
     "id": "vk-messenger",
-    "name": "VK Messenger"
+    "name": "VK Messenger",
+    "filters": [
+      "messenger",
+      "vk"
+    ]
   },
   {
     "id": "vk-dating",
-    "name": "VK Dating"
+    "name": "VK Dating",
+    "filters": [
+      "dating",
+      "vk"
+    ]
   },
   {
     "id": "okx",
-    "name": "OKX"
+    "name": "OKX",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "hyperbolic",
-    "name": "Hyperbolic"
+    "name": "Hyperbolic",
+    "filters": [
+      "ai",
+      "cloud"
+    ]
   },
   {
     "id": "cerebras",
-    "name": "Cerebras"
+    "name": "Cerebras",
+    "filters": [
+      "semiconductors"
+    ]
   },
   {
     "id": "ovhcloud",
-    "name": "OVHcloud"
+    "name": "OVHcloud",
+    "filters": [
+      "cloud"
+    ]
   },
   {
     "id": "hetzner",
-    "name": "Hetzner"
+    "name": "Hetzner",
+    "filters": [
+      "cloud"
+    ]
   },
   {
     "id": "telenor-group",
-    "name": "Telenor Group"
+    "name": "Telenor Group",
+    "filters": [
+      "telecom"
+    ]
   },
   {
     "id": "coderabbit",
-    "name": "CodeRabbit"
+    "name": "CodeRabbit",
+    "filters": [
+      "ai",
+      "qa"
+    ]
   },
   {
     "id": "ign",
-    "name": "IGN"
+    "name": "IGN",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "metahuman",
-    "name": "MetaHuman"
+    "name": "MetaHuman",
+    "filters": [
+      "graphics"
+    ]
   },
   {
     "id": "workato",
-    "name": "Workato"
+    "name": "Workato",
+    "filters": [
+      "automation"
+    ]
   },
   {
     "id": "plaid",
-    "name": "Plaid"
+    "name": "Plaid",
+    "filters": [
+      "finance"
+    ]
   },
   {
     "id": "substack",
-    "name": "Substack"
+    "name": "Substack",
+    "filters": [
+      "publishing"
+    ]
   },
   {
     "id": "immich",
-    "name": "Immich"
+    "name": "Immich",
+    "filters": [
+      "photography"
+    ]
   },
   {
     "id": "chakra-ui",
-    "name": "Chakra UI"
+    "name": "Chakra UI",
+    "filters": [
+      "framework",
+      "design",
+      "programming"
+    ]
   },
   {
     "id": "gumroad",
-    "name": "Gumroad"
+    "name": "Gumroad",
+    "filters": [
+      "shopping"
+    ]
   },
   {
     "id": "opencode",
-    "name": "OpenCode"
+    "name": "OpenCode",
+    "filters": [
+      "ai",
+      "programming"
+    ]
   },
   {
     "id": "bitget",
-    "name": "Bitget"
+    "name": "Bitget",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "emercoin",
-    "name": "Emercoin"
+    "name": "Emercoin",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "peercoin",
-    "name": "Peercoin"
+    "name": "Peercoin",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "zscaler",
-    "name": "Zscaler"
+    "name": "Zscaler",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "samsara",
-    "name": "Samsara"
+    "name": "Samsara",
+    "filters": [
+      "iot"
+    ]
   },
   {
     "id": "servicenow",
-    "name": "ServiceNow"
+    "name": "ServiceNow",
+    "filters": [
+      "business"
+    ]
   },
   {
     "id": "sentinelone",
-    "name": "SentinelOne"
+    "name": "SentinelOne",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "public-ai",
-    "name": "PublicAI"
+    "name": "PublicAI",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "lobsters",
-    "name": "Lobsters"
+    "name": "Lobsters",
+    "filters": [
+      "programming",
+      "social"
+    ]
   },
   {
     "id": "context7",
-    "name": "Context7"
+    "name": "Context7",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "neon",
-    "name": "Neon Serverless Postgres"
+    "name": "Neon Serverless Postgres",
+    "filters": [
+      "database",
+      "sql"
+    ]
   },
   {
     "id": "presto",
-    "name": "Presto"
+    "name": "Presto",
+    "filters": [
+      "sql",
+      "database"
+    ]
   },
   {
     "id": "cypress",
-    "name": "Cypress"
+    "name": "Cypress",
+    "filters": [
+      "qa"
+    ]
   },
   {
     "id": "growthbook",
-    "name": "GrowthBook"
+    "name": "GrowthBook",
+    "filters": [
+      "analytics"
+    ]
   },
   {
     "id": "toon",
-    "name": "TOON"
+    "name": "TOON",
+    "filters": [
+      "data"
+    ]
   },
   {
     "id": "redmine",
-    "name": "Redmine"
+    "name": "Redmine",
+    "filters": [
+      "productivity"
+    ]
   },
   {
     "id": "superwall",
-    "name": "Superwall"
+    "name": "Superwall",
+    "filters": [
+      "payment"
+    ]
   },
   {
     "id": "phantom",
-    "name": "Phantom"
+    "name": "Phantom",
+    "filters": [
+      "wallet",
+      "crypto"
+    ]
   },
   {
     "id": "qase",
-    "name": "Qase"
+    "name": "Qase",
+    "filters": [
+      "qa"
+    ]
   },
   {
     "id": "altstore",
-    "name": "AltStore"
+    "name": "AltStore",
+    "filters": [
+      "store",
+      "ios"
+    ]
   },
   {
     "id": "wgpu",
-    "name": "wgpu"
+    "name": "wgpu",
+    "filters": [
+      "graphics"
+    ]
   },
   {
     "id": "comfyui",
-    "name": "ComfyUI"
+    "name": "ComfyUI",
+    "filters": [
+      "ai",
+      "design"
+    ]
   },
   {
     "id": "simplex-chat",
-    "name": "SimpleX Chat"
+    "name": "SimpleX Chat",
+    "filters": [
+      "messenger"
+    ]
   },
   {
     "id": "fileverse",
-    "name": "Fileverse"
+    "name": "Fileverse",
+    "filters": [
+      "office"
+    ]
   },
   {
     "id": "organic-maps",
-    "name": "Organic Maps"
+    "name": "Organic Maps",
+    "filters": [
+      "maps"
+    ]
   },
   {
     "id": "nextcloud",
-    "name": "Nextcloud"
+    "name": "Nextcloud",
+    "filters": [
+      "storage"
+    ]
   },
   {
     "id": "android-police",
-    "name": "Android Police"
+    "name": "Android Police",
+    "filters": [
+      "android",
+      "news"
+    ]
   },
   {
     "id": "clawdbot",
-    "name": "Clawd Bot"
+    "name": "Clawd Bot",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "arxiv",
-    "name": "arXiv"
+    "name": "arXiv",
+    "filters": [
+      "research"
+    ]
   },
   {
     "id": "descript",
-    "name": "Descript"
+    "name": "Descript",
+    "filters": [
+      "video",
+      "audio"
+    ]
   },
   {
     "id": "tether-usat",
-    "name": "Tether USAT"
+    "name": "Tether USAT",
+    "filters": [
+      "crypto"
+    ]
   },
   {
     "id": "1password",
-    "name": "1Password"
+    "name": "1Password",
+    "filters": [
+      "security"
+    ]
   },
   {
     "id": "dia-browser",
-    "name": "Dia Browser"
+    "name": "Dia Browser",
+    "filters": [
+      "browser"
+    ]
   },
   {
     "id": "rippling",
-    "name": "Rippling"
+    "name": "Rippling",
+    "filters": [
+      "business"
+    ]
   },
   {
     "id": "krea-ai",
-    "name": "Krea AI"
+    "name": "Krea AI",
+    "filters": [
+      "ai",
+      "design"
+    ]
   },
   {
     "id": "bigo-live",
-    "name": "Bigo Live"
+    "name": "Bigo Live",
+    "filters": [
+      "streaming",
+      "video"
+    ]
   },
   {
     "id": "cloudbees",
-    "name": "CloudBees"
+    "name": "CloudBees",
+    "filters": [
+      "ci",
+      "devops"
+    ]
   },
   {
     "id": "cmake",
-    "name": "CMake"
+    "name": "CMake",
+    "filters": [
+      "build"
+    ]
   },
   {
     "id": "dji",
-    "name": "DJI"
+    "name": "DJI",
+    "filters": [
+      "hardware"
+    ]
   },
   {
     "id": "entire",
-    "name": "Entire"
+    "name": "Entire",
+    "filters": [
+      "programming"
+    ]
   },
   {
     "id": "genspark-ai",
-    "name": "Genspark AI"
+    "name": "Genspark AI",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "kofi",
-    "name": "Ko-fi"
+    "name": "Ko-fi",
+    "filters": [
+      "donation"
+    ]
   },
   {
     "id": "mullvad",
-    "name": "Mullvad"
+    "name": "Mullvad",
+    "filters": [
+      "vpn",
+      "security"
+    ]
   },
   {
     "id": "pnpm",
-    "name": "PNPM"
+    "name": "PNPM",
+    "filters": [
+      "packages",
+      "javascript"
+    ]
   },
   {
     "id": "poe",
-    "name": "Poe"
+    "name": "Poe",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "posthog",
-    "name": "PostHog"
+    "name": "PostHog",
+    "filters": [
+      "analytics"
+    ]
   },
   {
     "id": "smartbear-software",
-    "name": "SmartBear Software"
+    "name": "SmartBear Software",
+    "filters": [
+      "qa"
+    ]
   },
   {
     "id": "wayland",
-    "name": "Wayland"
+    "name": "Wayland",
+    "filters": [
+      "linux"
+    ]
   },
   {
     "id": "yii-framework",
-    "name": "Yii Framework"
+    "name": "Yii Framework",
+    "filters": [
+      "framework",
+      "php",
+      "programming"
+    ]
   },
   {
     "id": "ollama",
-    "name": "Ollama"
+    "name": "Ollama",
+    "filters": [
+      "ai"
+    ]
   },
   {
     "id": "davinci-resolve",
-    "name": "DaVinci Resolve"
+    "name": "DaVinci Resolve",
+    "filters": [
+      "video"
+    ]
   },
   {
     "id": "lovable",
-    "name": "Lovable"
+    "name": "Lovable",
+    "filters": [
+      "ai",
+      "programming"
+    ]
   },
   {
     "id": "wildberries",
-    "name": "Wildberries"
+    "name": "Wildberries",
+    "filters": [
+      "shopping"
+    ]
   },
   {
     "id": "palm-store",
-    "name": "Palm Store"
+    "name": "Palm Store",
+    "filters": [
+      "store",
+      "android"
+    ]
   },
   {
     "id": "premier",
-    "name": "PREMIER"
+    "name": "PREMIER",
+    "filters": [
+      "streaming",
+      "video"
+    ]
   },
   {
     "id": "okko",
-    "name": "Okko"
+    "name": "Okko",
+    "filters": [
+      "streaming",
+      "video"
+    ]
   },
   {
     "id": "kion",
-    "name": "KION"
+    "name": "KION",
+    "filters": [
+      "streaming",
+      "video"
+    ]
   },
   {
     "id": "start",
-    "name": "START"
+    "name": "START",
+    "filters": [
+      "streaming",
+      "video"
+    ]
   },
   {
     "id": "ivi",
-    "name": "Ivi"
+    "name": "Ivi",
+    "filters": [
+      "streaming",
+      "video"
+    ]
   },
   {
     "id": "pikabu",
-    "name": "Pikabu"
+    "name": "Pikabu",
+    "filters": [
+      "social"
+    ]
   },
   {
     "id": "twinby",
-    "name": "Twinby"
+    "name": "Twinby",
+    "filters": [
+      "dating"
+    ]
   },
   {
     "id": "be-real",
-    "name": "BeReal"
+    "name": "BeReal",
+    "filters": [
+      "social"
+    ]
   },
   {
     "id": "pure",
-    "name": "Pure"
+    "name": "Pure",
+    "filters": [
+      "dating"
+    ]
   },
   {
     "id": "backloggd",
-    "name": "Backloggd"
+    "name": "Backloggd",
+    "filters": [
+      "gaming"
+    ]
   },
   {
     "id": "zcode",
-    "name": "ZCode"
+    "name": "ZCode",
+    "filters": [
+      "ai",
+      "programming"
+    ]
   },
   {
     "id": "pangram",
-    "name": "Pangram"
+    "name": "Pangram",
+    "filters": [
+      "ai"
+    ]
   }
 ]
