@@ -27,8 +27,17 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.scale
+import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.painter.BitmapPainter
 import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.input.pointer.PointerIcon
@@ -77,8 +86,9 @@ fun IconPreviewDialog(
         scope.launch { sheetState.hide() }
     }
 
+    val response = state.emoji.emojiResponse
     val annotatedName = run {
-        val name = state.emoji.emojiResponse.name
+        val name = response.name
         val q = state.query.trim()
         when {
             q.isEmpty() -> AnnotatedString(name)
@@ -121,28 +131,78 @@ fun IconPreviewDialog(
                 verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                Box(
-                    modifier = Modifier
-                        .padding(top = 24.dp)
-                        .shadow(elevation = 8.dp, shape = RoundedCornerShape(72.dp))
-                        .clip(RoundedCornerShape(72.dp))
-                        .size(300.dp)
-                ) {
-                    SvgIcon(
-                        painter = painter,
-                        modifier = Modifier.size(300.dp)
-                    )
+                val iconModifier = Modifier.padding(top = 24.dp)
+                if (response.discontinued != null) {
+                    val surface = MaterialTheme.colorScheme.surface
+                    val ink = MaterialTheme.colorScheme.onSurface
+                    Box(
+                        modifier = iconModifier
+                            .size(300.dp)
+                            .drawWithCache {
+                                val stone = Brush.verticalGradient(
+                                    colors = listOf(lerp(surface, ink, 0.21F), lerp(surface, ink, 0.36F)),
+                                    endY = 260F
+                                )
+                                val arch = Path().apply {
+                                    moveTo(36F, 260F)
+                                    lineTo(36F, 108F)
+                                    cubicTo(36F, -24F, 264F, -24F, 264F, 108F)
+                                    lineTo(264F, 260F)
+                                    close()
+                                }
+                                onDrawBehind {
+                                    scale(size.minDimension / 300F, pivot = Offset.Zero) {
+                                        drawPath(arch, stone)
+                                        scale(0.92F, 0.93F, pivot = Offset(150F, 134F)) {
+                                            drawPath(arch, ink.copy(alpha = 0.26F), style = Stroke(1.5F))
+                                        }
+                                        drawRoundRect(lerp(surface, ink, 0.43F), Offset(22F, 258F), Size(256F, 16F), CornerRadius(4F))
+                                        drawRoundRect(lerp(surface, ink, 0.54F), Offset(8F, 273F), Size(284F, 19F), CornerRadius(5F))
+                                    }
+                                }
+                            },
+                        contentAlignment = Alignment.Center
+                    ) {
+                        SvgIcon(
+                            painter = painter,
+                            modifier = Modifier.size(180.dp).clip(RoundedCornerShape(24))
+                        )
+                    }
+                } else {
+                    Box(
+                        modifier = iconModifier
+                            .shadow(elevation = 8.dp, shape = RoundedCornerShape(72.dp))
+                            .clip(RoundedCornerShape(72.dp))
+                            .size(300.dp)
+                    ) {
+                        SvgIcon(
+                            painter = painter,
+                            modifier = Modifier.size(300.dp)
+                        )
+                    }
                 }
 
                 SelectionContainer {
-                    Text(
-                        text = annotatedName,
+                    Column(
                         modifier = Modifier.padding(start = 16.dp, end = 16.dp, bottom = 48.dp),
-                        style = MaterialTheme.typography.headlineMedium.copy(
-                            color = MaterialTheme.colorScheme.onBackground,
-                            textAlign = TextAlign.Center
+                        verticalArrangement = Arrangement.spacedBy(4.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally
+                    ) {
+                        Text(
+                            text = annotatedName,
+                            style = MaterialTheme.typography.headlineMedium.copy(
+                                color = MaterialTheme.colorScheme.onBackground,
+                                textAlign = TextAlign.Center
+                            )
                         )
-                    )
+                        if (response.launched != null && response.discontinued != null) {
+                            Text(
+                                text = "${response.launched}–${response.discontinued}",
+                                style = MaterialTheme.typography.bodyLarge,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                    }
                 }
             }
 

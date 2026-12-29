@@ -171,6 +171,8 @@
   {
     "id": "google-podcasts",
     "name": "Google Podcasts",
+    "launched": 2018,
+    "discontinued": 2024,
     "filters": [
       "google",
       "podcast",
@@ -525,6 +527,8 @@
   {
     "id": "google-currents",
     "name": "Google Currents",
+    "launched": 2020,
+    "discontinued": 2023,
     "filters": [
       "google",
       "social"
@@ -856,6 +860,8 @@
   {
     "id": "microsoft-skype",
     "name": "Skype",
+    "launched": 2003,
+    "discontinued": 2025,
     "filters": [
       "microsoft",
       "messenger"
@@ -1176,6 +1182,8 @@
   {
     "id": "openai-sora",
     "name": "OpenAI Sora",
+    "launched": 2024,
+    "discontinued": 2026,
     "filters": [
       "ai",
       "video",
@@ -2238,6 +2246,8 @@
   {
     "id": "adobe-aero",
     "name": "Adobe Aero",
+    "launched": 2019,
+    "discontinued": 2025,
     "filters": [
       "adobe",
       "design"
@@ -3532,6 +3542,8 @@
   {
     "id": "google-optimize",
     "name": "Google Optimize",
+    "launched": 2017,
+    "discontinued": 2023,
     "filters": [
       "google",
       "analytics"
@@ -3763,6 +3775,8 @@
   {
     "id": "jetbrains-space",
     "name": "JetBrains Space",
+    "launched": 2020,
+    "discontinued": 2025,
     "filters": [
       "jetbrains",
       "collaboration"
@@ -4906,6 +4920,8 @@
   {
     "id": "microsoft-cortana",
     "name": "Microsoft Cortana",
+    "launched": 2014,
+    "discontinued": 2024,
     "filters": [
       "microsoft",
       "ai"
@@ -5608,6 +5624,8 @@
   {
     "id": "invision",
     "name": "Invision",
+    "launched": 2011,
+    "discontinued": 2024,
     "filters": [
       "design"
     ]
@@ -5871,6 +5889,8 @@
   {
     "id": "pocket",
     "name": "Pocket",
+    "launched": 2007,
+    "discontinued": 2025,
     "filters": [
       "reading"
     ]
@@ -7410,6 +7430,8 @@
   {
     "id": "snap-zenly",
     "name": "Zenly",
+    "launched": 2015,
+    "discontinued": 2023,
     "filters": [
       "snap",
       "maps"
