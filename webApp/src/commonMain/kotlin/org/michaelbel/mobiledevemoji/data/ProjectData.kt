@@ -39,12 +39,6 @@ val <T> List<T>.pack6: List<T>
 val <T> List<T>.pack7: List<T>
     get() = drop(PACK_1_SIZE + PACK_2_SIZE + PACK_3_SIZE + PACK_4_SIZE + PACK_5_SIZE + PACK_6_SIZE).take(PACK_7_SIZE)
 
-fun List<Emoji>.filterBy(filter: String): List<Emoji> {
-    if (filter.isEmpty() || filter.isBlank()) return this
-    val textLowercase = filter.lowercase()
-    return filter { emoji -> emoji.emojiResponse.filters.orEmpty().contains(textLowercase) }
-}
-
 fun List<Emoji>.searchBy(query: String): List<Emoji> {
     if (query.isEmpty() || query.isBlank()) return this
     return filter { emoji ->

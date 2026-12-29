@@ -43,7 +43,6 @@ import androidx.compose.ui.unit.dp
 import io.ktor.http.formUrlEncode
 import kotlinx.serialization.json.Json
 import org.michaelbel.mobiledevemoji.data.APP_NAME
-import org.michaelbel.mobiledevemoji.data.ActionMode
 import org.michaelbel.mobiledevemoji.data.Emoji
 import org.michaelbel.mobiledevemoji.data.EmojiPack
 import org.michaelbel.mobiledevemoji.data.EmojiResponse
@@ -55,7 +54,6 @@ import org.michaelbel.mobiledevemoji.data.TELEGRAM_PACK_4
 import org.michaelbel.mobiledevemoji.data.TELEGRAM_PACK_5
 import org.michaelbel.mobiledevemoji.data.TELEGRAM_PACK_6
 import org.michaelbel.mobiledevemoji.data.TELEGRAM_PACK_7
-import org.michaelbel.mobiledevemoji.data.filterBy
 import org.michaelbel.mobiledevemoji.data.pack
 import org.michaelbel.mobiledevemoji.data.pack1
 import org.michaelbel.mobiledevemoji.data.pack2
@@ -70,12 +68,10 @@ import org.michaelbel.mobiledevemoji.ktx.isMobileBrowser
 import org.michaelbel.mobiledevemoji.svg.ThumbnailLoader
 import org.michaelbel.mobiledevemoji.ui.EmojiIcon
 import org.michaelbel.mobiledevemoji.ui.EmojiIconState
-import org.michaelbel.mobiledevemoji.ui.FilterChips
 import org.michaelbel.mobiledevemoji.ui.IconPreviewDialog
 import org.michaelbel.mobiledevemoji.ui.IconPreviewDialogState
 import org.michaelbel.mobiledevemoji.ui.PackHeader
 import org.michaelbel.mobiledevemoji.ui.SearchWidget
-import org.michaelbel.mobiledevemoji.ui.topbar.FiltersIcon
 import org.michaelbel.mobiledevemoji.ui.topbar.GithubIcon
 import org.michaelbel.mobiledevemoji.ui.topbar.SearchIcon
 import org.michaelbel.mobiledevemoji.ui.topbar.TelegramIcon
@@ -87,17 +83,15 @@ fun MainContent() {
     val loader = remember { ThumbnailLoader() }
     val mobile = remember { isMobileBrowser() }
     var packs by remember { mutableStateOf<List<EmojiPack>>(emptyList()) }
-    var filtersList by remember { mutableStateOf<List<String>>(emptyList()) }
     var preview by remember { mutableStateOf<IconPreviewDialogState?>(null) }
 
-    var currentActionMode: ActionMode by remember { mutableStateOf(ActionMode.None) }
-    var selectedFilter by remember { mutableStateOf("") }
+    var isSearchVisible by remember { mutableStateOf(false) }
     var searchQuery by remember { mutableStateOf("") }
 
-    val filteredPacks = remember(packs, selectedFilter, searchQuery) {
+    val filteredPacks = remember(packs, searchQuery) {
         val query = searchQuery.trim()
         packs.map { pack ->
-            pack.copy(icons = pack.icons.filterBy(selectedFilter).searchBy(query))
+            pack.copy(icons = pack.icons.searchBy(query))
         }.filter { it.icons.isNotEmpty() }
     }
 
@@ -106,7 +100,6 @@ fun MainContent() {
 
     LaunchedEffect(Unit) {
         val responses = json.decodeFromString<List<EmojiResponse>>("icons.json".decodeJsonToString())
-        filtersList = responses.flatMap { it.filters.orEmpty() }.distinct().sorted()
         val icons = responses.mapIndexed { index, response ->
             Emoji(
                 emojiResponse = response,
@@ -170,14 +163,10 @@ fun MainContent() {
                             verticalAlignment = Alignment.CenterVertically
                         ) {
                             SearchIcon(
-                                onClick = { currentActionMode = if (currentActionMode is ActionMode.Search) ActionMode.None else ActionMode.Search }
-                            )
-                            FiltersIcon(
-                                isFiltersEnabled = currentActionMode is ActionMode.Filters,
                                 onClick = {
-                                    currentActionMode = if (currentActionMode is ActionMode.Filters) ActionMode.None else ActionMode.Filters
-                                    if (currentActionMode !is ActionMode.Filters) {
-                                        selectedFilter = ""
+                                    isSearchVisible = !isSearchVisible
+                                    if (!isSearchVisible) {
+                                        searchQuery = ""
                                     }
                                 }
                             )
@@ -186,28 +175,13 @@ fun MainContent() {
                         }
                     }
                 )
-                when (currentActionMode) {
-                    is ActionMode.Search -> {
-                        SearchWidget(
-                            query = searchQuery,
-                            onQueryChanged = { query ->
-                                searchQuery = query
-                            }
-                        )
-                    }
-                    else -> searchQuery = ""
-                }
-                when (currentActionMode) {
-                    is ActionMode.Filters -> {
-                        FilterChips(
-                            filters = filtersList,
-                            selectedFilter = selectedFilter,
-                            onFilterSelected = { filter ->
-                                selectedFilter = if (selectedFilter == filter) "" else filter
-                            }
-                        )
-                    }
-                    else -> selectedFilter = ""
+                if (isSearchVisible) {
+                    SearchWidget(
+                        query = searchQuery,
+                        onQueryChanged = { query ->
+                            searchQuery = query
+                        }
+                    )
                 }
             }
         }
