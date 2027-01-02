@@ -1,3 +1,5 @@
+@file:OptIn(ExperimentalComposeUiApi::class)
+
 package org.michaelbel.mobiledevemoji.ui
 
 import androidx.compose.animation.AnimatedContent
@@ -28,23 +30,29 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.dropShadow
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.shadow.Shadow
+import androidx.compose.ui.input.pointer.PointerEventType
 import androidx.compose.ui.input.pointer.PointerIcon
+import androidx.compose.ui.input.pointer.onPointerEvent
 import androidx.compose.ui.input.pointer.pointerHoverIcon
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
 import org.jetbrains.compose.resources.painterResource
+import org.michaelbel.mobiledevemoji.data.GITHUB_URL
+import org.michaelbel.mobiledevemoji.data.TELEGRAM_URL
 import org.michaelbel.mobiledevemoji.ui.theme.ClearRes
-import org.michaelbel.mobiledevemoji.ui.topbar.GithubIcon
-import org.michaelbel.mobiledevemoji.ui.topbar.SearchIcon
-import org.michaelbel.mobiledevemoji.ui.topbar.TelegramIcon
+import org.michaelbel.mobiledevemoji.ui.theme.GithubIconRes
+import org.michaelbel.mobiledevemoji.ui.theme.SearchRes
+import org.michaelbel.mobiledevemoji.ui.theme.TelegramIconRes
 import kotlin.time.Duration.Companion.seconds
 
 @Composable
@@ -84,7 +92,11 @@ fun SearchWidget(
                 )
                 .focusRequester(focusRequester),
             leadingIcon = {
-                SearchIcon()
+                Icon(
+                    painter = painterResource(SearchRes),
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.onBackground
+                )
             },
             trailingIcon = {
                 AnimatedContent(
@@ -96,24 +108,52 @@ fun SearchWidget(
                         (enter togetherWith exit).using(SizeTransform(clip = false) { _, _ -> tween(180) })
                     }
                 ) { isEmpty ->
-                    if (isEmpty) {
-                        Row {
-                            GithubIcon()
-                            TelegramIcon()
+                    when {
+                        isEmpty -> {
+                            Row {
+                                val uriHandler = LocalUriHandler.current
+
+                                IconButton(
+                                    onClick = { uriHandler.openUri(GITHUB_URL) },
+                                    modifier = Modifier
+                                        .pointerHoverIcon(PointerIcon.Hand)
+                                        .onPointerEvent(PointerEventType.Press) { uriHandler.openUri(GITHUB_URL) }
+                                ) {
+                                    Icon(
+                                        painter = painterResource(GithubIconRes),
+                                        contentDescription = null,
+                                        tint = MaterialTheme.colorScheme.onBackground
+                                    )
+                                }
+
+                                IconButton(
+                                    onClick = { uriHandler.openUri(TELEGRAM_URL) },
+                                    modifier = Modifier
+                                        .pointerHoverIcon(PointerIcon.Hand)
+                                        .onPointerEvent(PointerEventType.Press) { uriHandler.openUri(TELEGRAM_URL) }
+                                ) {
+                                    Icon(
+                                        painter = painterResource(TelegramIconRes),
+                                        contentDescription = null,
+                                        tint = Color.Unspecified
+                                    )
+                                }
+                            }
                         }
-                    } else {
-                        IconButton(
-                            onClick = {
-                                onQueryChanged(TextFieldValue())
-                                focusRequester.requestFocus()
-                            },
-                            modifier = Modifier.pointerHoverIcon(PointerIcon.Hand)
-                        ) {
-                            Icon(
-                                painter = painterResource(ClearRes),
-                                contentDescription = "Clear search",
-                                tint = MaterialTheme.colorScheme.onBackground
-                            )
+                        else -> {
+                            IconButton(
+                                onClick = {
+                                    onQueryChanged(TextFieldValue())
+                                    focusRequester.requestFocus()
+                                },
+                                modifier = Modifier.pointerHoverIcon(PointerIcon.Hand)
+                            ) {
+                                Icon(
+                                    painter = painterResource(ClearRes),
+                                    contentDescription = "Clear search",
+                                    tint = MaterialTheme.colorScheme.onBackground
+                                )
+                            }
                         }
                     }
                 }
